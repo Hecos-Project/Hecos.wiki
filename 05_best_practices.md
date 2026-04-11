@@ -1,6 +1,9 @@
-## 🛠️ 5. Best Practices Sviluppatori
+# 🛠️ 5. Developer Best Practices
 
-- **Usa sempre `logger`**: Evita il `print` diretto; usa `core.logging.logger`.
-- **Sync vs Async**: Usa i lock forniti se chiami la UI da thread di background.
-- **Persistenza Config**: Usa `config_manager.set(...)` e `save()` per mantenere la coerenza tra sessioni.
-- **Modularità**: Mantieni i plugin isolati e usa il sistema di estensioni per funzionalità pesanti.
+When developing new plugins or extending Zentra Core, follow these guidelines:
+
+1.  **Modularity**: Keep plugin logic isolated and use provided system APIs (e.g., `self.core.speak()`).
+2.  **Validation**: Always use Pydantic to define new configuration schemas.
+3.  **Security**: Never execute system commands directly; always use the `SubprocessAdapter`.
+4.  **Logging**: Use `logger.debug()` and `logger.info()` to track your plugin's operations.
+5.  **Documentation**: Always add a short technical description of your code to facilitate future maintenance.

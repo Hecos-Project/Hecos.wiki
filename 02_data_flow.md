@@ -1,11 +1,9 @@
-## 🔄 2. Data Flow (Flusso Esecutivo)
+# 🔄 2. Data Flow
 
-1. **Input Stage**: `InputHandler` cattura testo o audio via `listening.py` (STT).
-2. **Context Enrichment**: `personality_manager.py` sincronizza la coscienza. `brain.py` raccoglie prompt e memoria.
-3. **Vision Processing**: Se ci sono immagini, `client.py` builda il payload multimodale.
-4. **WebRTC Audio**: Il client invia blob WebM/OGG, il server li converte in WAV via `pydub`.
-5. **Model Resolution**: `LLMManager` decide il modello in base a capacità e backend.
-6. **Inference**: LiteLLM unifica la richiesta al provider.
-7. **Agentic Loop**: `AgentExecutor` gestisce Tool Calls e Chain of Thought.
-8. **Output Stage**: Testo filtrato inviato a TUI e TTS.
-9. **Streaming**: Gli eventi arrivano al WebUI via SSE.
+The flow of information in Zentra follows a structured path to ensure speed and security.
+
+1.  **Input**: Reception via Terminal (text), Microphone (audio), or WebUI.
+2.  **Processing**: The Agentic Loop analyzes the request using the selected AI model.
+3.  **Tool Calling**: If necessary, the AI activates the required plugins (e.g., `SYSTEM`, `FILES`, `IMAGES`).
+4.  **Sandbox**: Every logical operation is validated and filtered.
+5.  **Output**: Textual response in chat and synchronous voice synthesis (TTS).
