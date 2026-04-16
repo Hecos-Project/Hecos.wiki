@@ -1,3 +1,6 @@
+[[ 🇬🇧 English | 01_boot_en ]] | [[ 🇮🇹 Italiano | 01_boot_it ]] | [[ 🇪🇸 Español | 01_boot_es ]]
+
+---
 # 🚀 1. Arranque y Controles Iniciales
 
 Al iniciar el ejecutable o el script de Python, Zentra comienza su secuencia de **Arranque Sincronizado**.

@@ -1,3 +1,6 @@
+[[ 🇬🇧 English | 02_data_flow_en ]] | [[ 🇮🇹 Italiano | 02_data_flow_it ]] | [[ 🇪🇸 Español | 02_data_flow_es ]]
+
+---
 # 🔄 2. Flujo de Datos
 
 El flujo de información en Zentra sigue una ruta estructurada para garantizar velocidad y seguridad.

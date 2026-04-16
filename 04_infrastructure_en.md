@@ -1,3 +1,6 @@
+[[ 🇬🇧 English | 04_infrastructure_en ]] | [[ 🇮🇹 Italiano | 04_infrastructure_it ]] | [[ 🇪🇸 Español | 04_infrastructure_es ]]
+
+---
 # 🔗 4. Key Infrastructure
 
 Zentra's infrastructure is based on modern standards to ensure interoperability.

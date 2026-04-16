@@ -1,3 +1,6 @@
+[[ 🇬🇧 English | 16_multiuser_en ]] | [[ 🇮🇹 Italiano | 16_multiuser_it ]]
+
+---
 # 👥 Gestione Multi-Utente e Profili
 Zentra Core supporta più utenti indipendenti, ciascuno con i propri dati e impostazioni isolate.
 

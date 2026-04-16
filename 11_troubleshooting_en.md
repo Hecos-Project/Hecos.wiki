@@ -1,3 +1,6 @@
+[[ 🇬🇧 English | 11_troubleshooting_en ]] | [[ 🇮🇹 Italiano | 11_troubleshooting_it ]] | [[ 🇪🇸 Español | 11_troubleshooting_es ]]
+
+---
 # 🛠️ 11. Hardware Troubleshooting
 
 1. **Graphic Interference (Dashboard):** Resolved by joining the UI thread during F7 menu calls.

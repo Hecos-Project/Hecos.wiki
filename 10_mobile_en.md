@@ -1,3 +1,6 @@
+[[ 🇬🇧 English | 10_mobile_en ]] | [[ 🇮🇹 Italiano | 10_mobile_it ]] | [[ 🇪🇸 Español | 10_mobile_es ]]
+
+---
 # 📱 10. Mobile-First & WebRTC Audio
 
 Zentra is optimized for mobile devices.

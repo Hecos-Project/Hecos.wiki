@@ -1,3 +1,6 @@
+[[ 🇬🇧 English | 09_security_en ]] | [[ 🇮🇹 Italiano | 09_security_it ]] | [[ 🇪🇸 Español | 09_security_es ]]
+
+---
 # 🛡️ 9. Advanced Security (Zentra PKI)
 
 Zentra puts security at the center, especially when accessing the interface from other devices.

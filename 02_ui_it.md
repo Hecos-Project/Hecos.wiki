@@ -1,3 +1,6 @@
+[[ 🇬🇧 English | 02_ui_en ]] | [[ 🇮🇹 Italiano | 02_ui_it ]] | [[ 🇪🇸 Español | 02_ui_es ]]
+
+---
 # 🖥 2. Interfaccia Utente (TUI)
 
 L'interfaccia terminale di Zentra utilizza un'architettura ancorata per massimizzare la visibilità:

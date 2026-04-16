@@ -1,3 +1,6 @@
+[[ 🇬🇧 English | 04_plugins_en ]] | [[ 🇮🇹 Italiano | 04_plugins_it ]] | [[ 🇪🇸 Español | 04_plugins_es ]]
+
+---
 # 🔌 4. Modular System / Plugins
 
 Zentra is built on a **Plugin-Native** architecture. Every capability (file management, hardware, multimedia) is handled by an independent module.

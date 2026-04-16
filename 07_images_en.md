@@ -1,3 +1,6 @@
+[[ 🇬🇧 English | 07_images_en ]] | [[ 🇮🇹 Italiano | 07_images_it ]] | [[ 🇪🇸 Español | 07_images_es ]]
+
+---
 # 🎨 7. Image Generation
 
 Zentra can create original visual content using the `IMAGE_GEN` plugin.

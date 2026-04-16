@@ -1,3 +1,6 @@
+[[ 🇬🇧 English | 00_introduction_en ]] | [[ 🇮🇹 Italiano | 00_introduction_it ]] | [[ 🇪🇸 Español | 00_introduction_es ]]
+
+---
 # ✨ Benvenuti in Zentra Core
 
 Zentra Core è un'interfaccia neurale avanzata progettata per trasformare il tuo computer in un compagno intelligente capace di ascoltare, parlare e agire.

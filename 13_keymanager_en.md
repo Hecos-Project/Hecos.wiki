@@ -1,3 +1,6 @@
+[[ 🇬🇧 English | 13_keymanager_en ]] | [[ 🇮🇹 Italiano | 13_keymanager_it ]] | [[ 🇪🇸 Español | 13_keymanager_es ]]
+
+---
 # 🔑 13. Key Manager & Failover
 
 Manage your API keys without system restarts.
