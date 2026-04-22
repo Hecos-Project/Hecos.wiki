@@ -1,6 +1,3 @@
-[[ 🇬🇧 English | 06_responses_en ]] | [[ 🇮🇹 Italiano | 06_responses_it ]] | [[ 🇪🇸 Español | 06_responses_es ]]
-
----
 # 🔄 6. Gestione delle Risposte
 
 Zentra offre strumenti avanzati per gestire il flusso della conversazione.

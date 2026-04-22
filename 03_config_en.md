@@ -1,6 +1,3 @@
-[[ 🇬🇧 English | 03_config_en ]] | [[ 🇮🇹 Italiano | 03_config_it ]] | [[ 🇪🇸 Español | 03_config_es ]]
-
----
 # ⚙️ 3. Dynamic Configuration (O-T-F)
 
 Zentra provides Function Keys (F1-F7) to interact and re-parameterize the system in real-time, with permanent memory.

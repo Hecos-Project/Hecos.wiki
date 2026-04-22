@@ -1,6 +1,3 @@
-[[ 🇬🇧 English | 05_vision_en ]] | [[ 🇮🇹 Italiano | 05_vision_it ]] | [[ 🇪🇸 Español | 05_vision_es ]]
-
----
 # 👁️ 5. Visión e Interacción Multimodal
 
 Zentra Core soporta nativamente la visión artificial a través de los plugins `VISION_AI` y `WEBCAM`.

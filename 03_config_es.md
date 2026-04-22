@@ -1,6 +1,3 @@
-[[ 🇬🇧 English | 03_config_en ]] | [[ 🇮🇹 Italiano | 03_config_it ]] | [[ 🇪🇸 Español | 03_config_es ]]
-
----
 # ⚙️ 3. Configuración Dinámica (O-T-F)
 
 Zentra proporciona teclas de función (F1-F7) para interactuar y re-parametrizar el sistema en tiempo real, con memoria permanente.

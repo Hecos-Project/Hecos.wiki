@@ -1,6 +1,3 @@
-[[ 🇬🇧 English | 08_webui_en ]] | [[ 🇮🇹 Italiano | 08_webui_it ]] | [[ 🇪🇸 Español | 08_webui_es ]]
-
----
 # 💻 WebUI Nativa
 
 La WebUI de Zentra es la interfaz gráfica moderna accesible a través de tu navegador.

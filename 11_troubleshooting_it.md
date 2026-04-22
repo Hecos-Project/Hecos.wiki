@@ -1,6 +1,3 @@
-[[ 🇬🇧 English | 11_troubleshooting_en ]] | [[ 🇮🇹 Italiano | 11_troubleshooting_it ]] | [[ 🇪🇸 Español | 11_troubleshooting_es ]]
-
----
 # 🛠️ 11. Risoluzione dei Problemi
 
 Se incontri difficoltà, segui questi passaggi rapidi per ripristinare il corretto funzionamento di Zentra Core.

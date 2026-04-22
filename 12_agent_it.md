@@ -1,6 +1,3 @@
-[[ 🇬🇧 English | 12_agent_en ]] | [[ 🇮🇹 Italiano | 12_agent_it ]] | [[ 🇪🇸 Español | 12_agent_es ]]
-
----
 # 🤖 12. Agente Autónomo y Sandbox
 
 Zentra Core è dotato di un motore di ragionamento avanzato che gli permette di operare come un Agente autonomo.

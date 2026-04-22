@@ -1,6 +1,3 @@
-[[ 🇬🇧 English | 02_ui_en ]] | [[ 🇮🇹 Italiano | 02_ui_it ]] | [[ 🇪🇸 Español | 02_ui_es ]]
-
----
 # 🖥 2. User Interface (Safe Scrolling UI)
 
 Zentra's terminal interface uses an anchored architecture:

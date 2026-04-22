@@ -1,6 +1,3 @@
-[[ 🇬🇧 English | 01_boot_en ]] | [[ 🇮🇹 Italiano | 01_boot_it ]] | [[ 🇪🇸 Español | 01_boot_es ]]
-
----
 # 🚀 1. Boot & Initial Checks
 
 Upon launching the executable or Python script, Zentra begins its **Synchronized Boot** sequence.
