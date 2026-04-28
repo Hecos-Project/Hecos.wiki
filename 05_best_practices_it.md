@@ -1,3 +1,6 @@
+[[ 🇬🇧 English | 05_best_practices_en ]] | [[ 🇮🇹 Italiano | 05_best_practices_it ]] | [[ 🇪🇸 Español | 05_best_practices_es ]]
+
+---
 # 🛠️ 5. Best Practices per Sviluppatori
 
 Quando sviluppi nuovi plugin o estendi Zentra Core, segui queste linee guida:

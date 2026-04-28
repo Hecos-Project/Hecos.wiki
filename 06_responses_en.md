@@ -1,3 +1,6 @@
+[[ 🇬🇧 English | 06_responses_en ]] | [[ 🇮🇹 Italiano | 06_responses_it ]] | [[ 🇪🇸 Español | 06_responses_es ]]
+
+---
 # 🔄 6. Response Management
 
 Zentra offers advanced tools to manage the conversation flow.

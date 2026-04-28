@@ -1,3 +1,6 @@
+[[ 🇬🇧 English | 14_routing_en ]] | [[ 🇮🇹 Italiano | 14_routing_it ]] | [[ 🇪🇸 Español | 14_routing_es ]]
+
+---
 # 🧭 14. Enrutamiento de Instrucciones de IA (3 Niveles)
 
 Zentra utiliza un sistema de enrutamiento de tres niveles para decidir cómo debe responder la IA a cada comando.

@@ -1,3 +1,6 @@
+[[ 🇬🇧 English | 04_plugins_en ]] | [[ 🇮🇹 Italiano | 04_plugins_it ]] | [[ 🇪🇸 Español | 04_plugins_es ]]
+
+---
 # 🔌 4. Sistema Modular / Plugins
 
 Zentra está construido sobre una arquitectura **Nativa de Plugins**. Cada capacidad (gestión de archivos, hardware, multimedia) es manejada por un módulo independiente.

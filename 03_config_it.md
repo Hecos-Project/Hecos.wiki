@@ -1,3 +1,6 @@
+[[ 🇬🇧 English | 03_config_en ]] | [[ 🇮🇹 Italiano | 03_config_it ]] | [[ 🇪🇸 Español | 03_config_es ]]
+
+---
 # ⚙️ 3. Configurazione Dinamica O-T-F (On-The-Fly)
 
 Zentra mette a disposizione i Tasti Funzione (F1-F7) per interagire e riparametrizzare il sistema a caldo, con memoria permanente.

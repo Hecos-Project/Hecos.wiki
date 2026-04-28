@@ -1,3 +1,6 @@
+[[ 🇬🇧 English | 01_architecture_en ]] | [[ 🇮🇹 Italiano | 01_architecture_it ]] | [[ 🇪🇸 Español | 01_architecture_es ]]
+
+---
 # 🏗️ 1. System Architecture
 
 Zentra Core is designed with a modular and scalable architecture, based on object-oriented programming (OOP) principles.

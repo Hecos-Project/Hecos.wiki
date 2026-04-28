@@ -1,3 +1,6 @@
+[[ 🇬🇧 English | 10_mobile_en ]] | [[ 🇮🇹 Italiano | 10_mobile_it ]] | [[ 🇪🇸 Español | 10_mobile_es ]]
+
+---
 # 📱 10. Interfaccia Mobile e Audio WebRTC
 
 Zentra è ottimizzato per l'uso su smartphone e tablet.
