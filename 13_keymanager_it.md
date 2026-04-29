@@ -1,6 +1,3 @@
-[[ 🇬🇧 English | 13_keymanager_en ]] | [[ 🇮🇹 Italiano | 13_keymanager_it ]] | [[ 🇪🇸 Español | 13_keymanager_es ]]
-
----
 # 🔑 13. Key Manager e Failover
 
 Il Key Manager è il modulo centrale per la gestione delle licenze e delle chiavi API in Zentra.

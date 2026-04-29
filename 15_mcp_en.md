@@ -1,6 +1,3 @@
-[[ 🇬🇧 English | 15_mcp_en ]] | [[ 🇮🇹 Italiano | 15_mcp_it ]]
-
----
 # 🔌 Universal Tool Hub (MCP Bridge)
 Transform Zentra into a multi-tool superpower by connecting external servers via the **Model Context Protocol**.
 

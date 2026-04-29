@@ -1,6 +1,3 @@
-[[ 🇬🇧 English | 03_modules_en ]] | [[ 🇮🇹 Italiano | 03_modules_it ]] | [[ 🇪🇸 Español | 03_modules_es ]]
-
----
 # 📁 3. Módulos Core
 
 Zentra Core se divide en distintos paquetes lógicos:

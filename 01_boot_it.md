@@ -1,6 +1,3 @@
-[[ 🇬🇧 English | 01_boot_en ]] | [[ 🇮🇹 Italiano | 01_boot_it ]] | [[ 🇪🇸 Español | 01_boot_es ]]
-
----
 # 🚀 1. Avvio e Controllo Iniziale
 
 All'avvio dell'eseguibile o dello script Python, Zentra inizia la sua sequenza di **Avvio Sincronizzato**.

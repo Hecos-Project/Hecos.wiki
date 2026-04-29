@@ -1,6 +1,3 @@
-[[ 🇬🇧 English | 00_introduction_en ]] | [[ 🇮🇹 Italiano | 00_introduction_it ]] | [[ 🇪🇸 Español | 00_introduction_es ]]
-
----
 # 🪐 Welcome to Zentra Core
 
 Zentra Core is a **Native Modular AI Operating System (AI OS)** designed to orchestrate intelligence, tools, and visual interfaces into a unified, privacy-first computing environment.

@@ -1,6 +1,3 @@
-[[ 🇬🇧 English | 14_routing_en ]] | [[ 🇮🇹 Italiano | 14_routing_it ]] | [[ 🇪🇸 Español | 14_routing_es ]]
-
----
 # 🧭 14. Routing delle Istruzioni IA (3 Livelli)
 
 Zentra utilizza un sistema di routing a tre livelli per decidere come l'IA deve rispondere a ogni comando.

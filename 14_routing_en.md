@@ -1,6 +1,3 @@
-[[ 🇬🇧 English | 14_routing_en ]] | [[ 🇮🇹 Italiano | 14_routing_it ]] | [[ 🇪🇸 Español | 14_routing_es ]]
-
----
 # 🧭 14. AI Instruction Routing (3-Tier)
 
 Advanced hybrid architecture for controlling plugin behavior.
