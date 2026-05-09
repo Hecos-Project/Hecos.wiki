@@ -1,6 +1,9 @@
+[[ 🇬🇧 English | 04_infrastructure_en ]] | [[ 🇮🇹 Italiano | 04_infrastructure_it ]] | [[ 🇪🇸 Español | 04_infrastructure_es ]]
+
+---
 # 🔗 4. Infraestructura Clave
 
-La infraestructura de Zentra se basa en estándares modernos para garantizar la interoperabilidad.
+La infraestructura de Hecos se basa en estándares modernos para garantizar la interoperabilidad.
 
 - **LiteLLM**: Proporciona una interfaz unificada para comunicarse con más de 100 proveedores de modelos de IA.
 - **Flask y Socket.io**: Gestionan la comunicación bidireccional en tiempo real entre el backend y la WebUI.

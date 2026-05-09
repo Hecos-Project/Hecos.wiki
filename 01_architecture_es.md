@@ -1,6 +1,9 @@
+[[ 🇬🇧 English | 01_architecture_en ]] | [[ 🇮🇹 Italiano | 01_architecture_it ]] | [[ 🇪🇸 Español | 01_architecture_es ]]
+
+---
 # 🏗️ 1. Arquitectura de Sistema
 
-Zentra Core está diseñado con una arquitectura modular y escalable, basada en principios de programación orientada a objetos (OOP).
+Hecos está diseñado con una arquitectura modular y escalable, basada en principios de programación orientada a objetos (OOP).
 
 - **Core Engine**: El corazón del sistema que gestiona la orquestación de plugins, la carga de configuraciones y el ciclo de razonamiento del Agente.
 - **Plugin System**: Una infraestructura dinámica que permite la extensión de las capacidades de IA sin modificar el núcleo central.

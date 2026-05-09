@@ -1,6 +1,9 @@
+[[ 🇬🇧 English | 04_infrastructure_en ]] | [[ 🇮🇹 Italiano | 04_infrastructure_it ]] | [[ 🇪🇸 Español | 04_infrastructure_es ]]
+
+---
 # 🔗 4. Key Infrastructure
 
-Zentra's infrastructure is based on modern standards to ensure interoperability.
+Hecos's infrastructure is based on modern standards to ensure interoperability.
 
 - **LiteLLM**: Provides a unified interface to communicate with over 100 AI model providers.
 - **Flask & Socket.io**: Manage real-time bidirectional communication between the backend and the WebUI.
