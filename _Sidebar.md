@@ -24,6 +24,7 @@
 * [[ 🧭 14. AI Instruction Routing (3-Tier) | 14_routing_en ]]
 * [[ 🔌 Universal Tool Hub (MCP Bridge) | 15_mcp_en ]]
 * [[ 👥 Multi-User & Profile Management | 16_multiuser_en ]]
+* [[ Flows Module: Visual Automations | 17_flows_en ]]
 
 ### 🇮🇹 Italiano
 * [[ 🪐 Benvenuti in Hecos | 00_introduction_it ]]
@@ -46,6 +47,7 @@
 * [[ 🧭 14. Routing delle Istruzioni IA (3 Livelli) | 14_routing_it ]]
 * [[ 🔌 Universal Tool Hub (MCP Bridge) | 15_mcp_it ]]
 * [[ 👥 Gestione Multi-Utente e Profili | 16_multiuser_it ]]
+* [[ Modulo Flows: Automazioni Visive | 17_flows_it ]]
 
 ### 🇪🇸 Español
 * [[ ✨ Bienvenidos a Hecos | 00_introduction_es ]]
