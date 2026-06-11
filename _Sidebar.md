@@ -25,6 +25,7 @@
 * [[ 🔌 Universal Tool Hub (MCP Bridge) | 15_mcp_en ]]
 * [[ 👥 Multi-User & Profile Management | 16_multiuser_en ]]
 * [[ Flows Module: Visual Automations | 17_flows_en ]]
+* [[ 18. Direct Commands (HDCS) | 18_direct_commands_en ]]
 
 ### 🇮🇹 Italiano
 * [[ 🪐 Benvenuti in Hecos | 00_introduction_it ]]
@@ -48,6 +49,7 @@
 * [[ 🔌 Universal Tool Hub (MCP Bridge) | 15_mcp_it ]]
 * [[ 👥 Gestione Multi-Utente e Profili | 16_multiuser_it ]]
 * [[ Modulo Flows: Automazioni Visive | 17_flows_it ]]
+* [[ 18. Comandi Diretti (HDCS) | 18_direct_commands_it ]]
 
 ### 🇪🇸 Español
 * [[ ✨ Bienvenidos a Hecos | 00_introduction_es ]]

@@ -1,3 +1,6 @@
+[[ 🇬🇧 English | 18_direct_commands_en ]] | [[ 🇮🇹 Italiano | 18_direct_commands_it ]]
+
+---
 # 18. Comandi Diretti (HDCS)
 
 Immagina di avere una **bacchetta magica** che ti permette di dare ordini precisi ad Hecos senza dover fare lunghi discorsi con l'Intelligenza Artificiale. Questa bacchetta magica si chiama **HDCS (Hecos Direct Command System)**, o più semplicemente: i **Comandi Diretti**.
