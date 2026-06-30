@@ -1,6 +1,7 @@
 [[ 🇬🇧 English | 01_architecture_en ]] | [[ 🇮🇹 Italiano | 01_architecture_it ]] | [[ 🇪🇸 Español | 01_architecture_es ]]
 
 ---
+
 # 🏗️ 1. Architettura di Sistema
 
 Hecos è progettato con un'architettura modulare e scalabile, basata su principi di programmazione orientata agli oggetti (OOP).

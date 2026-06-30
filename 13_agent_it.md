@@ -1,7 +1,8 @@
 [[ 🇬🇧 English | 13_agent_en ]] | [[ 🇮🇹 Italiano | 13_agent_it ]] | [[ 🇪🇸 Español | 13_agent_es ]]
 
 ---
-# 🤖 12. Agente Autónomo y Sandbox
+
+# 🤖 14. Agente Autonomo e Sandbox
 
 Hecos è dotato di un motore di ragionamento avanzato che gli permette di operare come un Agente autonomo.
 

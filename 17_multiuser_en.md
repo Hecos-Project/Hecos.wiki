@@ -1,7 +1,8 @@
-[[ 🇬🇧 English | 17_multiuser_en ]] | [[ 🇮🇹 Italiano | 17_multiuser_it ]]
+[[ 🇬🇧 English | 17_multiuser_en ]] | [[ 🇮🇹 Italiano | 17_multiuser_it ]] | [[ 🇪🇸 Español | 17_multiuser_es ]]
 
 ---
-# 👥 Multi-User & Profile Management
+
+# 👥 18. Multi-User & Profile Management
 Hecos supports multiple independent users, each with their own isolated data and settings.
 
 ## Features

@@ -1,6 +1,7 @@
 [[ 🇬🇧 English | 04_infrastructure_en ]] | [[ 🇮🇹 Italiano | 04_infrastructure_it ]] | [[ 🇪🇸 Español | 04_infrastructure_es ]]
 
 ---
+
 # 🔗 4. Infrastruttura Chiave
 
 L'infrastruttura di Hecos si basa su standard moderni per garantire interoperabilità.
