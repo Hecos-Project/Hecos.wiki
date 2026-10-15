@@ -4,19 +4,48 @@
 
 # 🎚️ 25. Global Presets
 
-I **Global Presets** (Preset Globali) sono una potente funzionalità di Hecos che permette agli utenti di salvare, gestire e cambiare istantaneamente configurazioni di sistema complete.
+I **Global Presets** (Preset Globali) e i relativi **Overrides** sono un'architettura fondamentale di Hecos che consente di gestire e alternare configurazioni di sistema complete, separando chiaramente i **valori di default globali** dalle **sovrascritture temporanee di sessione**.
+
+---
 
 ## Cosa sono i Global Presets?
-Un Global Preset è un'"istantanea" di tutte le tue impostazioni di configurazione essenziali (come le logiche dell'AI Router, i preset di Generazione Audio, le impostazioni Video e le configurazioni della Sandbox) racchiuse in un singolo profilo unificato. Invece di modificare manualmente ogni singola impostazione, puoi applicare un Global Preset per adattare istantaneamente Hecos al tuo compito attuale.
 
-## Caratteristiche Principali
-- **Gestione Centralizzata:** Gestisci tutti i tuoi preset da un'interfaccia unificata nella Control Room.
-- **Esporta & Importa:** Condividi facilmente i tuoi setup preferiti con la community o esegui un backup locale.
-- **Session Overrides (Sovrascritture di Sessione):** Puoi sovrascrivere temporaneamente parti di un Global Preset direttamente dall'interfaccia della chat senza alterare permanentemente il preset di base.
+Un Global Preset è un'"istantanea" organica di tutti i parametri chiave del sistema (modelli IA predefiniti, logiche dell'AI Router, istruzioni di sistema, preset audio/TTS e regole della sandbox). 
 
-## Come Usarli
-1. Apri la **Control Room**.
-2. Naviga fino alla sezione **Global Presets**.
-3. Clicca su **Nuovo Preset** per catturare le impostazioni del tuo ambiente attuale, oppure selezionane uno esistente.
-4. Dai un nome e configura il tuo preset, poi salvalo.
-5. Puoi attivare qualsiasi preset istantaneamente con un singolo clic.
+Invece di riconfigurare manualmente i singoli moduli uno alla volta, Hecos offre due pannelli complementari dedicati:
+
+---
+
+## 🎛️ I Due Livelli di Configurazione
+
+### 1. Pannello Global Defaults (Sidebar – Tasto `F3`)
+- **Ruolo:** Rappresenta e governa i **valori di default globali** del sistema.
+- **Integrazione con Central Hub:** Questo pannello laterale è collegato direttamente alle impostazioni del **Central Hub**. Permette di modificare al volo i parametri più importanti di sistema (modello principale, personalità predefinita, voce, routing) senza dover navigare tra le varie sezioni del Central Hub.
+- **Salvataggio & Snapshot:** Cattura l'intero assetto operativo in un profilo riutilizzabile ed esportabile (`.global_preset.json`).
+
+### 2. Pannello Chat Overrides (Session Overrides – Tasto `F2`)
+- **Ruolo:** Gestisce le **sovrascritture di sessione** dedicate esclusivamente alla chat corrente.
+- **Sperimentazione Dinamica:** Consente di deviare temporaneamente dalla configurazione globale per testare al volo un modello diverso, una temperatura differente o una personalità specifica in una determinata conversazione, con la garanzia che il preset di default non venga mai alterato.
+- **Reset Immediato:** In qualsiasi momento è possibile ripristinare la chat ai default di sistema con un singolo clic.
+
+---
+
+## ⌨️ Scorciatoie da Tastiera e Accesso Rapido
+
+| Funzione | Tasto Rapido | Metodo Alternativo |
+| :--- | :---: | :--- |
+| **Global Defaults Panel** | `F3` | Clic sul pulsante Global Defaults nella sidebar |
+| **Chat Overrides Panel** | `F2` | Clic sul pulsante degli slider nella barra superiore della Chat |
+
+---
+
+## 🚀 Come Usarli
+
+1. **Configurare o cambiare i default (`F3`):**
+   - Premi `F3` (o clicca sull'icona nella sidebar) per aprire il pannello **Global Defaults**.
+   - Modifica al volo i parametri essenziali di sistema, oppure importa/esporta un preset completo per cambiare scenario di lavoro.
+2. **Sperimentare nella singola chat (`F2`):**
+   - Durante una conversazione, premi `F2` per aprire il pannello **Chat Overrides**.
+   - Seleziona un modello alternativo o adatta le istruzioni per un esperimento puntuale.
+3. **Ripristinare la sessione:**
+   - Clicca sul tasto di reset nella barra degli override per annullare le deviazioni temporanee e ritornare istantaneamente ai default globali.

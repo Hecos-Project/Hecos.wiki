@@ -4,19 +4,48 @@
 
 # 🎚️ 25. Global Presets (Ajustes Globales)
 
-Los **Global Presets** son una potente función en Hecos que permite a los usuarios guardar, administrar y cambiar instantáneamente entre configuraciones completas del sistema.
+Los **Global Presets** y sus **Overrides** constituyen una arquitectura fundamental de Hecos que permite gestionar y alternar configuraciones completas del sistema, diferenciando claramente entre los **valores predeterminados globales** y las **anulaciones temporales de sesión**.
+
+---
 
 ## ¿Qué son los Global Presets?
-Un Global Preset es una "instantánea" de todas sus configuraciones esenciales (como la lógica de enrutamiento de IA, los preajustes de generación de audio, la configuración de video y el Sandbox) agrupadas en un solo perfil unificado. En lugar de ajustar manualmente cada configuración individual, puede aplicar un Global Preset para adaptar instantáneamente Hecos a su tarea actual.
 
-## Características Principales
-- **Gestión Centralizada:** Administre todos sus ajustes desde una interfaz unificada en el Control Room.
-- **Exportar e Importar:** Comparta fácilmente sus configuraciones favoritas con la comunidad o haga una copia de seguridad local.
-- **Session Overrides:** Puede anular temporalmente partes de un Global Preset directamente desde la interfaz del chat sin alterar permanentemente el ajuste base.
+Un Global Preset es una "instantánea" unificada de todos los parámetros clave del sistema (modelos de IA predeterminados, lógica del AI Router, instrucciones del sistema, motores de audio/TTS y reglas de sandbox).
 
-## Cómo Usarlos
-1. Abra el **Control Room**.
-2. Navegue a la sección **Global Presets**.
-3. Haga clic en **Nuevo Preset** para capturar la configuración de su entorno actual, o seleccione uno existente.
-4. Asigne un nombre y configure su ajuste, luego guárdelo.
-5. Puede activar cualquier ajuste instantáneamente con un solo clic.
+En lugar de reconfigurar manualmente los ajustes módulo por módulo, Hecos ofrece dos paneles complementarios dedicados:
+
+---
+
+## 🎛️ Los Dos Niveles de Configuración
+
+### 1. Panel de Global Defaults (Barra Lateral – Tecla `F3`)
+- **Función:** Administra los **valores predeterminados globales** del sistema.
+- **Integración con el Central Hub:** Este panel lateral se conecta directamente a la configuración del **Central Hub**. Permite modificar al vuelo los parámetros más importantes del sistema (modelo principal, persona por defecto, voz, enrutamiento) sin necesidad de navegar por las diferentes pestañas del Central Hub.
+- **Exportación y Respaldo:** Permite guardar el estado completo en un perfil reutilizable y exportable (`.global_preset.json`).
+
+### 2. Panel de Chat Overrides (Session Overrides – Tecla `F2`)
+- **Función:** Gestiona las **anulaciones de sesión** aplicadas exclusivamente al chat activo.
+- **Experimentación Dinámica:** Permite apartarse temporalmente de la configuración global para probar otro modelo, una temperatura distinta o una personalidad concreta en una conversación específica, con la garantía de que el ajuste predeterminado no se verá alterado.
+- **Restablecimiento Inmediato:** En cualquier momento puede revertir el chat a los valores predeterminados globales con un solo clic.
+
+---
+
+## ⌨️ Atajos de Teclado y Acceso Rápido
+
+| Función | Atajo | Método Alternativo |
+| :--- | :---: | :--- |
+| **Panel de Global Defaults** | `F3` | Clic en el botón Global Defaults de la barra lateral |
+| **Panel de Chat Overrides** | `F2` | Clic en el botón de ajustes en la barra superior del Chat |
+
+---
+
+## 🚀 Cómo Usarlos
+
+1. **Configurar o modificar los valores predeterminados (`F3`):**
+   - Presione `F3` (o haga clic en el botón de la barra lateral) para abrir el panel **Global Defaults**.
+   - Ajuste al vuelo los parámetros clave o importe/exporte un perfil completo de ajustes.
+2. **Experimentar en un chat específico (`F2`):**
+   - Durante una conversación, presione `F2` para abrir el panel **Chat Overrides**.
+   - Seleccione un modelo alternativo o personalice las directivas para una prueba puntual.
+3. **Restablecer la sesión:**
+   - Haga clic en el botón de restablecimiento en la barra de overrides para eliminar las modificaciones temporales y volver a los valores globales.

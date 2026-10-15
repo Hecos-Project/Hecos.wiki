@@ -4,19 +4,48 @@
 
 # 🎚️ 25. Global Presets
 
-Global Presets are a powerful feature in Hecos that allow users to save, manage, and instantly switch between comprehensive system configurations.
+**Global Presets** and their companion **Overrides** form a core architecture in Hecos that enables users to manage, save, and toggle system-wide configurations, maintaining a clean distinction between **global system defaults** and **temporary session overrides**.
+
+---
 
 ## What are Global Presets?
-A Global Preset is a snapshot of all your essential configuration settings (such as AI Router logic, Audio Generation presets, Video settings, and Sandbox configurations) wrapped into a single unified profile. Instead of manually tweaking each individual setting, you can apply a Global Preset to instantly adapt Hecos to your current task.
 
-## Key Features
-- **Centralized Management:** Manage all your presets from a unified interface in the Control Room.
-- **Export & Import:** Easily share your favorite setups with the community or back them up locally.
-- **Session Overrides:** You can temporarily override parts of a Global Preset directly from the chat interface without permanently altering the base preset.
+A Global Preset is a unified snapshot of your core environment settings (including default LLM models, AI Router parameters, system prompts, audio/TTS engines, and sandbox rules).
 
-## How to Use Them
-1. Open the **Control Room**.
-2. Navigate to the **Global Presets** section.
-3. Click **New Preset** to capture your current environment settings, or select an existing one.
-4. Name and configure your preset, then save it.
-5. You can activate any preset instantly with a single click.
+Rather than tweaking individual module settings across multiple menus, Hecos provides two dedicated, complementary control panels:
+
+---
+
+## 🎛️ The Two Configuration Layers
+
+### 1. Global Defaults Panel (Sidebar – Shortcut `F3`)
+- **Role:** Governs the **system-wide default values**.
+- **Central Hub Integration:** This sidebar drawer connects directly to the **Central Hub** configuration core. It lets you tweak essential system defaults on the fly (primary model, default persona, voice, routing logic) without having to drill down into the Central Hub settings.
+- **Snapshots & Portability:** Captures your current configuration into reusable and shareable preset files (`.global_preset.json`).
+
+### 2. Chat Overrides Panel (Session Overrides – Shortcut `F2`)
+- **Role:** Handles **session-level overrides** isolated strictly to the active chat conversation.
+- **Dynamic Experimentation:** Allows you to temporarily deviate from global defaults to test different models, higher temperatures, or experimental personas inside a specific chat, without ever modifying or corrupting your base global settings.
+- **Instant Reset:** You can wipe session overrides and snap back to global defaults with a single click at any time.
+
+---
+
+## ⌨️ Keyboard Shortcuts & Quick Access
+
+| Feature | Shortcut | Alternative Method |
+| :--- | :---: | :--- |
+| **Global Defaults Panel** | `F3` | Click the Global Defaults button in the sidebar |
+| **Chat Overrides Panel** | `F2` | Click the sliders/override icon in the chat topbar |
+
+---
+
+## 🚀 How to Use Them
+
+1. **Configure or update system defaults (`F3`):**
+   - Press `F3` (or click the sidebar button) to open the **Global Defaults** panel.
+   - Adjust core defaults on the fly, or export/import preset snapshots to instantly retool your workspace.
+2. **Experiment within a single chat (`F2`):**
+   - While chatting, press `F2` to slide open the **Chat Overrides** panel.
+   - Select an alternate model, adjust creativity, or load an alternative persona for testing.
+3. **Reset session overrides:**
+   - Click the reset button in the session overrides header to clear temporary overrides and return directly to your global defaults.
