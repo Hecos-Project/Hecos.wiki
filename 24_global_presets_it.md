@@ -1,9 +1,13 @@
-# 25. Global Presets
+[[ 🇬🇧 English | 24_global_presets_en ]] | [[ 🇮🇹 Italiano | 24_global_presets_it ]] | [[ 🇪🇸 Español | 24_global_presets_es ]]
 
-I Global Presets (Preset Globali) sono una nuova e potente funzionalit� di Hecos che permette agli utenti di salvare, gestire e cambiare istantaneamente configurazioni di sistema complete.
+---
+
+# 🎚️ 25. Global Presets
+
+I **Global Presets** (Preset Globali) sono una potente funzionalità di Hecos che permette agli utenti di salvare, gestire e cambiare istantaneamente configurazioni di sistema complete.
 
 ## Cosa sono i Global Presets?
-Un Global Preset � un'"istantanea" di tutte le tue impostazioni di configurazione essenziali (come le logiche dell'AI Router, i preset di Generazione Audio, le impostazioni Video e le configurazioni della Sandbox) racchiuse in un singolo profilo unificato. Invece di modificare manualmente ogni singola impostazione, puoi applicare un Global Preset per adattare istantaneamente Hecos al tuo compito attuale.
+Un Global Preset è un'"istantanea" di tutte le tue impostazioni di configurazione essenziali (come le logiche dell'AI Router, i preset di Generazione Audio, le impostazioni Video e le configurazioni della Sandbox) racchiuse in un singolo profilo unificato. Invece di modificare manualmente ogni singola impostazione, puoi applicare un Global Preset per adattare istantaneamente Hecos al tuo compito attuale.
 
 ## Caratteristiche Principali
 - **Gestione Centralizzata:** Gestisci tutti i tuoi preset da un'interfaccia unificata nella Control Room.

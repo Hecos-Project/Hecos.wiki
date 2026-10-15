@@ -31,8 +31,8 @@
 - [[🔌 22. Universal Tool Hub (MCP)|21_mcp_en]]
 - [[🔑 23. Key Manager & Failover|22_keymanager_en]]
 - [[🛠️ 24. Hardware Troubleshooting|23_troubleshooting_en]]
-- [[?? 25. Global Presets|24_global_presets_en]]
-- [[?? 26. Hecos Presenter|25_presenter_en]]
+- [[🎚️ 25. Global Presets|24_global_presets_en]]
+- [[🎙️ 26. Hecos Presenter|25_presenter_en]]
 
 **Packages**
 - [[📋 Lists Management|pkg_01_lists_en]]
@@ -69,8 +69,8 @@
 - [[🔌 22. Universal Tool Hub (MCP)|21_mcp_it]]
 - [[🔑 23. Key Manager & Failover|22_keymanager_it]]
 - [[🛠️ 24. Risoluzione Problemi Hardware|23_troubleshooting_it]]
-- [[?? 25. Global Presets|24_global_presets_it]]
-- [[?? 26. Hecos Presenter|25_presenter_it]]
+- [[🎚️ 25. Global Presets|24_global_presets_it]]
+- [[🎙️ 26. Hecos Presenter|25_presenter_it]]
 
 **Pacchetti**
 - [[📋 Gestione Liste|pkg_01_lists_it]]
@@ -105,8 +105,8 @@
 - [[🔑 23. Key Manager & Failover|22_keymanager_es]]
 - [[🛠️ 24. Resolución de Problemas|23_troubleshooting_es]]
 
-- [[?? 25. Global Presets|24_global_presets_es]]
-- [[?? 26. Hecos Presenter|25_presenter_es]]
+- [[🎚️ 25. Global Presets|24_global_presets_es]]
+- [[🎙️ 26. Hecos Presenter|25_presenter_es]]
 
 **Paquetes**
 - [[📋 Gestión de Listas|pkg_01_lists_es]]
