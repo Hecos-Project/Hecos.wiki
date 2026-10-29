@@ -74,12 +74,19 @@ The Hecos WebUI is elegantly divided into five main areas, each with a specific 
 
 ![Hecos - Helping Companion System](https://github.com/Hecos-Project/Hecos-Assets/blob/main////016_Hecos_Drive_FileManager_002.png?raw=true)
 
-## 🔌 Built-in System Modules
-Hecos includes native, robust modules ready out of the box to control your workspace:
-- **PC Automation & Browser Automation**: Deep operating system bridging and browser control execution loops to handle tasks, extract data, and script actions natively.
-- **Messenger Bridges & Mail Integrations**: Dedicated modules to orchestrate incoming and outgoing communications across multiple chat networks and email setups seamlessly.
-- **Centralized Backup** — A one-click solution to safely store your entire configuration, workspace files, installed modules, and memories.
-- **Hecos Proxy** — An integrated local routing proxy to bypass web restrictions and securely connect isolated modules to the internet.
+## 📦 Modular Architecture & The Hecos Store
+
+While essential baseline services such as the **Hecos Proxy** (for secure local routing and module network isolation) and the **Presenter** (real-time voice briefings, event commentary, and live logging) remain natively integrated into the Core engine, Hecos is built around an infinitely extensible modular ecosystem managed by the **Hecos Package Manager (HPM)**.
+
+Nearly all platform capabilities are distributed as standalone, sandboxed `.hpkg` packages:
+- **PC & Browser Automation**: Deep operating system bridging, window control, and web scraping loops.
+- **Net Search**: Autonomous uncensored retrieval across the clear and dark web.
+- **Communications**: Multi-network Messenger bridges and Mail orchestration.
+- **Productivity & Office**: Dynamic Lists, Reminders, Calendar, Document Reader, and Document Maker suites.
+- **System Tooling**: Centralized Backup snapshots, SysNet tools, and Control Room telemetry widgets.
+- **Intelligence & Training**: Interactive Playbooks (guided training, language coaching, roleplays) and custom Soul presets.
+
+👉 **Explore & Update:** For new extensions, community add-ons, and package updates, browse the official **[Hecos Store](https://hecos-project.github.io/store/)** directly inside the WebUI or via the online catalog.
 
 ## 🔒 Privacy and Local Intelligence
 Unlike many popular assistants, Hecos puts your privacy first. Many of its features are designed to run directly on your computer (**locally** via tools like Ollama or KoboldCpp). This means your data, semantic memory vaults, and conversations stay with you, without necessarily traveling over the internet.

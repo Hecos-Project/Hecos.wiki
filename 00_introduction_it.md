@@ -74,12 +74,19 @@ La WebUI di Hecos è elegantemente suddivisa in cinque aree principali, ciascuna
 
 ![Hecos - Helping Companion System](https://github.com/Hecos-Project/Hecos-Assets/blob/main////016_Hecos_Drive_FileManager_002.png?raw=true)
 
-## 🔌 Moduli di Sistema Integrati
-Hecos include moduli nativi e robusti pronti all'uso per controllare il tuo spazio di lavoro:
-- **Automazione PC e Browser**: Integrazione profonda con il sistema operativo ed esecuzione di cicli di controllo del browser per gestire attività, estrarre dati e scrivere script per azioni in modo nativo.
-- **Ponti di Messaggistica ed Integrazioni Email**: Moduli dedicati per orchestrare le comunicazioni in entrata e in uscita su più reti di chat e configurazioni email in modo trasparente.
-- **Backup Centralizzato** — Una soluzione con un clic per archiviare in sicurezza l'intera configurazione, i file del workspace, i moduli installati e le memorie.
-- **Hecos Proxy** — Un proxy di routing locale integrato per aggirare le restrizioni web e connettere in modo sicuro i moduli isolati a Internet.
+## 📦 Architettura Modulare & L'Ecosistema dello Store
+
+Mentre i servizi essenziali di base come l'**Hecos Proxy** (per il routing locale sicuro e l'isolamento di rete dei moduli) e il **Presenter** (briefing vocali in tempo reale, commento eventi e logging) rimangono nativamente integrati nel motore Core, Hecos è progettato attorno a un ecosistema infinitamente estendibile gestito dall'**Hecos Package Manager (HPM)**.
+
+La quasi totalità delle capacità della piattaforma è distribuita sotto forma di pacchetti autonomi e isolati in formato `.hpkg`:
+- **Automazione PC & Browser**: Integrazione profonda con il sistema operativo, controllo finestre e flussi di automazione web.
+- **Net Search**: Motore autonomo di ricerca e recupero file senza censure su clear e dark web.
+- **Comunicazione**: Ponti Messenger multi-network e orchestrazione della posta elettronica.
+- **Produttività & Ufficio**: Liste dinamiche, Promemoria, Calendario, Document Reader e suite Document Maker.
+- **Strumenti di Sistema**: Backup centralizzato con un clic, utility SysNet e widget di telemetria per la Control Room.
+- **Intelligenza & Training**: Playbook interattivi (simulazioni guidate, personal coach, roleplay) e preset Soul personalizzati.
+
+👉 **Esplora & Aggiorna:** Per scoprire nuovi moduli, temi, estensioni e aggiornamenti ufficiali, consulta l'**[Hecos Store](https://hecos-project.github.io/store/)** direttamente dalla WebUI o tramite il catalogo online.
 
 ## 🔒 Privacy e Intelligenza Locale
 A differenza di molti assistenti popolari, Hecos mette la tua privacy al primo posto. Molte delle sue funzionalità sono progettate per essere eseguite direttamente sul tuo computer (**localmente** tramite strumenti come Ollama o KoboldCpp). Questo significa che i tuoi dati, i tuoi caveau di memoria semantica e le tue conversazioni rimangono con te, senza viaggiare necessariamente su Internet.
