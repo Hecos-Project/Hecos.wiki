@@ -71,11 +71,13 @@ To do this, you just need to use a special node:
 
 ## 📖 Complete Catalog of Direct Commands
 
-Here is the complete list of all direct commands integrated into Hecos, categorized. Each command includes its description, alternative aliases, and 3 practical examples of usage.
+Here is the complete list of all direct commands integrated into Hecos, categorized. Each command includes its description, alternative aliases, and practical examples of usage.
+
+---
 
 ### 1. System Commands (CORE Category)
 
-These are the fundamental commands for managing the Hecos application, the chat session, and system configurations.
+These are the fundamental commands for managing the Hecos application, the chat session, generated documents, and system configurations.
 
 | Base Command | Alternative Aliases | Description |
 | :--- | :--- | :--- |
@@ -85,6 +87,11 @@ These are the fundamental commands for managing the Hecos application, the chat 
 | `/config get` | | Reads an internal configuration value using dot notation (e.g., `category.key`). |
 | `/config set` | | Temporarily sets a configuration value in RAM memory. |
 | `/reload` | `/reload_commands` | Forces a reload of the command registry (useful after installing new plugins). |
+| `/diagnostics` | `/diag`, `/diagnosi` | Runs a comprehensive hardware and software health check (CPU, RAM, GPU VRAM, storage, backend, plugins) producing a Markdown report. |
+| `/show` | `/file`, `/anteprima` | Displays an interactive preview of a local file in chat (with Visual Editor button for HTML documents). |
+| `/docs` | `/documenti`, `/docs_list` | Lists all generated documents in `media/documents` with clickable links, file size, and image count. |
+| `/info` | `/module info`, `/pkg info` | Shows the capability card for an installed module or package. |
+| `/copyright` | `/author`, `/credits` | Displays Hecos authorship, license, and copyright details. |
 
 #### Practical Examples:
 * **`/help`**
@@ -98,146 +105,219 @@ These are the fundamental commands for managing the Hecos application, the chat 
 * **`/clear`**
   1. `/clear` (empties the current chat screen)
   2. `/pulisci` (clears the conversation context)
-  3. `/reset` (starts a conversation from scratch)
+  3. `/reset` (starts a fresh conversation)
 * **`/config get`**
   1. `/config get ai.model` (shows the configured AI model)
-  2. `/config get reminder.reminder_mode` (shows the current reminder alert mode)
-  3. `/config get system.theme` (shows the interface theme)
+  2. `/config get reminder.reminder_mode` (shows how reminders are alerted)
+  3. `/config get system.theme` (shows interface theme)
 * **`/config set`**
-  1. `/config set ai.model gemini/gemini-2.0-flash` (temporarily sets the model to Gemini 2.0 Flash)
-  2. `/config set reminder.max_reminders 30` (limits active reminders to 30)
-  3. `/config set system.theme dark` (changes the UI theme to dark)
+  1. `/config set ai.model masska129/gemma-4-abliterated:12b-qat` (temporarily overrides the model)
+  2. `/config set reminder.max_reminders 30` (caps max active reminders at 30)
+  3. `/config set system.theme dark` (switches UI theme to dark)
 * **`/reload`**
   1. `/reload` (reloads all registered commands)
-  2. `/reload_commands` (updates the autocomplete list)
-  3. `/reload` (run if a newly loaded plugin does not appear in autocomplete)
+  2. `/reload_commands` (refreshes autocomplete palette)
+  3. `/reload` (use if a newly loaded plugin does not show up)
+* **`/diagnostics`**
+  1. `/diagnostics` (runs full system diagnostics report)
+  2. `/diag` (quick shortcut for diagnostics)
+* **`/show`**
+  1. `/show C:\Hecos\hecos\media\documents\report.html` (opens preview for the specified document)
+  2. `/show my_document.html` (searches for the file automatically in `media/documents`)
+* **`/docs`**
+  1. `/docs` (lists all available generated documents)
+  2. `/docs invoice` (filters documents containing the word "invoice")
 
 ---
 
-### 2. Flow Commands (FLOWS Category)
+### 2. Payload and Token Control Commands (PAYLOAD Category)
 
-These commands allow you to list, run, and check the status of automation pipelines created in the **Flows** section.
+These commands allow you to **inspect and dynamically control the payload composition** sent to the LLM model. Because the plugin ecosystem generates function JSON schemas totaling up to **~85,000 characters (~25,000 tokens)**, these toggles allow you to eliminate latency, optimize VRAM, and achieve instant responses from local models.
+
+| Base Command | Alternative Aliases | Description |
+| :--- | :--- | :--- |
+| `/payload` | `/context`, `/tokens` | Displays a detailed summary card showing active session toggles and byte/token counts of the last LLM request. |
+| `/tools` | `/tools on`, `/tools off`, `/tools_toggle`, `/fc` | Enables or disables injecting function calling JSON tool schemas into the model prompt. |
+| `/notools` | `/notool`, `/disable_tools` | Instantly disables tool schemas, freeing ~25,000 tokens for maximum inference speed and zero overhead. |
+| `/sendtools` | `/enable_tools` | Re-enables tool schemas when you want the AI to call plugins, search tools, or file helpers. |
+| `/nosoul` | `/raw`, `/pure_llm` | Disables personality directives and persona instructions (Pure LLM mode for neutral, zero-shot responses). |
+| `/memory` | `/memory on`, `/memory off`, `/memoria` | Enables or disables injecting conversation history and memory vault blocks into the prompt. |
+| `/nomemory` | `/nomem` | Disables memory and past history for isolated single-turn prompts. |
+
+#### Practical Examples:
+* **`/payload`**
+  1. `/payload` (inspects characters and token estimates sent in the latest turn)
+  2. `/context` (checks whether Tools, Soul, and Memory toggles are ON or OFF)
+  3. `/tokens` (verifies prompt overhead)
+* **`/tools` / `/notools` / `/sendtools`**
+  1. `/notools` (strips all tool schemas immediately: local models respond in sub-seconds)
+  2. `/tools off` (same effect as `/notools`)
+  3. `/tools on` or `/sendtools` (re-enables external tool execution and SearXNG web searches)
+* **`/nosoul` (and `/soul on`)**
+  1. `/nosoul` (disables persona character conditioning: LLM answers objectively and cleanly)
+  2. `/raw` (activates Pure LLM mode without soul prefixes)
+  3. `/soul on` (re-enables active personality traits and style directives)
+* **`/memory` / `/nomemory`**
+  1. `/nomemory` (omits past chat turns from the prompt: ideal for switching topics cleanly)
+  2. `/memory off` (pure zero-shot query without memory vault recalls)
+  3. `/memory on` (restores conversational history continuity)
+
+---
+
+### 3. Audio & Speech Synthesis Commands (AUDIO Category)
+
+Commands dedicated to the audio subsystem and direct text-to-speech synthesis.
+
+| Base Command | Alternative Aliases | Description |
+| :--- | :--- | :--- |
+| `/speak` | `/tts`, `/say`, `/parla`, `/voce` | Direct TTS speech synthesis bypassing the LLM (immediately pronounces the specified text with the active voice). |
+
+#### Practical Examples:
+* **`/speak`**
+  1. `/speak Hello Tony, all core systems are running at peak efficiency!` (synthesizes audio with the active TTS engine)
+  2. `/tts Hello world, testing audio synthesis pipeline` (quick pronunciation test)
+  3. `/say Warning: system battery level below 20 percent` (instant voice alert)
+
+---
+
+### 4. Package Manager Commands (HPM Category)
+
+Commands modeled after standards like `npm` or `pip` to manage Hecos modular packages and extensions.
+
+| Base Command | Alternative Aliases | Description |
+| :--- | :--- | :--- |
+| `/hpm list` | | Lists all installed packages in the system with version and author details. |
+| `/hpm info <id>` | | Displays capability card and metadata for a specific package. |
+| `/hpm search <query>` | | Searches the remote Hecos Package Store catalog. |
+| `/hpm install <id>` | | Downloads and installs a package from the official Store. |
+| `/hpm uninstall <id>` | | Safely uninstalls an installed package. |
+| `/hpm update <id\|all>` | | Updates a package (or all packages with `all`) to the latest version. |
+
+#### Practical Examples:
+* **`/hpm list`**
+  1. `/hpm list` (displays installed package registry)
+* **`/hpm search`**
+  1. `/hpm search vision` (searches for computer vision extensions)
+  2. `/hpm search weather` (searches for weather modules)
+* **`/hpm install` / `/hpm update`**
+  1. `/hpm install net_search` (installs the web search package)
+  2. `/hpm update all` (updates all installed packages to their latest release)
+  3. `/hpm info calendar` (shows detailed documentation and tools for the calendar package)
+
+---
+
+### 5. Flow Commands (FLOWS Category)
+
+These commands allow you to list, run, and monitor automation flows created in the **Flows** editor.
 
 | Base Command | Alternative Aliases | Description |
 | :--- | :--- | :--- |
 | `/flow list` | `/flows`, `/flow ls` | Lists all available flows saved in the workspace (`workspace/flows/`). |
-| `/flow run` | `/flow exec` | Runs a specific flow immediately by name. |
+| `/flow run` | `/flow exec` | Executes a specific flow immediately by name. |
 | `/flow trigger` | `/trigger` | Manually triggers a specific flow (works identically to run). |
-| `/flow status` | `/flow log` | Shows the last execution log (the result of the last run) of a flow. |
+| `/flow status` | `/flow log` | Shows the last execution log (result) of a specific flow. |
 
 #### Practical Examples:
 * **`/flow list`**
-  1. `/flow list` (lists flows with their trigger type and active/inactive status)
-  2. `/flows` (lists all flow YAML files quickly)
-  3. `/flow ls` (shows a compact list of flows)
+  1. `/flow list` (lists flows with trigger type and active/inactive status)
+  2. `/flows` (quick view of flow YAML files)
+  3. `/flow ls` (compact flow listing)
 * **`/flow run`**
-  1. `/flow run morning_routine` (executes the scheduled morning routine immediately)
-  2. `/flow run check_weather_alert` (runs the weather checking flow)
-  3. `/flow exec turn_off_everything` (runs the system shutdown flow)
+  1. `/flow run morning_routine` (triggers the scheduled morning routine)
+  2. `/flow run check_weather_alert` (runs the weather check flow)
+  3. `/flow exec turn_off_everything` (runs a shutdown sequence flow)
 * **`/flow status`**
-  1. `/flow status morning_routine` (shows if the morning routine succeeded or failed)
-  2. `/flow log check_weather_alert` (prints execution logs and errors for the weather check)
-  3. `/flow status data_backup` (reads the log of the backup flow)
+  1. `/flow status morning_routine` (verifies whether the routine executed successfully)
+  2. `/flow log check_weather_alert` (inspects debug logs of the latest run)
+  3. `/flow status backup_data` (reads backup execution log)
 
 ---
 
-### 3. Plugin Commands (PLUGINS Category)
+### 6. Plugin Commands (PLUGINS Category)
 
-These commands are exposed by the various optional modules enabled in Hecos.
+These commands are exposed by the various modular plugins enabled in Hecos.
 
 | Base Command | Alternative Aliases | Description |
 | :--- | :--- | :--- |
-| `/soul` | `/persona`, `/personality` | Changes the active AI soul/personality (e.g., professional, playful, etc.). |
-| `/souls` | `/personas` | Lists all installed souls/personalities in the system. |
-| `/calendar` | `/calendario`, `/appuntamenti` | Lists upcoming events from the Hecos Calendar. |
+| `/soul` | `/persona`, `/personality` | Switches the active Hecos persona (e.g. `/soul Motoko`) or manages state (`/soul on` / `/soul off`). |
+| `/souls` | `/personas` | Lists all installed personalities in the system. |
+| `/calendar` | `/calendario`, `/appuntamenti` | Shows upcoming events saved in the Hecos calendar. |
 | `/img` | `/image`, `/photo`, `/foto` | Generates an AI image from a text description. |
-| `/list` | `/lists`, `/liste` | Lists all active lists (Shopping, Todo, etc.). |
-| `/lista` | | Shows all items inside a specific list. |
+| `/list` | `/lists`, `/liste` | Shows all saved lists (Groceries, To-Do, etc.). |
+| `/lista` | | Shows all items inside a specific named list. |
 | `/list add` | `/lista aggiungi` | Adds an item to a list (creates the list if it doesn't exist). |
-| `/list done` | `/lista spunta` | Marks an item as checked/completed in a list. |
-| `/reminder` | `/ricorda`, `/promemoria` | Schedules a new reminder using natural language time expressions. |
-| `/reminders` | `/promemoria list` | Lists all active reminders along with their unique IDs. |
-| `/weather` | `/meteo`, `/tempo` | Shows current weather conditions or forecasts for a city. |
+| `/list done` | `/lista spunta` | Marks an item as done / checked off in a list. |
+| `/reminder` | `/ricorda`, `/promemoria` | Sets a reminder with natural language date/time parsing. |
+| `/reminders` | `/promemoria list` | Lists all active reminders with their unique 8-character IDs. |
+| `/meteo` | `/weather`, `/tempo` | Shows current weather conditions or forecasts for a city. |
 
 #### Practical Examples:
 * **`/soul`**
-  1. `/soul Motoko` (switches active personality to "Motoko")
+  1. `/soul Motoko` (switches to the "Motoko" personality)
   2. `/persona 2` (switches to the second personality in the list)
-  3. `/personality Jarvis` (switches personality to "Jarvis" style)
+  3. `/soul off` (disables personality directives in favor of Pure LLM mode)
 * **`/calendar`**
-  1. `/calendar` (shows the agenda for the next few days)
-  2. `/calendario` (shows upcoming events)
-  3. `/appuntamenti` (lists today's appointments)
+  1. `/calendar` (shows upcoming schedule for the next few days)
+  2. `/calendario` (displays next appointments)
+  3. `/appuntamenti` (lists today's events)
 * **`/img`**
-  1. `/img a little space kitten wearing an astronaut helmet` (generates the image)
-  2. `/photo cyberpunk portrait of a girl, neon lights, 8k` (generates a photo-style render)
-  3. `/foto oil painting of a sunset over the sea` (generates an art style render)
+  1. `/img a cute kitten in deep space wearing an astronaut helmet` (generates the image)
+  2. `/photo cyberpunk girl portrait, neon lights, 8k resolution` (generates an artistic photo)
+  3. `/foto sunset over the ocean, oil painting style` (generates a digital painting)
 * **`/list` / `/lista` / `/list add` / `/list done`**
-  1. `/list add Shopping Eggs` (adds "Eggs" to "Shopping" list)
-  2. `/lista Shopping` (shows items inside the "Shopping" list)
-  3. `/list done Shopping Eggs` (marks "Eggs" as completed/purchased)
+  1. `/list add Groceries Bread` (adds "Bread" to the "Groceries" list)
+  2. `/lista Groceries` (shows items in "Groceries")
+  3. `/list done Groceries Bread` (marks "Bread" as completed)
 * **`/reminder` / `/reminders`**
-  *(See the dedicated section below for detailed usage details)*
-  1. `/reminder buy milk at 18:30` (sets a reminder for 18:30 today)
-  2. `/reminders` (lists active reminders and their short IDs)
-  3. `/ricorda call mom in 15 minutes` (sets a relative reminder)
-* **`/weather`**
-  1. `/weather London` (shows the weather for London)
-  2. `/meteo Milan` (shows the weather for Milan in Italian)
-  3. `/weather` (shows the weather for the default configured home city)
+  *(See detailed section below for reminder syntax)*
+  1. `/reminder pick up dry cleaning at 17:45` (sets a reminder for 17:45 today)
+  2. `/reminders` (lists active reminders with IDs to cancel or check them)
+  3. `/ricorda call Mark in 15 minutes` (sets a relative reminder)
+* **`/meteo`**
+  1. `/weather London` (shows weather for London)
+  2. `/meteo Rome` (shows weather for Rome)
+  3. `/tempo` (shows weather for the default city configured in system.yaml)
 
 ---
 
-## ⏰ Deep Dive: Using Reminders (`/reminder` vs `/reminder.set_reminder`)
+## ⏰ Focus: How to use Reminders (`/reminder` vs `/reminder.set_reminder`)
 
-The reminder plugin exposes two ways to be invoked via direct commands. Understanding the difference is key to avoiding syntax errors.
+The reminder plugin can be invoked in two ways via direct commands. Understanding the difference is essential to avoid syntax errors.
 
 ### 1. The Friendly Command: `/reminder`
-This command is built for human interaction. It uses a smart natural language parser that analyzes your input string, extracts the time/date and the reminder text, and registers it.
+Designed for humans, it uses a smart natural language parser to extract date, time, and title automatically.
 
-* **Syntax:** `/reminder <what to remind> at/in/on <time/date>`
-* **How it works:** The system reads everything after the command, looks for prepositions like "at", "in", "on", "alle", "tra", "il", and calculates the correct trigger date automatically.
+* **Syntax:** `/reminder <title> at/in <time/date>`
+* **How it works:** It scans for keywords like "at", "in", "on", "tomorrow" and calculates the exact timestamp.
 
-#### Correct Examples:
-1. **`/reminder pick up dry cleaning at 17:45`** (sets a reminder for 17:45 today)
-2. **`/ricorda turn off the oven in 20 minutes`** (sets a relative reminder expiring in exactly 20 minutes)
-3. **`/promemoria call doctor on 25/08 at 09:00`** (sets a reminder for a specific future date and time)
-4. **`/reminder take the cake out of the oven in 30 minutes --interactive`** (append `--interactive` or `-i` to force an interactive reminder that loops the alarm until explicitly stopped or snoozed)
+#### Usage Examples:
+1. **`/reminder pick up dry cleaning at 17:45`** (sets reminder for today at 17:45)
+2. **`/ricorda turn off the oven in 20 minutes`** (relative timer expiring in 20 minutes)
+3. **`/promemoria mom birthday on 25/08 at 09:00`** (future specific date)
+4. **`/reminder take cake out of oven in 30 minutes --interactive`** (uses `--interactive` / `-i` flag to sound continuously until dismissed)
 
 > [!TIP]
-> If you want to check active reminders or cancel one of them, type `/reminders`. It will show all active reminders with their 8-character IDs. You can cancel a reminder using the auto-generated `/reminder.cancel_reminder <ID>` command (e.g., `/reminder.cancel_reminder a1b2c3d4`).
+> Type `/reminders` to view all active reminders with their 8-character IDs. You can cancel any reminder with `/reminder.cancel_reminder <ID>` (e.g. `/reminder.cancel_reminder a1b2c3d4`).
 
 ---
 
-### 2. The Technical/Auto-Generated Command: `/reminder.set_reminder`
-This command belongs to the auto-generated commands category (see below) and maps directly to the internal Python function signature.
+### 2. The Auto-generated Technical Command: `/reminder.set_reminder`
+Bound directly to the plugin's internal Python method.
 
-* **Why it fails in Chat:** The Python function expects separate parameters: `title` and `when`. If you type `/reminder.set_reminder buy milk at 18:30`, the command executor assigns the entire string `"buy milk at 18:30"` to the first parameter (`title`), leaving the second required parameter (`when`) empty. This results in a syntax error:
-  `❌ Incorrect arguments for /reminder.set_reminder` (missing required argument 'when').
-* **When to use it:** It is extremely useful in **Flows**, where parameters are explicitly mapped into separate fields, or for calling tools that only accept a single argument.
+* **Why avoid it in interactive chat:** It expects distinct structured parameters (`title`, `when`). Passing `"buy milk at 18:30"` as a raw string maps everything to `title`, causing an error: `❌ Missing required argument 'when'`.
+* **When to use it:** Perfect inside **Flows** where parameters are passed via individual structured node inputs.
 
 ---
 
 ## ⚙️ Advanced Auto-Generated Commands (`/<tag>.<method>`)
 
-Hecos features a special capability: **it automatically generates a direct command for every tool method exposed by any plugin or module**, in the format:
+Hecos automatically generates a direct command for every single tool method across all loaded plugins, formatted as:
 `/<plugin_tag>.<method_name>`
 
-These commands are intended for developers and automation flows, but are available to use in chat or the Spotlight.
+### How they work:
+When executing `/<tag>.<method> <arguments>`, Hecos passes the trailing text as the **first parameter** to the plugin function. If the method requires a single parameter, it works out of the box!
 
-### How do they work?
-When you type a command like `/<tag>.<method> <arguments>`, Hecos takes the text following the command and passes it as the **first positional argument** to the underlying Python method. If the method requires only one parameter, it will work immediately.
-
-#### Popular Auto-Generated Commands:
-* **`/executor.reboot_system`** (restarts Hecos)
-  * Example 1: `/executor.reboot_system` (restarts immediately, no arguments required)
-  * Example 2: `/executor.reboot_system`
-  * Example 3: `/executor.reboot_system`
-* **`/executor.kill_process`** (kills a Windows process by name)
-  * Example 1: `/executor.kill_process chrome.exe` (terminates Google Chrome)
-  * Example 2: `/executor.kill_process notepad` (closes Notepad)
-  * Example 3: `/executor.kill_process vlc` (closes VLC player)
-* **`/browser.open_url`** (opens a page in the AI-controlled browser)
-  * Example 1: `/browser.open_url https://www.google.com` (opens Google)
-  * Example 2: `/browser.open_url https://wikipedia.org` (opens Wikipedia)
-  * Example 3: `/browser.open_url localhost:7070` (opens the local Hecos WebUI)
+#### Common Examples:
+* **`/executor.reboot_system`** (reboots Hecos runtime immediately)
+* **`/executor.kill_process <name>`** (terminates a Windows process: e.g. `/executor.kill_process chrome.exe`)
+* **`/browser.open_url <url>`** (navigates AI browser to an URL: e.g. `/browser.open_url https://wikipedia.org`)

@@ -23,6 +23,13 @@ Invece di riconfigurare manualmente i singoli moduli uno alla volta, Hecos offre
 - **Integrazione con Central Hub:** Questo pannello laterale è collegato direttamente alle impostazioni del **Central Hub**. Permette di modificare al volo i parametri più importanti di sistema (modello principale, personalità predefinita, voce, routing) senza dover navigare tra le varie sezioni del Central Hub.
 - **Salvataggio & Snapshot:** Cattura l'intero assetto operativo in un profilo riutilizzabile ed esportabile (`.global_preset.json`).
 
+
+### 3. Payload & Tools Control (Gestione dei Token e Schemi)
+I pannelli integrano la sezione dedicata **Payload & Tools Control** che consente di definire granularmente cosa inviare al modello LLM ad ogni turno:
+- **Function Calling Tools (JSON Schemas):** Abilita o disabilita l'invio degli schemi delle funzioni dei plugin (fino a ~25.000 token). Disattivandoli si ottengono risposte fulminee e zero sovraccarico di contesto.
+- **Soul & Personality Directives:** Inietta o esclude le direttive di tono, stile e carattere dell'anima attiva (permette di operare in modalità "Pure LLM").
+- **Memory Vault & History:** Controlla l'inclusione della cronologia pregressa e dei richiami di memoria a lungo termine per turni di dialogo isolati a turno singolo.
+
 ### 2. Pannello Chat Overrides (Session Overrides – Tasto `F2`)
 - **Ruolo:** Gestisce le **sovrascritture di sessione** dedicate esclusivamente alla chat corrente.
 - **Sperimentazione Dinamica:** Consente di deviare temporaneamente dalla configurazione globale per testare al volo un modello diverso, una temperatura differente o una personalità specifica in una determinata conversazione, con la garanzia che il preset di default non venga mai alterato.

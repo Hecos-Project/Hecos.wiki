@@ -23,6 +23,13 @@ Rather than tweaking individual module settings across multiple menus, Hecos pro
 - **Central Hub Integration:** This sidebar drawer connects directly to the **Central Hub** configuration core. It lets you tweak essential system defaults on the fly (primary model, default persona, voice, routing logic) without having to drill down into the Central Hub settings.
 - **Snapshots & Portability:** Captures your current configuration into reusable and shareable preset files (`.global_preset.json`).
 
+
+### 3. Payload & Tools Control (Token & Prompt Overhead Optimization)
+Both panels integrate the dedicated **Payload & Tools Control** section, allowing you to configure exactly what components are injected into the LLM prompt:
+- **Function Calling Tools (JSON Schemas):** Enable or disable injecting plugin tool schemas (saving up to ~25,000 prompt tokens). Turning this off maximizes inference speed and eliminates prompt bloat.
+- **Soul & Personality Directives:** Injects or omits persona style and tone directives (allows running in clean "Pure LLM" mode).
+- **Memory Vault & History:** Controls whether past turns and long-term memory vault context are sent, enabling single-turn isolated queries.
+
 ### 2. Chat Overrides Panel (Session Overrides – Shortcut `F2`)
 - **Role:** Handles **session-level overrides** isolated strictly to the active chat conversation.
 - **Dynamic Experimentation:** Allows you to temporarily deviate from global defaults to test different models, higher temperatures, or experimental personas inside a specific chat, without ever modifying or corrupting your base global settings.

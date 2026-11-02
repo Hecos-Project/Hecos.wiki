@@ -71,11 +71,13 @@ Per farlo, ti basta usare un nodo speciale:
 
 ## 📖 Catalogo Completo dei Comandi Diretti
 
-Ecco l'elenco completo di tutti i comandi diretti integrati in Hecos, divisi per categoria. Ciascun comando include la descrizione, i suoi sinonimi (alias) e 3 esempi pratici d'uso.
+Ecco l'elenco completo di tutti i comandi diretti integrati in Hecos, divisi per categoria. Ciascun comando include la descrizione, i suoi sinonimi (alias) ed esempi pratici d'uso.
+
+---
 
 ### 1. Comandi di Sistema (Categoria CORE)
 
-Questi sono i comandi fondamentali per gestire l'applicazione Hecos, la chat e le configurazioni.
+Questi sono i comandi fondamentali per gestire l'applicazione Hecos, la chat, i documenti generati e le configurazioni di sistema.
 
 | Comando Base | Alias Alternativi | Descrizione |
 | :--- | :--- | :--- |
@@ -85,6 +87,11 @@ Questi sono i comandi fondamentali per gestire l'applicazione Hecos, la chat e l
 | `/config get` | | Legge un valore di configurazione interno usando la notazione a punti (es. `categoria.chiave`). |
 | `/config set` | | Imposta temporaneamente in memoria RAM un valore di configurazione. |
 | `/reload` | `/reload_commands` | Forza il ricaricamento del registro di tutti i comandi (utile dopo l'aggiunta di nuovi plugin). |
+| `/diagnostics` | `/diag`, `/diagnosi` | Esegue un checkup completo del sistema (CPU, RAM, GPU VRAM, storage, backend e plugin) generando un report Markdown. |
+| `/show` | `/file`, `/anteprima` | Mostra l'anteprima interattiva di un file locale in chat (con pulsante Visual Editor per file HTML). |
+| `/docs` | `/documenti`, `/docs_list` | Elenca tutti i documenti generati in `media/documents` con link cliccabili, peso e conteggio immagini. |
+| `/info` | `/module info`, `/pkg info` | Mostra la capability card dettagliata per un modulo o pacchetto installato. |
+| `/copyright` | `/author`, `/credits` | Mostra le informazioni su autore, licenza e copyright di Hecos. |
 
 #### Esempi pratici:
 * **`/help`**
@@ -104,17 +111,102 @@ Questi sono i comandi fondamentali per gestire l'applicazione Hecos, la chat e l
   2. `/config get reminder.reminder_mode` (mostra come vengono riprodotti i promemoria)
   3. `/config get system.theme` (mostra il tema dell'interfaccia)
 * **`/config set`**
-  1. `/config set ai.model gemini/gemini-2.0-flash` (imposta temporaneamente il modello a Gemini 2.0 Flash)
+  1. `/config set ai.model masska129/gemma-4-abliterated:12b-qat` (imposta temporaneamente il modello)
   2. `/config set reminder.max_reminders 30` (limita i promemoria massimi attivi a 30)
   3. `/config set system.theme dark` (cambia il tema dell'interfaccia in scuro)
 * **`/reload`**
   1. `/reload` (ricarica tutti i comandi registrati)
   2. `/reload_commands` (aggiorna la lista dell'autocompletamento)
   3. `/reload` (da usare se un nuovo plugin non viene visualizzato)
+* **`/diagnostics`**
+  1. `/diagnostics` (avvia la scansione e stampa il report completo dello stato dell'host)
+  2. `/diag` (scorciatoia rapida per la diagnostica)
+* **`/show`**
+  1. `/show C:\Hecos\hecos\media\documents\report.html` (apre l'anteprima del documento specificato)
+  2. `/show mio_documento.html` (cerca automaticamente il file in `media/documents`)
+* **`/docs`**
+  1. `/docs` (elenca tutti i documenti disponibili con link per aprirli)
+  2. `/docs rivista` (filtra i file che contengono la parola "rivista")
 
 ---
 
-### 2. Comandi dei Flussi (Categoria FLOWS)
+### 2. Comandi di Controllo Payload e Token (Categoria PAYLOAD)
+
+Questi comandi consentono di **ispezionare e controllare al volo la composizione del payload** inviato al modello LLM. Poiché il catalogo plugin genera schemi JSON delle funzioni fino a **~85.000 caratteri (~25.000 token)**, questi toggle permettono di azzerare la latenza, ottimizzare la VRAM e testare modelli locali con risposte istantanee.
+
+| Comando Base | Alias Alternativi | Descrizione |
+| :--- | :--- | :--- |
+| `/payload` | `/context`, `/tokens` | Mostra una card riassuntiva con lo stato dei toggle di sessione e il conteggio caratteri/token dell'ultimo invio all'LLM. |
+| `/tools` | `/tools on`, `/tools off`, `/tools_toggle`, `/fc` | Attiva o disattiva l'invio degli schemi JSON dei tool (Function Calling) al modello. |
+| `/notools` | `/notool`, `/disable_tools` | Disattiva immediatamente i tool JSON, liberando ~25.000 token per la massima velocità di inferenza. |
+| `/sendtools` | `/enable_tools` | Riattiva l'invio degli schemi JSON dei tool quando si desidera che l'AI utilizzi strumenti o ricerche. |
+| `/nosoul` | `/raw`, `/pure_llm` | Disattiva le direttive di personalità e carattere (modalità Pure LLM: risposte asettiche, logiche e zero-shot). |
+| `/memory` | `/memory on`, `/memory off`, `/memoria` | Attiva o disattiva l'inclusione della cronologia conversazione e dei richiami del vault di memoria nel prompt. |
+| `/nomemory` | `/nomem` | Disattiva la memoria e la cronologia pregressa per eseguire interrogazioni isolate a turno singolo. |
+
+#### Esempi pratici:
+* **`/payload`**
+  1. `/payload` (mostra quanti caratteri e token sono stati inviati nell'ultimo turno di chat)
+  2. `/context` (ispeziona lo stato attivo dei toggle Tools, Soul e Memory)
+  3. `/tokens` (verifica la stima dei token consumati dal prompt)
+* **`/tools` / `/notools` / `/sendtools`**
+  1. `/notools` (disattiva subito tutti i tool: il modello risponde in frazioni di secondo senza sovraccarico)
+  2. `/tools off` (stessa funzione di `/notools`)
+  3. `/tools on` oppure `/sendtools` (riabilita l'esecuzione di tool, ricerche SearXNG o modifiche file)
+* **`/nosoul` (e `/soul on`)**
+  1. `/nosoul` (disattiva il tono della persona attiva: l'LLM risponderà in modo puramente logico e neutrale)
+  2. `/raw` (attiva la modalità Pure LLM senza prefissi animici)
+  3. `/soul on` (riattiva il carattere e le istruzioni di stile della personalità attiva)
+* **`/memory` / `/nomemory`**
+  1. `/nomemory` (elimina lo storico precedente dal prompt inviato all'LLM: ottimo per cambiare argomento all'istante)
+  2. `/memory off` (risposte zero-shot pure senza richiami della memoria a lungo termine)
+  3. `/memory on` (riattiva la continuità contestuale della conversazione)
+
+---
+
+### 3. Comandi Audio e Sintesi Vocale (Categoria AUDIO)
+
+Comandi dedicati al motore audio e alla sintesi vocale text-to-speech.
+
+| Comando Base | Alias Alternativi | Descrizione |
+| :--- | :--- | :--- |
+| `/speak` | `/tts`, `/say`, `/parla`, `/voce` | Sintesi vocale diretta bypassando l'LLM (riproduce immediatamente il testo specificato con la voce attiva). |
+
+#### Esempi pratici:
+* **`/speak`**
+  1. `/speak Ciao Tony, tutti i sistemi di bordo sono operativi!` (sintetizza l'audio con il motore TTS attivo)
+  2. `/tts Hello world, testing audio synthesis pipeline` (test rapido della pronuncia in inglese)
+  3. `/parla Attenzione, temperatura della GPU nei limiti ottimali` (annuncio audio istantaneo)
+
+---
+
+### 4. Comandi del Gestore Pacchetti (Categoria HPM)
+
+Comandi modellati su standard come `npm` o `pip` per gestire l'ecosistema di pacchetti e moduli Hecos.
+
+| Comando Base | Alias Alternativi | Descrizione |
+| :--- | :--- | :--- |
+| `/hpm list` | | Elenca tutti i pacchetti installati nel sistema con versione e autore. |
+| `/hpm info <id>` | | Mostra la scheda dettagliata di un pacchetto (versione, autore, strumenti esposti). |
+| `/hpm search <testo>` | | Cerca pacchetti disponibili all'interno del catalogo remoto Hecos Store. |
+| `/hpm install <id>` | | Scarica e installa un pacchetto dallo Store ufficiale. |
+| `/hpm uninstall <id>` | | Disinstalla in sicurezza un pacchetto rimuovendone i moduli. |
+| `/hpm update <id\|all>` | | Aggiorna un pacchetto (oppure tutti con `all`) all'ultima versione disponibile. |
+
+#### Esempi pratici:
+* **`/hpm list`**
+  1. `/hpm list` (mostra la tabella dei pacchetti installati)
+* **`/hpm search`**
+  1. `/hpm search vision` (cerca pacchetti correlati all'analisi visiva)
+  2. `/hpm search weather` (cerca estensioni meteo)
+* **`/hpm install` / `/hpm update`**
+  1. `/hpm install net_search` (installa il modulo di ricerca web)
+  2. `/hpm update all` (aggiorna tutti i pacchetti all'ultima release)
+  3. `/hpm info calendar` (mostra i dettagli del modulo calendario)
+
+---
+
+### 5. Comandi dei Flussi (Categoria FLOWS)
 
 Questi comandi consentono di visualizzare, avviare e monitorare i flussi di automazione creati nella sezione **Flows**.
 
@@ -141,13 +233,13 @@ Questi comandi consentono di visualizzare, avviare e monitorare i flussi di auto
 
 ---
 
-### 3. Comandi dei Plugin (Categoria PLUGINS)
+### 6. Comandi dei Plugin (Categoria PLUGINS)
 
 Questi comandi sono esposti dai vari moduli aggiuntivi abilitati all'interno di Hecos.
 
 | Comando Base | Alias Alternativi | Descrizione |
 | :--- | :--- | :--- |
-| `/soul` | `/persona`, `/personality` | Cambia al volo la personalità attiva di Hecos (es. risposte serie, giocose, ecc.). |
+| `/soul` | `/persona`, `/personality` | Cambia al volo la personalità attiva di Hecos (es. `/soul Motoko`) oppure ne gestisce lo stato (`/soul on` / `/soul off`). |
 | `/souls` | `/personas` | Elenca tutte le anime/personalità installate nel sistema. |
 | `/calendar` | `/calendario`, `/appuntamenti` | Mostra i prossimi eventi salvati sul calendario di Hecos. |
 | `/img` | `/image`, `/photo`, `/foto` | Genera un'immagine tramite l'AI partendo da una descrizione testuale. |
@@ -163,7 +255,7 @@ Questi comandi sono esposti dai vari moduli aggiuntivi abilitati all'interno di 
 * **`/soul`**
   1. `/soul Motoko` (passa alla personalità "Motoko")
   2. `/persona 2` (passa alla seconda personalità della lista)
-  3. `/personality Jarvis` (imposta l'assistente sullo stile "Jarvis")
+  3. `/soul off` (disattiva la personalità in favore della modalità Pure LLM)
 * **`/calendar`**
   1. `/calendar` (mostra l'agenda dei prossimi giorni)
   2. `/calendario` (visualizza i prossimi appuntamenti)
