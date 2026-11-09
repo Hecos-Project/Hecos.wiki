@@ -14,13 +14,13 @@ The **Chat** is the primary interface of the Hecos WebUI. It provides a rich, mo
 
 ### 🎛️ SYSTEM OVERVIEW
 
-
 ---
 
 ## Key Features
 - **Rich Text & Code:** Supports full Markdown rendering, tables, and code blocks with syntax highlighting.
 - **Multimodal Input:** Drag and drop images directly into the chat to have Hecos analyze them using its Vision capabilities.
-- **Voice Integration:** Click the microphone icon or use `Ctrl+Shift+Z` to dictate messages using the Push-to-Talk feature.
+- **Quick Config & Soul Forge (`F3`):** Unified slide-out drawer to calibrate LLM backends, models, souls, generation parameters, TTS voices, and payload tools with instant live feedback.
+- **Voice Integration:** Click the microphone icon or use `Ctrl+Shift` to dictate messages using Push-to-Talk.
 - **Session History:** The left sidebar allows you to manage multiple conversations, rename them, or delete them. All sessions are saved in your local Episodic Memory Vault.
 - **Privacy Modes:** Choose between Normal (saved), Auto-Wipe (RAM only), or Incognito (no trace) for each conversation.
 - **Direct Commands:** Type `/` in the input bar to access the HDCS (Hecos Direct Command System) for instant actions without conversational overhead.
@@ -32,6 +32,7 @@ The **Chat** is the primary interface of the Hecos WebUI. It provides a rich, mo
 ### 1. Left Sidebar: Neural Configuration
 The sidebar acts as the telemetry and control deck for the active companion session. Moving from top to bottom:
 
+* **Global Defaults & Quick Config (`F3`):** An interactive status pill displaying the active Global Preset (or `Configure` status). Clicking this pill or pressing `F3` opens the **Soul Forge (Quick Config)** to adjust backends, models, inference sliders, voice synthesis, and payload controls on the fly.
 * **System Status:** Real-time diagnostics displaying the architecture type (**Cloud** or **Local** backend), the active **Model Name**, and the loaded personality matrix—referred to as the **Soul** (e.g., `Motoko Kusanagi`).
 * **Privacy Layer:** Cyber-hardened conversation states:
     * `Normal`: Standard operations, persistent logs.
@@ -45,7 +46,6 @@ The sidebar acts as the telemetry and control deck for the active companion sess
 * **Packet Manager Link:** Located at the absolute bottom of the sidebar, this terminal shortcut bypasses the Central Hub, dropping you straight into the module installer/updater matrix.
 
 ![Hecos Chat Interface](https://github.com/Hecos-Project/Hecos-Assets/blob/main/Hecos_Chat_0020.png?raw=true)
-
 
 ### 2. Main Chat Engine & Top Terminal
 The central processing view handles data rendering and environmental monitoring.

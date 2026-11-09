@@ -20,7 +20,8 @@ El **Chat** es la interfaz principal de la WebUI de Hecos. Proporciona un entorn
 ## Características Clave
 - **Texto Enriquecido y Código:** Admite renderizado completo de Markdown, tablas y bloques de código con resaltado de sintaxis.
 - **Entrada Multimodal:** Arrastra y suelta imágenes directamente en el chat para que Hecos las analice utilizando sus capacidades de Visión.
-- **Integración de Voz:** Haz clic en el icono del micrófono o usa `Ctrl+Shift+Z` para dictar mensajes utilizando la función Push-to-Talk.
+- **Quick Config & Soul Forge (`F3`):** Panel lateral unificado para ajustar en caliente modelos LLM, almas, inferencia, síntesis de voz TTS y payload de herramientas con respuesta inmediata.
+- **Integración de Voz:** Haz clic en el icono del micrófono o usa `Ctrl+Shift` para dictar mensajes utilizando la función Push-to-Talk.
 - **Historial de Sesiones:** La barra lateral izquierda te permite administrar múltiples conversaciones, renombrarlas o eliminarlas. Todas las sesiones se guardan en tu Bóveda de Memoria Episódica local.
 - **Modos de Privacidad:** Elige entre Normal (guardado), Auto-Wipe (solo en RAM) o Incógnito (sin dejar rastro) para cada conversación.
 - **Comandos Directos:** Escribe `/` en la barra de entrada para acceder al HDCS (Hecos Direct Command System) para acciones instantáneas sin rodeos conversacionales.
@@ -32,7 +33,8 @@ El **Chat** es la interfaz principal de la WebUI de Hecos. Proporciona un entorn
 ### 1. Barra Lateral Izquierda: Configuración Neural
 La barra lateral actúa como el panel de control y telemetría para la sesión activa. Moviéndose de arriba a abajo:
 
-* **Estado del Sistema:** Diagnósticos en tiempo real que muestran el tipo de arquitectura (backend **Cloud** o **Local**), el **Nombre del Modelo** activo y la matriz de personalidad cargada, conocida como el **Alma** (Soul, por ejemplo, `Motoko Kusanagi`).
+* **Global Defaults & Quick Config (`F3`):** Pastilla de estado interactiva que indica el Global Preset activo (o el estado `Configure`). Al hacer clic en ella (o pulsar `F3`) se despliega la **Soul Forge (Quick Config)** para configurar modelos, parámetros, voz y control de payload en cualquier momento.
+* **Stato del Sistema:** Diagnósticos en tiempo real que muestran el tipo de arquitectura (backend **Cloud** o **Local**), el **Nombre del Modelo** activo y la matriz de personalidad cargada, conocida como el **Alma** (Soul, por ejemplo, `Motoko Kusanagi`).
 * **Capa de Privacidad:** Estados de conversación reforzados cibernéticamente:
     * `Normal`: Operaciones estándar, registros persistentes.
     * `Auto-Wipe`: Sesión en memoria volátil; los datos se borran automáticamente de la RAM al reiniciar el sistema.

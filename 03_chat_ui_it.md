@@ -20,7 +20,8 @@ La **Chat** è l'interfaccia principale della WebUI di Hecos. Fornisce un ambien
 ## Funzionalità Principali
 - **Testo Ricco e Codice:** Supporta il rendering completo di Markdown, tabelle e blocchi di codice con evidenziazione della sintassi.
 - **Input Multimodale:** Trascina e rilascia immagini direttamente nella chat per farle analizzare a Hecos usando le sue capacità di Visione.
-- **Integrazione Vocale:** Clicca sull'icona del microfono o usa `Ctrl+Shift+Z` per dettare messaggi usando la funzione Push-to-Talk.
+- **Quick Config & Soul Forge (`F3`):** Cassetto unificato a comparsa laterale per calibrare al volo modelli, anime, inferenza, voce TTS e payload dei tool con reattività immediata.
+- **Integrazione Vocale:** Clicca sull'icona del microfono o usa la combinazione `Ctrl+Shift` per dettare messaggi usando la funzione Push-to-Talk.
 - **Cronologia Sessioni:** La barra laterale sinistra ti permette di gestire più conversazioni, rinominarle o eliminarle. Tutte le sessioni sono salvate nel tuo Episodic Memory Vault locale.
 - **Modalità Privacy:** Scegli tra Normale (salvata), Auto-Wipe (solo in RAM) o Incognito (nessuna traccia) per ogni conversazione.
 - **Comandi Diretti:** Digita `/` nella barra di input per accedere all'HDCS (Hecos Direct Command System) per azioni istantanee senza dialoghi superflui.
@@ -32,6 +33,7 @@ La **Chat** è l'interfaccia principale della WebUI di Hecos. Fornisce un ambien
 ### 1. Barra Laterale Sinistra: Configurazione Neurale
 La barra laterale funge da console di telemetria e controllo per la sessione attiva. Muovendosi dall'alto verso il basso:
 
+* **Global Defaults & Quick Config (`F3`)**: Pillola di stato interattiva sempre visibile che mostra il Preset Globale attivo (o lo stato `Configure`). Cliccandola, oppure premendo `F3`, si apre all'istante il pannello **Soul Forge (Quick Config)** per modificare parametri, backend, personalità, sintesi vocale e payload.
 * **Stato del Sistema**: Diagnostica in tempo reale che mostra il tipo di architettura (backend **Cloud** o **Locale**), il **Nome del Modello** attivo e la matrice della personalità caricata—definita come l'**Anima** (Soul, ad esempio, `Motoko Kusanagi`).
 * **Livello di Privacy**: Stati di conversazione blindati dal punto di vista informatico:
     * `Normale`: Operazioni standard, registri persistenti.

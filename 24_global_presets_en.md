@@ -2,57 +2,157 @@
 
 ---
 
-# 🎚️ 25. Global Presets
+# 🎚️ 25. Global Presets & Soul Forge (Quick Config)
 
-**Global Presets** and their companion **Overrides** form a core architecture in Hecos that enables users to manage, save, and toggle system-wide configurations, maintaining a clean distinction between **global system defaults** and **temporary session overrides**.
-
----
-
-## What are Global Presets?
-
-A Global Preset is a unified snapshot of your core environment settings (including default LLM models, AI Router parameters, system prompts, audio/TTS engines, and sandbox rules).
-
-Rather than tweaking individual module settings across multiple menus, Hecos provides two dedicated, complementary control panels:
+**Global Presets** and the unified **Soul Forge (Quick Config)** drawer form the core operational control deck of Hecos. This architecture allows you to configure, test, and toggle complete system snapshots on the fly, maintaining an intuitive distinction between **global system defaults** and **temporary session drafts (Chat Drafts)**.
 
 ---
 
-## 🎛️ The Two Configuration Layers
+## ⚡ Evolution into the Unified Soul Forge
 
-### 1. Global Defaults Panel (Sidebar – Shortcut `F3`)
-- **Role:** Governs the **system-wide default values**.
-- **Central Hub Integration:** This sidebar drawer connects directly to the **Central Hub** configuration core. It lets you tweak essential system defaults on the fly (primary model, default persona, voice, routing logic) without having to drill down into the Central Hub settings.
-- **Snapshots & Portability:** Captures your current configuration into reusable and shareable preset files (`.global_preset.json`).
+In earlier releases, Hecos maintained two distinct control panels: the *Global Defaults (`F3`)* drawer and the *Chat Overrides (`F2`)* drawer. This dual-panel architecture has been thoroughly redesigned to eliminate redundancy and streamline your workflow:
 
-
-### 3. Payload & Tools Control (Token & Prompt Overhead Optimization)
-Both panels integrate the dedicated **Payload & Tools Control** section, allowing you to configure exactly what components are injected into the LLM prompt:
-- **Function Calling Tools (JSON Schemas):** Enable or disable injecting plugin tool schemas (saving up to ~25,000 prompt tokens). Turning this off maximizes inference speed and eliminates prompt bloat.
-- **Soul & Personality Directives:** Injects or omits persona style and tone directives (allows running in clean "Pure LLM" mode).
-- **Memory Vault & History:** Controls whether past turns and long-term memory vault context are sent, enabling single-turn isolated queries.
-
-### 2. Chat Overrides Panel (Session Overrides – Shortcut `F2`)
-- **Role:** Handles **session-level overrides** isolated strictly to the active chat conversation.
-- **Dynamic Experimentation:** Allows you to temporarily deviate from global defaults to test different models, higher temperatures, or experimental personas inside a specific chat, without ever modifying or corrupting your base global settings.
-- **Instant Reset:** You can wipe session overrides and snap back to global defaults with a single click at any time.
+> [!NOTE]
+> **Unified Architecture:** The two legacy panels have been merged into a single, cohesive interface: **Quick Config · Soul Forge**. From this single drawer, you can now calibrate every facet of Hecos (LLM backends and models, souls/personas, inference parameters, TTS voice synthesis, and prompt payload controls), test changes live in your conversation, or promote them to a permanent system preset with a single click.
 
 ---
 
-## ⌨️ Keyboard Shortcuts & Quick Access
+## 🔄 Workflow: Instant Session Drafts & Promotion
 
-| Feature | Shortcut | Alternative Method |
+Interacting with the Soul Forge is built on the principle of **instant live feedback**:
+
+1. **Instant Session Drafts (`Draft Mode`):** Any modification made to sliders, models, voices, or instructions takes **immediate effect in the active chat**. No manual saving is required to experiment: as soon as you send your next message, the AI responds using your newly adjusted settings.
+2. **Sync Status Badge:** Located at the top of the panel, the status badge indicates whether your current settings match a saved profile (`✓ Synced`) or contain active unsaved modifications (`● Draft (Unsaved)`).
+3. **The Promotion Bar:** Four dedicated action buttons let you choose how to persist or discard changes:
+   - **`Update Preset`:** Overwrites the currently selected preset file (`.global_preset.yaml` or `.json`) with your active parameters.
+   - **`New Preset`:** Saves your current settings under a new custom name, making it reusable across future sessions.
+   - **`Use as Default`:** Sets the current configuration (with or without a named preset) as the global system default for all newly created chats.
+   - **`Reset Chat`:** Discards all temporary session modifications in the active conversation and instantly restores global defaults.
+4. **Import & Export:** Buttons in the top-right corner allow you to export or import `.global_preset.json` files for instant backups, server migrations, or community sharing.
+
+---
+
+## 🎛️ Soul Forge Panel Breakdown
+
+The panel is organized into 7 functional sections, designed for both intuitive quick-access and granular fine-tuning:
+
+### 1. Preset & Promotion Bar (Context & Action Deck)
+- **Context Bar:** Displays at a glance the active settings for the current conversation (*This chat*) versus the default profile applied to newly created chats (*New chats default*).
+- **Global Preset Quick Selector:** Dropdown menu to switch between saved presets, accompanied by buttons to rename (`✏️`) or delete (`🗑️`) the selected preset.
+- **Action Buttons:** Fast access to *Update Preset*, *New Preset*, *Use as Default*, and *Reset Chat*.
+
+### 2. Model & Backend (Intelligence Core)
+Enables you to select the inference provider and active neural model:
+- **Available Backends:**
+  - `Ollama (Local)`: Local GPU/CPU inference for quantized GGUF models (e.g., Gemma, Llama, Qwen, DeepSeek).
+  - `Cloud API`: High-speed cloud providers (OpenAI, Google Gemini, Anthropic, Groq, etc.).
+  - `KoboldCPP`: Highly compatible local GGUF server with optimized VRAM paging.
+  - `Llama.cpp (GGUF)`: Direct native integration with the llama.cpp engine.
+- **Model Name:** Dynamic selector that queries the chosen backend in real time and automatically populates installed and configured models.
+
+### 3. Soul & Instructions (Persona & Directives)
+- **Soul File:** Selects the cognitive persona identity (`.soul.yaml` or `.json`), shaping the assistant's character, tone, emotional demeanor, and background lore.
+- **Instructions & Notes Drawer (Collapsible):**
+  - **Include Global Direct Instructions:** Toggles the foundational core system prompt instructions provided by Hecos.
+  - **Include Global Safety Disclaimer:** Toggles safety boundaries and ethical guidelines.
+  - **Custom Direct Instructions:** Multi-line text field for supplemental instructions specific to this session or preset.
+  - **Notes & Context:** Scratchpad for session notes, links, or context. Checking `Send notes to AI as context` injects these notes straight into the prompt context.
+
+### 4. Inference (Generation Parameters)
+- **Inference Preset:** Quick selector for predefined profiles (e.g., *Creative*, *Precise*, *Balanced*, *Deterministic*).
+- **Fine Tuning Drawer (Collapsible precision sliders):**
+  - **Temperature (0.0 - 2.0):** Governs response creativity and entropy. Low values (0.2 - 0.4) enforce logical precision and clean code; higher values (0.7 - 1.1) produce expressive, natural prose.
+  - **Top P (0.0 - 1.0):** Nucleus sampling threshold; restricts generation to the cumulative probability mass of the top tokens.
+  - **Repeat Penalty (0.5 - 2.0):** Penalizes repetitive token sequences, eliminating phrase loops and redundant outputs.
+  - **Max Tokens / Predict (128 - 32768):** Maximum number of tokens the model can generate in a single turn.
+  - **Context Size (Auto / 512 - 131072):** Maximum context window allocated for the model.
+  - **GPU Layers (Auto / -1 / Manual value):** Number of transformer layers offloaded to GPU VRAM (`-1` offloads all eligible layers).
+
+### 5. Voice & TTS Matrix (Multimodal Speech Synthesis)
+Hecos features a modular 4-engine neural voice architecture:
+- **TTS Engine:**
+  - `Piper (Fast)`: Ultra-lightweight ONNX synthesis running at near-zero latency, ideal for CPUs and mini-PCs.
+  - `Kokoro (Balanced)`: 82M-parameter voice model delivering exceptional naturalness, fluent prosody, and tiny memory footprint.
+  - `XTTS v2 (Quality)`: Advanced generative TTS with zero-shot multilingual voice cloning from a reference WAV sample.
+  - `Fish Speech S2-Pro (Expressive)`: State-of-the-art autoregressive neural voice model for emotionally rich, nuanced dialogue.
+- **Preview Voice Button:** Instantly test timbre, cadence, and speed using the active configuration without consuming chat turns.
+- **Fine Tuning Drawer & Engine-Specific Controls:**
+  - *Kokoro:* Features **Voice Blending** (mix two distinct voices with custom Alpha/Beta weights), sentence silence pause duration, volume, and playback speed.
+  - *XTTS v2:* Speaker reference WAV audio file path for voice cloning, temperature, speed, top_k, top_p, repetition penalty, and length penalty.
+  - *Fish Speech:* Audio reference file path and transcription text for clone conditioning, chunk length, temperature, top_p, and max tokens.
+
+### 6. Payload & Tools Control (Prompt Overhead & Token Optimization)
+This critical section gives you surgical control over what components enter the LLM prompt on every turn:
+
+```mermaid
+flowchart TD
+    UserMsg["User Message"] --> PromptBuilder["Hecos Prompt Builder"]
+    
+    subgraph PayloadControl ["Payload & Tools Control"]
+        T1["Function Calling Tools<br/>(~25k Schema Tokens)"]
+        T2["Soul & Personality<br/>(Lore, Demeanor, Style)"]
+        T3["Memory Vault & History<br/>(Episodic Memory + Turns)"]
+        T4["Thinking in History<br/>(&lt;think&gt;...&lt;/think&gt;)"]
+    end
+    
+    T1 -.->|When OFF: Pure Conversation Mode & Guardrail Active| PromptBuilder
+    T2 -.->|When OFF: Neutral / Pure LLM Prompt| PromptBuilder
+    T3 -.->|When OFF: Isolated Single-Turn Query| PromptBuilder
+    T4 -.->|When OFF: Prunes Past Reasoning Chains| PromptBuilder
+    
+    PromptBuilder --> LLM["LLM Engine (Ollama / Cloud)"]
+```
+
+- **Function Calling Tools (JSON Schemas) [~25k Tokens]:**
+  - **What it does:** Injects tool execution schemas and protocols for all installed HPM plugins and modules.
+  - **When to disable:** In pure conversational dialogue, roleplay, or creative writing. Turning this off instantly frees up to **25,000 prompt tokens**, dramatically reducing Time-To-First-Token (TTFT) on local GPUs.
+  - **Security Guardrail:** When tools are switched `OFF`, the prompt builder activates strict `CONVERSATION MODE`, and the system `Tool Dispatcher` enforces a hard barrier preventing accidental background tool execution.
+- **Soul & Personality Directives:**
+  - **What it does:** Injects the active soul's persona rules, expressive quirks, and backstory lore.
+  - **When to disable:** When you require an objective, neutral, technical assistant ("Pure LLM Mode") without personality styling.
+- **Memory Vault & History:**
+  - **What it does:** Sends recent conversation turns and long-term memories retrieved from the Episodic Memory Vault.
+  - **When to disable:** For isolated, one-shot tasks (e.g., summarizing an article or translating a snippet) where past chat context would pollute or distract the response.
+- **Include Thinking in History (`<think>`):**
+  - **What it does:** For reasoning models (Gemma 4, DeepSeek R1, Qwen 2.5), determines whether internal thinking blocks `<think>...</think>` from earlier turns remain in conversation history.
+  - **Benefit:** Disabling this cleans up memory and preserves precious context space while preserving the model's final conversational answers.
+
+### 7. Quick Test Lab (Isolated Sandbox Tester)
+Located at the bottom of the panel, the **Quick Test Lab** provides an isolated test environment:
+- **Instant Testing:** Enter a test prompt (e.g., *"Briefly introduce yourself in two sentences."*) to verify model, temperature, soul, and payload behavior immediately.
+- **Zero History Pollution:** Interactions in the lab are never saved to the chat database or Episodic Memory Vault.
+- **Complete Telemetry:** Displays generation latency, an expandable reasoning box (`💭 Thinking / Reasoning`), the output text, and a speaker button to listen to the result using your active TTS engine.
+
+---
+
+## ⌨️ Shortcuts & Access Points
+
+| Action | Shortcut / Access | Description |
 | :--- | :---: | :--- |
-| **Global Defaults Panel** | `F3` | Click the Global Defaults button in the sidebar |
-| **Chat Overrides Panel** | `F2` | Click the sliders/override icon in the chat topbar |
+| **Soul Forge Drawer** | `F3` | Toggles open the unified Quick Config · Soul Forge drawer |
+| **Quick Close** | `Esc` | Closes the panel while keeping modifications active in the current chat |
+| **Sidebar Status Pill** | Click `Global Preset` | Clicking the status pill in the left chat sidebar opens the Soul Forge |
+| **Push-to-Talk (PTT)** | `Ctrl+Shift` | Triggers hardware-level walkie-talkie voice input |
+| **Reset Session** | Click `Reset Chat` | Clears session overrides and reverts immediately to global defaults |
 
 ---
 
-## 🚀 How to Use Them
+## 🚀 Typical Workflows
 
-1. **Configure or update system defaults (`F3`):**
-   - Press `F3` (or click the sidebar button) to open the **Global Defaults** panel.
-   - Adjust core defaults on the fly, or export/import preset snapshots to instantly retool your workspace.
-2. **Experiment within a single chat (`F2`):**
-   - While chatting, press `F2` to slide open the **Chat Overrides** panel.
-   - Select an alternate model, adjust creativity, or load an alternative persona for testing.
-3. **Reset session overrides:**
-   - Click the reset button in the session overrides header to clear temporary overrides and return directly to your global defaults.
+### 1. High-Speed, Resource-Friendly Chat
+1. Press `F3` to open the Soul Forge.
+2. Expand the **Payload & Tools Control** drawer and switch **Function Calling Tools** to `OFF`.
+3. Press `Esc` to close: your conversation now runs with near-zero schema overhead and significantly faster response times.
+
+### 2. Creating a Custom "Coding Wizard" Preset
+1. Open the Soul Forge (`F3`).
+2. Pick your preferred coding model (e.g., `qwen2.5-coder:7b` or a Cloud backend).
+3. In the *Inference* drawer, set **Temperature** to `0.2`.
+4. Turn off **Soul & Personality** for concise, non-conversational code output.
+5. Click **`New Preset`**, name it `Coding Wizard`, and submit.
+6. The preset is saved and ready to load whenever you need a dedicated coding companion!
+
+### 3. Setting Permanent System Defaults
+1. Calibrate your ideal model, favorite soul, neural voice, and inference settings for your hardware.
+2. Click **`Use as Default`**.
+3. All new chats created in Hecos will automatically initialize with this configuration.
