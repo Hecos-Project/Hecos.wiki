@@ -80,3 +80,4 @@ Hecos does not lock you into the official store. Organizations, developers, and 
    Local = C:\MyPackages\local_index.json
    ```
 3. Your configured repositories will appear immediately in the Store dropdown, enabling seamless air-gapped or private package distribution across your local infrastructure.
+

@@ -2,7 +2,7 @@
 
 ---
 
-# 🎚️ 25. Global Presets & Soul Forge (Quick Config)
+# 🎚️ 25. Global Presets / Soul Forge
 
 I **Global Presets** e il pannello unificato **Soul Forge (Quick Config)** costituiscono il fulcro di controllo operativo di Hecos. Questa architettura consente di gestire, personalizzare e alternare al volo configurazioni di sistema complete, mantenendo una netta e intuitiva separazione tra i **valori di default globali** e le **bozze di sessione temporanee (Chat Drafts)**.
 

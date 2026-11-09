@@ -110,3 +110,4 @@ flowchart TD
 1. When a user requests an action for which no active tool exists in the prompt, the agent surveys its missing capabilities.
 2. Aware of the remote Store catalog (`https://hecos-project.github.io/store/index.json`), the AI can query the store via `/hpm search <keyword>`.
 3. The agent can prompt the user or execute `/hpm install <id>`, instantly registering the tool and fulfilling the user's task autonomously.
+

@@ -80,3 +80,4 @@ Hecos non ti vincola al repository ufficiale. Aziende, programmatori e utenti av
    Locale = C:\MieiPacchetti\local_index.json
    ```
 3. I repository configurati appariranno immediatamente nel selettore dello Store, consentendo di distribuire pacchetti proprietari o personalizzati all'interno della propria rete locale senza alcuna dipendenza da internet.
+

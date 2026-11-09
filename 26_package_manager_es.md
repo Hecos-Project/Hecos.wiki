@@ -110,3 +110,4 @@ flowchart TD
 1. Cuando un usuario solicita una acción y el modelo detecta que carece de la herramienta adecuada en su prompt, el agente analiza sus requerimientos.
 2. Al estar conectado al catálogo remoto de la Store (`https://hecos-project.github.io/store/index.json`), la IA puede buscar el módulo necesario con `/hpm search <palabra_clave>`.
 3. El agente puede avisar al usuario o solicitar la instalación mediante `/hpm install <id>`, activando la herramienta al instante y completando la tarea sin complicaciones.
+

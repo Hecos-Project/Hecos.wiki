@@ -2,7 +2,7 @@
 
 ---
 
-# 🎚️ 25. Global Presets & Soul Forge (Quick Config)
+# 🎚️ 25. Global Presets / Soul Forge
 
 **Global Presets** and the unified **Soul Forge (Quick Config)** drawer form the core operational control deck of Hecos. This architecture allows you to configure, test, and toggle complete system snapshots on the fly, maintaining an intuitive distinction between **global system defaults** and **temporary session drafts (Chat Drafts)**.
 

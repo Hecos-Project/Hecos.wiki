@@ -80,3 +80,4 @@ Hecos no impone el uso exclusivo del repositorio oficial. Tanto empresas como de
    Local = C:\MisPaquetes\local_index.json
    ```
 3. Los repositorios configurados aparecerán de inmediato en el selector de la Store, permitiendo distribuir paquetes privados o propietarios en entornos locales sin depender de internet.
+

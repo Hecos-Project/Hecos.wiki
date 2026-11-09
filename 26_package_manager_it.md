@@ -110,3 +110,4 @@ flowchart TD
 1. Quando l'utente chiede all'assistente di compiere un'operazione per la quale non è attualmente presente un tool attivo, l'agente esamina le proprie capacità.
 2. Grazie alla conoscenza dello Store remoto (`https://hecos-project.github.io/store/index.json`), l'IA può autonomamente cercare il modulo mancante tramite `/hpm search <parola_chiave>`.
 3. L'agente può notificare l'utente oppure richiedere l'installazione tramite `/hpm install <id>`, attivando il nuovo strumento e portando a termine il compito richiesto in totale trasparenza.
+
