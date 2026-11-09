@@ -33,10 +33,8 @@
 - [[🛠️ 24. Hardware Troubleshooting|23_troubleshooting_en]]
 - [[🎚️ 25. Global Presets|24_global_presets_en]]
 - [[🎙️ 26. Hecos Presenter|25_presenter_en]]
-
-**Packages**
-- [[📋 Lists Management|pkg_01_lists_en]]
-- [[🎨 Image Generation|pkg_02_images_en]]
+- [[📦 27. Hecos Package Manager (HPM)|26_package_manager_en]]
+- [[🛒 28. HPM Store & Modular Ecosystem|27_hpm_store_en]]
 
 **Resources**
 - [[GitHub Wiki ↗|https://github.com/Hecos-Project/Hecos/wiki]]
@@ -71,10 +69,8 @@
 - [[🛠️ 24. Risoluzione Problemi Hardware|23_troubleshooting_it]]
 - [[🎚️ 25. Global Presets|24_global_presets_it]]
 - [[🎙️ 26. Hecos Presenter|25_presenter_it]]
-
-**Pacchetti**
-- [[📋 Gestione Liste|pkg_01_lists_it]]
-- [[🎨 Generazione Immagini|pkg_02_images_it]]
+- [[📦 27. Hecos Package Manager (HPM)|26_package_manager_it]]
+- [[🛒 28. HPM Store & Ecosistema Modulare|27_hpm_store_it]]
 
 ---
 
@@ -104,12 +100,7 @@
 - [[🔌 22. Universal Tool Hub (MCP)|21_mcp_es]]
 - [[🔑 23. Key Manager & Failover|22_keymanager_es]]
 - [[🛠️ 24. Resolución de Problemas|23_troubleshooting_es]]
-
 - [[🎚️ 25. Global Presets|24_global_presets_es]]
 - [[🎙️ 26. Hecos Presenter|25_presenter_es]]
-
-**Paquetes**
-- [[📋 Gestión de Listas|pkg_01_lists_es]]
-- [[🎨 Generación de Imágenes|pkg_02_images_es]]
-
-
+- [[📦 27. Hecos Package Manager (HPM)|26_package_manager_es]]
+- [[🛒 28. HPM Store & Ecosistema Modular|27_hpm_store_es]]
