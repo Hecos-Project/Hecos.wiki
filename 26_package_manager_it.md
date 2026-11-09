@@ -51,7 +51,7 @@ HPM include un **Dependency Resolver** integrato:
 1. Cliccando sul pulsante **`PACKAGE MANAGER`** situato in fondo alla barra laterale sinistra della Chat.
 2. Dal **Central Hub**, navigando nella sezione `/hecos/config/ui#packages`.
 
-![Hecos Package Manager](https://github.com/Hecos-Project/Hecos-Assets/blob/main/Hecos_Chat_0020.png?raw=true)
+![Hecos Package Manager](https://github.com/Hecos-Project/Hecos-Assets/blob/main/Hecos_Package_Manager_005.png?raw=true)
 
 L'interfaccia è suddivisa in 4 pannelli operativi principali:
 

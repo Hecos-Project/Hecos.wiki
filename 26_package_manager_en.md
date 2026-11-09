@@ -51,7 +51,7 @@ You can open the visual Package Manager console in two ways:
 1. Clicking the **`PACKAGE MANAGER`** button located at the bottom of the left chat sidebar.
 2. From the **Central Hub**, navigating to the `/hecos/config/ui#packages` tab.
 
-![Hecos Package Manager](https://github.com/Hecos-Project/Hecos-Assets/blob/main/Hecos_Chat_0020.png?raw=true)
+![Hecos Package Manager](https://github.com/Hecos-Project/Hecos-Assets/blob/main/Hecos_Package_Manager_005.png?raw=true)
 
 The interface is structured into 4 main operational panes:
 

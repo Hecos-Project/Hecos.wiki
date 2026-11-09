@@ -51,7 +51,7 @@ Se puede acceder a la consola gráfica del gestor de paquetes de dos maneras:
 1. Haciendo clic en el botón **`PACKAGE MANAGER`** situado en la parte inferior de la barra lateral izquierda del Chat.
 2. Desde el **Central Hub**, navegando a la pestaña `/hecos/config/ui#packages`.
 
-![Hecos Package Manager](https://github.com/Hecos-Project/Hecos-Assets/blob/main/Hecos_Chat_0020.png?raw=true)
+![Hecos Package Manager](https://github.com/Hecos-Project/Hecos-Assets/blob/main/Hecos_Package_Manager_005.png?raw=true)
 
 La interfaz se compone de 4 paneles operativos principales:
 
