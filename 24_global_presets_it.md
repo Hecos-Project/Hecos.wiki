@@ -2,27 +2,27 @@
 
 ---
 
-# 🎚️ 25. Global Presets / Soul Forge
+# 🎚️ 25. Global Presets / Preset Manager
 
-I **Global Presets** e il pannello unificato **Soul Forge (Quick Config)** costituiscono il fulcro di controllo operativo di Hecos. Questa architettura consente di gestire, personalizzare e alternare al volo configurazioni di sistema complete, mantenendo una netta e intuitiva separazione tra i **valori di default globali** e le **bozze di sessione temporanee (Chat Drafts)**.
+I **Global Presets** e il pannello **Preset Manager** costituiscono il fulcro di controllo operativo di Hecos. Questa architettura consente di assemblare, cercare, personalizzare e alternare al volo configurazioni di sistema complete, mantenendo una netta separazione tra i **valori di default globali** e le **bozze di sessione temporanee (Chat Drafts)**.
 
 ---
 
-## ⚡ L'Evoluzione verso la Soul Forge Unificata
+## ⚡ L'Evoluzione verso il Preset Manager Unificato
 
-Nelle versioni precedenti, Hecos utilizzava due pannelli distinti: il pannello *Global Defaults (`F3`)* e il pannello *Chat Overrides (`F2`)*. Questa duplicazione è stata interamente riprogettata per eliminare ridondanze e semplificare il flusso di lavoro:
+Nelle versioni precedenti, Hecos manteneva pannelli separati per i default globali e gli override di chat. Questa architettura è stata unificata in un'unica interfaccia chiara: **Preset Manager**:
 
 > [!NOTE]
-> **Architettura Unificata:** I due vecchi pannelli sono stati fusi nell'interfaccia unica **Quick Config · Soul Forge**. Da un unico cassetto laterale è ora possibile regolare ogni aspetto di Hecos (modelli, anime, parametri di inferenza, motori TTS e payload dei tool), testarlo in tempo reale nella conversazione attiva o promuoverlo a preset permanente con un solo clic.
+> **Architettura Unificata:** Dal cassetto laterale **Preset Manager** è possibile cercare i preset salvati e calibrare ogni aspetto di Hecos (modelli, persona, parametri di inferenza, motori TTS e selezione granulare dei tool nel payload), testarlo in tempo reale nella conversazione attiva o promuoverlo a preset permanente con un solo clic.
 
 ---
 
 ## 🔄 Il Flusso di Lavoro: Bozza Immediata & Promozione
 
-L'interazione con la Soul Forge si basa sul principio della **reattività istantanea**:
+L'interazione con il Preset Manager si basa sul principio della **reattività istantanea**:
 
 1. **Bozza di Sessione Immediata (`Draft Mode`):** Qualsiasi modifica apportata a cursori, modelli, voci o direttive ha effetto **immediato sulla chat corrente**. Non è richiesto alcun salvataggio preventivo per sperimentare: inviando un messaggio, l'IA risponderà subito con i nuovi parametri.
-2. **Badge di Stato:** In cima al pannello, il badge segnala se la configurazione corrente è allineata (`✓ Synced`) oppure se include modifiche temporanee non salvate (`● Draft (Unsaved)`).
+2. **Badge di Stato:** In cima al pannello, il badge segnala se la configurazione corrente è allineata (`✓ Synced`) oppure se include modifiche temporanee non salvate (`● Live draft (N mod.)`).
 3. **Barra di Promozione (`Promotion Bar`):** Quattro pulsanti dedicati permettono di decidere cosa fare della configurazione attiva:
    - **`Update Preset` (Aggiorna):** Sovrascrive il file di preset selezionato (`.global_preset.yaml` o `.json`) memorizzando i nuovi parametri correnti.
    - **`New Preset` (Nuovo Preset):** Salva l'assetto operativo corrente sotto un nuovo nome, rendendolo riutilizzabile in qualunque momento.
@@ -32,13 +32,17 @@ L'interazione con la Soul Forge si basa sul principio della **reattività istant
 
 ---
 
-## 🎛️ Anatomia del Pannello Soul Forge
+## 🎛️ Anatomia del Pannello Preset Manager
 
 Il pannello è strutturato in 7 sezioni logiche, progettate per garantire controllo granulare sia ai principianti che agli sviluppatori esperti:
 
 ### 1. Preset & Promotion Bar (Barra di Contesto e Azione)
 - **Barra di Contesto:** Mostra chiaramente la configurazione attiva per la chat corrente (*This chat*) e quella impostata come default globale di sistema per le nuove chat (*New chats default*).
-- **Global Preset Quick Selector:** Menu a discesa per caricare istantaneamente uno dei preset salvati, con pulsanti dedicati per rinominare (`✏️`) o eliminare (`🗑️`) il preset selezionato.
+- **Global Preset Selettore Ricercabile & Contatore Totale:**
+  - Mostra il **numero totale di preset salvati** (`N presets`) accanto all'etichetta e il rapporto dinamico **visibili / totale** (`M / N`) dentro la barra di ricerca mentre filtri.
+  - Filtro testuale in tempo reale per nome preset, ID, modello, persona, tag o descrizione.
+  - Accanto ad ogni preset nel menu compaiono i badge statistici: **data di creazione** (`📅 GG/MM/AA`), **numero di utilizzi** (`⚡ N×`) e **data/ora di ultimo utilizzo** (`🕒 GG/MM HH:MM` o `Never`), con card di anteprima al passaggio del mouse.
+  - Pulsanti dedicati per **Rinominare** (`✏️`), **Duplicare** (`📋`) o **Eliminare** (`🗑️`) il preset selezionato.
 - **Pulsanti di Azione:** Accesso rapido a *Update Preset*, *New Preset*, *Use as Default* e *Reset Chat*.
 
 ### 2. Model & Backend (Motore di Intelligenza)
@@ -103,18 +107,19 @@ flowchart TD
     PromptBuilder --> LLM["Modello LLM (Ollama / Cloud)"]
 ```
 
-- **Function Calling Tools (JSON Schemas) [~25k Tokens]:**
-  - **Cosa fa:** Inietta gli schemi operativi di tutti i plugin e moduli HPM installati.
-  - **Quando disattivarlo:** Nelle conversazioni puramente testuali o di scrittura creativa. Disattivandolo si eliminano istantaneamente fino a **25.000 token di overhead**, velocizzando radicalmente il Time-To-First-Token (TTFT) sui modelli locali.
+- **Function Calling Tools (JSON Schemas) [All vs Granular Selection]:**
+  - **Cosa fa:** Inietta gli schemi operativi e i protocolli dei moduli attivi nel prompt.
+  - **All (Auto) vs Granular Selection:** Puoi esporre automaticamente tutti i tool attivi non-lazy, oppure passare a **Granular Selection** per filtrare i moduli e selezionare solo i singoli tool desiderati (es. solo `CODER__*` e `EXECUTOR__read_file`) con stima in tempo reale dei token per modulo e totali (`selezionati / totali · ~Xk tok`).
+  - **Quando disattivarlo:** Nelle conversazioni puramente testuali o di scrittura creativa. Disattivandolo (o riducendolo con la selezione granulare) si abbatte drasticamente l'overhead di token e il Time-To-First-Token (TTFT) sui modelli locali.
   - **Guardrail di Sicurezza:** Quando i tools sono su `OFF`, il prompt builder attiva la direttiva `CONVERSATION MODE` e il `Tool Dispatcher` di sistema blocca categoricamente qualsiasi esecuzione involontaria di funzioni in background.
-- **Soul & Personality Directives:**
-  - **Cosa fa:** Inietta le sfumature di personalità, i modi di dire, l'emotività e il background dell'Anima attiva.
+- **Persona & Personality Directives:**
+  - **Cosa fa:** Inietta le sfumature di personalità, i modi di dire, l'emotività e il background della Persona attiva.
   - **Quando disattivarlo:** Quando si desidera un modello puramente asettico, tecnico e neutrale ("Pure LLM Mode"), privo di colorazioni caratteriali.
 - **Memory Vault & History:**
   - **Cosa fa:** Invia all'LLM i turni recenti della conversazione e i richiami di memoria semantica a lungo termine estratti dal Memory Vault.
   - **Quando disattivarlo:** Per compiti "one-shot" isolati (es. riassunto di un testo, traduzione di un codice) in cui la cronologia pregressa rischierebbe di distrarre il modello o intasare il contesto.
-- **Include Thinking in History (`<think>`):**
-  - **Cosa fa:** Per modelli di ragionamento avanzati (Gemma 4, DeepSeek R1, Qwen 2.5), determina se i blocchi di pensiero `<think>...</think>` generati nei turni precedenti debbano rimanere memorizzati nella cronologia o rimossi.
+- **Enable Thinking & Include Thinking in History (`<think>`):**
+  - **Cosa fa:** Controlla l'attivazione del ragionamento interno (su modelli compatibili come Gemma 4, DeepSeek R1, Qwen 3/2.5) e stabilisce se i blocchi `<think>...</think>` dei turni precedenti restano nella cronologia.
   - **Vantaggio:** Disattivarlo mantiene pulita la memoria e preserva la finestra di contesto senza perdere il filo logico delle risposte finali.
 
 ### 7. Quick Test Lab (Banco di Prova Diretto)
@@ -129,9 +134,9 @@ Situato alla base del pannello, il **Quick Test Lab** offre un ambiente di speri
 
 | Metodo | Scorciatoia / Azione | Descrizione |
 | :--- | :---: | :--- |
-| **Soul Forge Drawer** | `F3` | Apre o chiude il pannello unificato Quick Config · Soul Forge |
-| **Chiusura Rapida** | `Esc` | Chiude il pannello preservando le modifiche attive nella chat corrente |
-| **Sidebar Status Pill** | Clic su `Global Preset` | Cliccando la pillola nella barra laterale sinistra della Chat si apre la Soul Forge |
+| **Preset Manager Drawer** | `F3` | Apre o chiude il pannello **Preset Manager** |
+| **Chiusura Rapida** | `Esc` | Chiude prima l'eventuale menu picker aperto, poi il pannello Preset Manager mantenendo le modifiche attive in chat |
+| **Sidebar Status Pill** | Clic su `Global Preset` / `Preset Manager` | Cliccando la pillola nella barra laterale sinistra della Chat si apre il Preset Manager |
 | **Push-to-Talk (PTT)** | `Ctrl+Shift` | Attiva la dettatura vocale walkie-talkie hardware-level |
 | **Reset Sessione** | Pulsante `Reset Chat` | Annulla le modifiche di sessione tornando ai default globali |
 
@@ -140,17 +145,18 @@ Situato alla base del pannello, il **Quick Test Lab** offre un ambiente di speri
 ## 🚀 Scenari Operativi Tipici
 
 ### 1. Conversazione Veloce a Risparmio di Risorse
-1. Premi `F3` per aprire la Soul Forge.
-2. Apri il drawer **Payload & Tools Control** e disattiva **Function Calling Tools**.
-3. Chiudi con `Esc` e conversa: il modello risponderà con latenza quasi dimezzata e zero overhead di token.
+1. Premi `F3` per aprire il Preset Manager.
+2. Apri il drawer **Payload & Tools Control** e disattiva **Function Calling Tools** (o seleziona solo i tool indispensabili in **Granular Selection**).
+3. Chiudi con `Esc` e conversa: il modello risponderà con latenza ridotta e minimo overhead di token.
 
-### 2. Creare un Preset Specializzato (es. "Coding Wizard")
-1. Apri la Soul Forge (`F3`).
-2. Seleziona il modello desiderato (es. `qwen2.5-coder:7b` o un backend Cloud).
+### 2. Creare un Preset Specializzato (es. "Hecos Coder")
+1. Apri il Preset Manager (`F3`).
+2. Seleziona il modello desiderato (es. `qwen2.5-coder:14b` o un backend Cloud).
 3. Riduci la **Temperature** a `0.2` nel drawer *Inference*.
-4. Disattiva **Soul & Personality** per ottenere risposte sintetiche e prive di convenevoli.
-5. Clicca su **`New Preset`**, assegna il nome `Coding Wizard` e premi Invio.
-6. Il nuovo preset è ora pronto per essere richiamato in qualsiasi momento!
+4. In **Payload & Tools Control**, seleziona **Granular Selection** e abilita solo i moduli di sviluppo (`CODER`, `EXECUTOR`).
+5. Disattiva **Persona & Personality** per ottenere risposte sintetiche e prive di convenevoli.
+6. Clicca su **`New Preset`**, assegna il nome `Hecos Coder` e conferma.
+7. Il nuovo preset è ora pronto e tracciato per data di creazione e utilizzi!
 
 ### 3. Fissare i Propri Default di Sistema
 1. Configura modello, anima preferita, voce neurale e parametri ottimali per la tua macchina.

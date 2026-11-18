@@ -12,6 +12,6 @@ El **Central Hub** es el centro de mando de Hecos. Accesible a través del icono
 
 ## Características
 - **Configuración Dinámica:** Cambia el Modelo de IA, los ajustes de Voz y la Personalidad (Alma) al instante.
-- **Gestor de Paquetes (HPM):** Una pestaña dedicada a "Paquetes" te permite explorar la Tienda en línea, descargar nuevos widgets, complementos y aplicaciones, e instalarlos con un solo clic.
+- **Module Manager:** Una consola unificada dedicada (**Module Manager**) organiza **Package Library** (paquetes `.hpkg`, plugins, apps, personas), **Core System** (módulos integrados y Lazy Load), **Widget Layout** y la **Store** en línea con instalación en un clic.
 - **Gestión de Usuarios:** Gestiona perfiles locales, bóvedas (vaults) y permisos.
 - **Diseño Simétrico:** Alterna sin problemas entre una vista clásica de Pestañas y una vista global de "Muro" (masonry) para un control total.

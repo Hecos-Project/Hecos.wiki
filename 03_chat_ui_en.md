@@ -19,7 +19,7 @@ The **Chat** is the primary interface of the Hecos WebUI. It provides a rich, mo
 ## Key Features
 - **Rich Text & Code:** Supports full Markdown rendering, tables, and code blocks with syntax highlighting.
 - **Multimodal Input:** Drag and drop images directly into the chat to have Hecos analyze them using its Vision capabilities.
-- **Quick Config & Soul Forge (`F3`):** Unified slide-out drawer to calibrate LLM backends, models, souls, generation parameters, TTS voices, and payload tools with instant live feedback.
+- **Preset Manager (`F3`):** Slide-out drawer to search and load Global Presets and calibrate LLM backends, models, personas, generation parameters, TTS voices, and granular payload tools with instant live feedback.
 - **Voice Integration:** Click the microphone icon or use `Ctrl+Shift` to dictate messages using Push-to-Talk.
 - **Session History:** The left sidebar allows you to manage multiple conversations, rename them, or delete them. All sessions are saved in your local Episodic Memory Vault.
 - **Privacy Modes:** Choose between Normal (saved), Auto-Wipe (RAM only), or Incognito (no trace) for each conversation.
@@ -32,7 +32,7 @@ The **Chat** is the primary interface of the Hecos WebUI. It provides a rich, mo
 ### 1. Left Sidebar: Neural Configuration
 The sidebar acts as the telemetry and control deck for the active companion session. Moving from top to bottom:
 
-* **Global Defaults & Quick Config (`F3`):** An interactive status pill displaying the active Global Preset (or `Configure` status). Clicking this pill or pressing `F3` opens the **Soul Forge (Quick Config)** to adjust backends, models, inference sliders, voice synthesis, and payload controls on the fly.
+* **Preset Manager (`F3`):** An interactive status pill displaying the active Global Preset (or `Configure` status). Clicking this pill or pressing `F3` opens the **Preset Manager** to search saved presets and adjust backends, models, inference sliders, voice synthesis, and payload controls on the fly.
 * **System Status:** Real-time diagnostics displaying the architecture type (**Cloud** or **Local** backend), the active **Model Name**, and the loaded personality matrix—referred to as the **Soul** (e.g., `Motoko Kusanagi`).
 * **Privacy Layer:** Cyber-hardened conversation states:
     * `Normal`: Standard operations, persistent logs.
@@ -43,7 +43,7 @@ The sidebar acts as the telemetry and control deck for the active companion sess
     * `Voice Activation`: Triggers processing upon voice activity detection.
     * `PTT (Push-to-Talk)`: Dual-mode input. Click the chat icon to switch between standard On/Off or PTT. Alternatively, use the **`Ctrl+Shift`** hotkey combo to engage a hardware-level walkie-talkie mode.
 * **Control Room:** A collapsible, slide-out node integrated directly within the chat view to manage active widgets, widgets pipelines, and environmental states.
-* **Packet Manager Link:** Located at the absolute bottom of the sidebar, this terminal shortcut bypasses the Central Hub, dropping you straight into the module installer/updater matrix.
+* **Module Manager Link:** Located at the absolute bottom of the sidebar (`MODULE MANAGER`), this shortcut opens `/hecos/config/ui#packages` to manage Package Library, Core System modules, Widget Layout, and Store extensions.
 
 ![Hecos Chat Interface](https://github.com/Hecos-Project/Hecos-Assets/blob/main/Hecos_Chat_0020.png?raw=true)
 

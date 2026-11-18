@@ -2,9 +2,9 @@
 
 ---
 
-# 📦 27. Hecos Package Manager (HPM)
+# 📦 27. Hecos Module Manager
 
-The **Hecos Package Manager (HPM)** is the nervous system of Hecos extensibility.
+The **Hecos Module Manager** (powered internally by **HPM — Hecos Package Manager**) is the unified control center for Hecos extensibility. Everything in Hecos is a **module** — from Core System components to packaged `.hpkg` extensions — managed from a single interface without overlapping "Manager" menus.
 
 Hecos is engineered with a **minimal, lightweight, and rock-solid Core**, specifically designed to handle only essential system runtimes: the WebUI server, conversational agent loop, sandbox execution layer, and security boundaries. Everything else—from AI capabilities to full visual applications—is implemented through **installable modules and packages**. Thanks to this modular architecture, Hecos is never constrained to a fixed set of capabilities: it is an open-ended platform capable of performing virtually any task.
 
@@ -45,11 +45,11 @@ HPM provides an integrated **Dependency Resolver**:
 
 ---
 
-## 🖥️ Package Manager Web Interface
+## 🖥️ Module Manager Web Interface
 
-You can open the visual Package Manager console in two ways:
-1. Clicking the **`PACKAGE MANAGER`** button located at the bottom of the left chat sidebar.
-2. From the **Central Hub**, navigating to the `/hecos/config/ui#packages` tab.
+You can open the visual Module Manager console in two ways:
+1. Clicking the **`MODULE MANAGER`** button located at the bottom of the left chat sidebar.
+2. From the **Central Hub**, navigating to the `/hecos/config/ui#packages` tab or clicking the **Module Manager** card on the welcome screen.
 
 ![Hecos Package Manager](https://github.com/Hecos-Project/Hecos-Assets/blob/main/Hecos_Package_Manager_005.png?raw=true)
 

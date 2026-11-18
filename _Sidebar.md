@@ -31,10 +31,11 @@
 - [[🔌 22. Universal Tool Hub (MCP)|21_mcp_en]]
 - [[🔑 23. Key Manager & Failover|22_keymanager_en]]
 - [[🛠️ 24. Hardware Troubleshooting|23_troubleshooting_en]]
-- [[🎚️ 25. Global Presets / Soul Forge|24_global_presets_en]]
-- [[🎙️ 26. Hecos Presenter|25_presenter_en]]
-- [[📦 27. Hecos Package Manager (HPM)|26_package_manager_en]]
+- [[🎚️ 25. Global Presets / Preset Manager|24_global_presets_en]]
+- [[📡 26. Hecos Presenter|25_presenter_en]]
+- [[📦 27. Hecos Module Manager|26_package_manager_en]]
 - [[🛒 28. HPM Store & Modular Ecosystem|27_hpm_store_en]]
+- [[💻 29. Hecos Coder & Workspace Runner|28_coder_en]]
 
 **Resources**
 - [[GitHub Wiki ↗|https://github.com/Hecos-Project/Hecos/wiki]]
@@ -67,10 +68,11 @@
 - [[🔌 22. Universal Tool Hub (MCP)|21_mcp_it]]
 - [[🔑 23. Key Manager & Failover|22_keymanager_it]]
 - [[🛠️ 24. Risoluzione Problemi Hardware|23_troubleshooting_it]]
-- [[🎚️ 25. Global Presets / Soul Forge|24_global_presets_it]]
-- [[🎙️ 26. Hecos Presenter|25_presenter_it]]
-- [[📦 27. Hecos Package Manager (HPM)|26_package_manager_it]]
+- [[🎚️ 25. Global Presets / Preset Manager|24_global_presets_it]]
+- [[📡 26. Hecos Presenter|25_presenter_it]]
+- [[📦 27. Hecos Module Manager|26_package_manager_it]]
 - [[🛒 28. HPM Store & Ecosistema Modulare|27_hpm_store_it]]
+- [[💻 29. Hecos Coder & Workspace Runner|28_coder_it]]
 
 ---
 
@@ -100,7 +102,8 @@
 - [[🔌 22. Universal Tool Hub (MCP)|21_mcp_es]]
 - [[🔑 23. Key Manager & Failover|22_keymanager_es]]
 - [[🛠️ 24. Resolución de Problemas|23_troubleshooting_es]]
-- [[🎚️ 25. Global Presets / Soul Forge|24_global_presets_es]]
-- [[🎙️ 26. Hecos Presenter|25_presenter_es]]
-- [[📦 27. Hecos Package Manager (HPM)|26_package_manager_es]]
+- [[🎚️ 25. Global Presets / Preset Manager|24_global_presets_es]]
+- [[📡 26. Hecos Presenter|25_presenter_es]]
+- [[📦 27. Hecos Module Manager|26_package_manager_es]]
 - [[🛒 28. HPM Store & Ecosistema Modular|27_hpm_store_es]]
+- [[💻 29. Hecos Coder & Workspace Runner|28_coder_es]]

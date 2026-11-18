@@ -58,7 +58,7 @@ The Hecos ecosystem encompasses a rich variety of modular categories designed to
 
 ## 🖱️ One-Click Store Browsing & Installation
 
-Inside the **Package Manager** (under the **Store** tab):
+Inside the **Module Manager** (under the **Store** tab):
 1. **Visual Card Browsing:** Packages are presented as rich cards displaying icons, version tags, categories, and concise capability summaries.
 2. **One-Click Installation:** Clicking the **`Install`** button triggers a completely automated installation:
    - Downloads the `.hpkg` archive while verifying its Ed25519 digital signature to guarantee tamper-proof security.
@@ -68,11 +68,11 @@ Inside the **Package Manager** (under the **Store** tab):
 
 ---
 
-## 🏢 Custom & Private Repositories (HPM Settings)
+## 🏢 Custom & Private Repositories (Module Manager Settings)
 
 Hecos does not lock you into the official store. Organizations, developers, and advanced users can easily attach custom or private repositories:
 
-1. Inside the Package Manager, click the gear icon in the top right corner (**HPM Settings**).
+1. Inside the **Module Manager**, click the gear icon in the top right corner (**Module Manager Settings**).
 2. Under **Package Repositories**, enter URLs pointing to custom HTTP/HTTPS endpoints or local file network shares:
    ```text
    Official = https://hecos-project.github.io/store/index.json

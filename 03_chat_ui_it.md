@@ -20,7 +20,7 @@ La **Chat** è l'interfaccia principale della WebUI di Hecos. Fornisce un ambien
 ## Funzionalità Principali
 - **Testo Ricco e Codice:** Supporta il rendering completo di Markdown, tabelle e blocchi di codice con evidenziazione della sintassi.
 - **Input Multimodale:** Trascina e rilascia immagini direttamente nella chat per farle analizzare a Hecos usando le sue capacità di Visione.
-- **Quick Config & Soul Forge (`F3`):** Cassetto unificato a comparsa laterale per calibrare al volo modelli, anime, inferenza, voce TTS e payload dei tool con reattività immediata.
+- **Preset Manager (`F3`):** Cassetto laterale per cercare e caricare i Global Preset e calibrare al volo modelli, persona, inferenza, voce TTS e selezione granulare dei tool nel payload con reattività immediata.
 - **Integrazione Vocale:** Clicca sull'icona del microfono o usa la combinazione `Ctrl+Shift` per dettare messaggi usando la funzione Push-to-Talk.
 - **Cronologia Sessioni:** La barra laterale sinistra ti permette di gestire più conversazioni, rinominarle o eliminarle. Tutte le sessioni sono salvate nel tuo Episodic Memory Vault locale.
 - **Modalità Privacy:** Scegli tra Normale (salvata), Auto-Wipe (solo in RAM) o Incognito (nessuna traccia) per ogni conversazione.
@@ -33,7 +33,7 @@ La **Chat** è l'interfaccia principale della WebUI di Hecos. Fornisce un ambien
 ### 1. Barra Laterale Sinistra: Configurazione Neurale
 La barra laterale funge da console di telemetria e controllo per la sessione attiva. Muovendosi dall'alto verso il basso:
 
-* **Global Defaults & Quick Config (`F3`)**: Pillola di stato interattiva sempre visibile che mostra il Preset Globale attivo (o lo stato `Configure`). Cliccandola, oppure premendo `F3`, si apre all'istante il pannello **Soul Forge (Quick Config)** per modificare parametri, backend, personalità, sintesi vocale e payload.
+* **Preset Manager (`F3`)**: Pillola di stato interattiva sempre visibile che mostra il Preset Globale attivo (o lo stato `Preset Manager / Configure`). Cliccandola, oppure premendo `F3`, si apre all'istante il **Preset Manager** per cercare i preset salvati e modificare parametri, backend, personalità, sintesi vocale e payload.
 * **Stato del Sistema**: Diagnostica in tempo reale che mostra il tipo di architettura (backend **Cloud** o **Locale**), il **Nome del Modello** attivo e la matrice della personalità caricata—definita come l'**Anima** (Soul, ad esempio, `Motoko Kusanagi`).
 * **Livello di Privacy**: Stati di conversazione blindati dal punto di vista informatico:
     * `Normale`: Operazioni standard, registri persistenti.
@@ -44,7 +44,7 @@ La barra laterale funge da console di telemetria e controllo per la sessione att
     * `Attivazione Vocale`: Avvia l'elaborazione al rilevamento dell'attività vocale (VAD).
     * `PTT (Push-to-Talk)`: Input a doppia modalità. Clicca sull'icona della chat per passare da standard On/Off a PTT. In alternativa, usa la combinazione di tasti scelta rapida **`Ctrl+Shift`** per attivare una modalità walkie-talkie a livello hardware.
 * **Control Room**: Un nodo comprimibile e a comparsa integrato direttamente nella vista chat per gestire i widget attivi, le pipeline dei widget e gli stati ambientali.
-* **Link Gestore Pacchetti**: Situato nella parte inferiore della barra laterale, questa scorciatoia bypassa il Central Hub, portandoti direttamente nella matrice di installazione/aggiornamento dei moduli.
+* **Pulsante Module Manager:** Situato nella parte inferiore della barra laterale (`MODULE MANAGER`), apre direttamente `/hecos/config/ui#packages` per gestire *Package Library*, *Core System*, *Widget Layout* e *Store*.
 
 ![Hecos Chat Interface](https://github.com/Hecos-Project/Hecos-Assets/blob/main/Hecos_Chat_0020.png?raw=true)
 

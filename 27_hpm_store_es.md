@@ -58,7 +58,7 @@ El ecosistema de Hecos abarca una amplia variedad de categorías modulares dise�
 
 ## 🖱️ Exploración e Instalación en un Clic
 
-En el panel **Package Manager** (dentro de la pestaña **Store**):
+En el **Module Manager** (dentro de la pestaña **Store**):
 1. **Navegación Visual:** Los paquetes se presentan en tarjetas visuales con iconos representativos, etiquetas de versión, categoría y un resumen claro de sus capacidades.
 2. **Instalación en un Clic:** Al pulsar el botón **`Instalar`**, HPM realiza todo el proceso de forma automática:
    - Descarga el archivo `.hpkg` verificando su firma digital Ed25519 para garantizar su total autenticidad y seguridad.
@@ -68,11 +68,11 @@ En el panel **Package Manager** (dentro de la pestaña **Store**):
 
 ---
 
-## 🏢 Repositorios Personalizados (HPM Settings)
+## 🏢 Repositorios Personalizados (Module Manager Settings)
 
 Hecos no impone el uso exclusivo del repositorio oficial. Tanto empresas como desarrolladores pueden añadir repositorios propios o locales:
 
-1. En el Package Manager, haga clic en el icono del engranaje en la esquina superior derecha (**HPM Settings**).
+1. En el **Module Manager**, haga clic en el icono del engranaje en la esquina superior derecha (**Module Manager Settings**).
 2. En la sección **Package Repositories**, introduzca URLs personalizadas (HTTP/HTTPS) o rutas de red local:
    ```text
    Official = https://hecos-project.github.io/store/index.json
