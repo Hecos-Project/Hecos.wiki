@@ -36,7 +36,7 @@
 - [[📦 27. Hecos Module Manager|26_package_manager_en]]
 - [[🛒 28. HPM Store & Modular Ecosystem|27_hpm_store_en]]
 - [[💻 29. Hecos Coder & Workspace Runner|28_coder_en]]
-- [[📋 30. Action Plans & Progression Tracking|29_action_plans_en]]
+- [[📋 30. Multimodal Action Plans & Progression|29_action_plans_en]]
 
 **Resources**
 - [[GitHub Wiki ↗|https://github.com/Hecos-Project/Hecos/wiki]]
@@ -74,7 +74,7 @@
 - [[📦 27. Hecos Module Manager|26_package_manager_it]]
 - [[🛒 28. HPM Store & Ecosistema Modulare|27_hpm_store_it]]
 - [[💻 29. Hecos Coder & Workspace Runner|28_coder_it]]
-- [[📋 30. Action Plans & Progression Tracking|29_action_plans_it]]
+- [[📋 30. Multimodal Action Plans & Progression|29_action_plans_it]]
 
 ---
 
@@ -109,4 +109,4 @@
 - [[📦 27. Hecos Module Manager|26_package_manager_es]]
 - [[🛒 28. HPM Store & Ecosistema Modular|27_hpm_store_es]]
 - [[💻 29. Hecos Coder & Workspace Runner|28_coder_es]]
-- [[📋 30. Action Plans & Progression Tracking|29_action_plans_es]]
+- [[📋 30. Multimodal Action Plans & Progression|29_action_plans_es]]

@@ -164,6 +164,25 @@ These commands allow you to **inspect and dynamically control the payload compos
 
 ---
 
+### 2b. Multimodal Action Plans & Architect/Coder Commands (`/plan` & `/code`)
+
+Orchestrate structured blueprints (coding, photo shoots, travel, workflows) directly from chat without manual mode switching (see [[📋 30. Multimodal Action Plans & Progression|29_action_plans_en]]):
+
+| Base Command | Alternative Aliases | Description |
+| :--- | :--- | :--- |
+| `/plan <task>` | `/piano <task>` | Designs a structured **Multimodal Action Plan Blueprint** in Architect mode without executing steps yet. |
+| `/plan revise <notes>` | `/piano revise <notes>` | Revises the active pending plan in-place, preserving unaffected sections and incrementing version (`v2`, `v3`...). |
+| `/plan show` | `/plan status`, `/plan list`, `/plan clear`, `/plan approve` | Inspects the active plan (`show`/`status`), clears it (`clear`/`cancel`), approves it (`approve`), or checks planning mode (`mode`). |
+| `/code [task]` | `/coder`, `/sviluppa` | Executes the active approved plan with a Coding preset (or launches a direct Coder workflow for `<task>`). |
+
+#### Practical Examples:
+* **`/plan build a REST API with SQLite and unit tests`** (generates the Blueprint + Checklist awaiting approval)
+* **`/plan Add evening portrait shots in warm candlelight`** *(or `/plan revise ...`)* (revises the active storyboard plan in-place)
+* **`/plan show`** (prints active plan status and steps)
+* **`/code`** (executes the active approved software plan step by step)
+
+---
+
 ### 3. Audio & Speech Synthesis Commands (AUDIO Category)
 
 Commands dedicated to the audio subsystem and direct text-to-speech synthesis.

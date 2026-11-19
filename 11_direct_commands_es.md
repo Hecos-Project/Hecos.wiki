@@ -147,6 +147,19 @@ Estos comandos permiten **inspeccionar y controlar en tiempo real la composició
 
 ---
 
+### 2b. Comandos Multimodal Action Plans (`/plan` y `/code`)
+
+Orquesta Blueprints estructurados (código, sesiones fotográficas, viajes, flujos operativos) directamente desde el chat (véase [[📋 30. Multimodal Action Plans & Progression|29_action_plans_es]]):
+
+| Comando Base | Alias Alternativos | Descripción |
+| :--- | :--- | :--- |
+| `/plan <solicitud>` | `/piano <solicitud>` | Genera un **Blueprint en Markdown** en modo Arquitecto sin ejecutar pasos todavía. |
+| `/plan revise <notas>` | `/piano revise <notas>` | Revisa el plan activo conservando versiones (`v2`, `v3`...) y actualizando la checklist. |
+| `/plan show` | `/plan status`, `/plan list`, `/plan clear`, `/plan approve` | Inspecciona el estado (`show`/`status`), cancela (`clear`/`cancel`), aprueba (`approve`) o consulta el modo (`mode`). |
+| `/code [tarea]` | `/coder`, `/sviluppa` | Ejecuta el plan aprobado con el preset Coder (o lanza una tarea directa de programación). |
+
+---
+
 ### 3. Comandos de Audio y Síntesis de Voz (Categoría AUDIO)
 
 Comandos dedicados al subsistema de audio y síntesis de voz text-to-speech.

@@ -27,6 +27,7 @@ Extensions, apps, and patches are bundled into standalone `.hpkg` packages distr
 Hecos bridges the gap between human and machine through high-fidelity interfaces and native context handling:
 - **Neural Voice Pipeline**: Using low-latency "Push-to-Talk" and advanced TTS/VAD, you can operate the system entirely via voice.
 - **Cognitive Personas**: Hecos can swap its "Persona" or cognitive profile instantly, adapting its tone, knowledge base, and tool-access permissions.
+- **Multimodal Action Plans**: An Architect-first blueprint and step-progression engine (`Plan First` / `/plan`) spanning software development, sequential photo shoots (`IMAGE_GEN`), research, and multi-step workflows — with interactive revision, one-step-at-a-time execution, multi-monitor pop-outs, automatic Markdown backups, and crash recovery (see [[📋 30. Multimodal Action Plans|29_action_plans_en]]).
 - **RAG Semantic Memory**: An advanced vector-based semantic memory vault that allows the system to store, recall, and contextualize interactions securely and permanently.
 
 ## 🖥️ Two Sides of the Same Coin: Console and WebUI

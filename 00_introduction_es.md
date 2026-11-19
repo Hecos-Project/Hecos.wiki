@@ -27,6 +27,7 @@ Las extensiones, aplicaciones y parches se agrupan en paquetes `.hpkg` independi
 Hecos cierra la brecha entre humanos y máquinas a través de interfaces de alta fidelidad y un manejo nativo del contexto:
 - **Canal de Voz Neuronal**: Utilizando "Push-to-Talk" de baja latencia y TTS/VAD avanzado, puedes operar el sistema completamente por voz.
 - **Personas Cognitivas**: Hecos puede cambiar su "Persona" o perfil cognitivo al instante, adaptando su tono, base de conocimientos y permisos de acceso a herramientas.
+- **Multimodal Action Plans**: Motor de diseño Architect-first (`Plan First` / `/plan`) y seguimiento paso a paso para código, storyboards/sesiones fotográficas (`IMAGE_GEN`), viajes, investigación y flujos de trabajo — con revisión interactiva, ejecución paso a paso, ventana Pop-out multimonitor, guardado automático en Markdown y reanudación ante fallos (ver [[📋 30. Multimodal Action Plans|29_action_plans_es]]).
 - **Memoria Semántica RAG**: Una bóveda avanzada de memoria semántica basada en vectores que permite al sistema almacenar, recordar y contextualizar las interacciones de forma segura y permanente.
 
 ## 🖥️ Dos Caras de la Misma Moneda: Consola y WebUI

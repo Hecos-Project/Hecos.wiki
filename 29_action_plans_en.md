@@ -2,9 +2,9 @@
 
 ---
 
-# 📋 30. Action Plans & Progression Tracking
+# 📋 30. Multimodal Action Plans & Progression Tracking
 
-The **Action Plans** subsystem (`ACTION_PLANS`) is Hecos's shared core engine for **designing, revising, tracking, resuming, exporting, and executing multi-step plans** across any domain: software engineering, sequential photo shoots and storyboards, travel itineraries, research plans, events, and operational workflows.
+The **Multimodal Action Plans** subsystem (`ACTION_PLANS`) is Hecos's shared core engine for **designing, revising, tracking, resuming, exporting, and executing multi-step plans** across any domain: software engineering, sequential photo shoots and storyboards, travel itineraries, research plans, events, and operational workflows.
 
 > [!NOTE]
 > **Agnostic Core + Dedicated Global Presets:** The Action Plans core does not lock you into coding or strip tools from your active configuration. For best speed and accuracy (especially on local models), pair it with a **dedicated Global Preset** ([[🎚️ 25. Global Presets / Preset Manager|24_global_presets_en]]) using Granular Tool Selection: e.g., `Hecos Coder` for software, `Hecos Storyboard & Photo Director` for image sequences (`IMAGE_GEN`), or `Hecos Action Planner` for travel, research, and general workflows (`NETSEARCH`).

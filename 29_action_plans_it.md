@@ -2,9 +2,9 @@
 
 ---
 
-# 📋 30. Action Plans & Progression Tracking
+# 📋 30. Multimodal Action Plans & Progression Tracking
 
-Il sistema **Action Plans** (`ACTION_PLANS`) è il motore core condiviso di Hecos per **progettare, revisionare, monitorare, riprendere, salvare ed eseguire piani multi-step** in qualunque dominio: sviluppo software, storyboard e shooting fotografici sequenziali, itinerari di viaggio, ricerche, eventi e workflow operativi.
+Il sistema **Multimodal Action Plans** (`ACTION_PLANS`) è il motore core condiviso di Hecos per **progettare, revisionare, monitorare, riprendere, salvare ed eseguire piani multi-step** in qualunque dominio: sviluppo software, storyboard e shooting fotografici sequenziali, itinerari di viaggio, ricerche, eventi e workflow operativi.
 
 > [!NOTE]
 > **Motore Agnostico + Global Presets Dedicati:** Il core di Action Plans non impone un dominio né elimina i tool della configurazione attiva. Per ottenere i risultati migliori (specialmente con modelli locali), abbinalo a un **Global Preset dedicato** ([[🎚️ 25. Global Presets / Preset Manager|24_global_presets_it]]) con selezione granulare dei tool: es. `Hecos Coder` per il codice, `Hecos Storyboard & Photo Director` per sequenze fotografiche (`IMAGE_GEN`), o `Hecos Action Planner` per viaggi, ricerche e scalette generiche (`NETSEARCH`).

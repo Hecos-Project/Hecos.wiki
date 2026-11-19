@@ -33,3 +33,8 @@ Tres integraciones de terminal disponibles desde el Workspace Runner y el panel 
 
 ## ⚙️ Panel en Central Hub (`#coder`)
 Permite configurar ejecución desde la UI, verificación automática al guardar, timeouts de test, Global Preset y modelo de Aider, formato de edición (`diff` / `whole` / `udiff`) y directivas anti-alucinación para desarrollo de software.
+
+---
+
+## 📋 Integración con Multimodal Action Plans
+**Hecos Coder** se integra de forma nativa con [[📋 30. Multimodal Action Plans & Progression|29_action_plans_es]] (`Plan First` / `/plan`): diseña planos completos de software (`[NEW]`/`[MODIFY]`/`[DELETE]` y pruebas de verificación), ajústalos con **`Revise`** o **`/plan revise`**, y ejecútalos con **`Execute Plan`** (o **`/code`**) seleccionando `Hecos Coder` / `Hecos Coder Pro` en **`Run with Preset`**.

@@ -58,3 +58,8 @@ La vista di elaborazione centrale gestisce il rendering dei dati e il monitoragg
     I comandi possono anche essere attivati tramite sintesi vocale. Dire **"slash"**, **"command"** o **"comando"** seguito dall'identificatore della direttiva attiva immediatamente lo script. 
     
     > *Esempio di Esecuzione:* Pronunciare *"slash souls"* si compila in `/souls`, attivando una stampa diagnostica completa di tutte le personalità dei compagni installate localmente (anime) senza intasare la finestra del contesto di chat.
+
+### 3. Barra Strumenti Input & Card Multimodal Action Plans
+Subito sopra la casella di testo trovi i pulsanti rapidi per allegati documento/immagine, **Reader**, **Media** (apre `hecos/media/` con `images`, `documents`, `audio`, `workspace` e `action_plans/`) e il pulsante **`Plan First`** (*Modalità Architetto*).
+
+* **Card Live Action Plan (`#agent-plan-slot`):** Mostra Blueprint formattati (`Vedi Piano`), checklist interattiva, controlli righe e altezza stile Presenter (**`Righe`** · **`Adatta`** · **`Salva UI`** + maniglia inferiore), selettore **`Esegui con Preset`**, **`Esegui Piano`** / **`Prossimo Step`** / spunta manuale (`○` / `✓`), finestra flottante trascinabile (**`Stacca`**), **`Pop-out`** multi-monitor (`/action-plan-viewer`) ed **Esporta / Importa** nativo OS (`.md` predefinito, `.html` standalone stampabile, `.yaml`, `.json`). Al termine, i piani completati restano compattati in una barra verde riespandibile per rivederli o esportarli in qualsiasi momento. Vedi [[📋 30. Multimodal Action Plans & Progression|29_action_plans_it]].

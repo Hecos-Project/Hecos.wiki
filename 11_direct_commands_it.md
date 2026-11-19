@@ -164,6 +164,25 @@ Questi comandi consentono di **ispezionare e controllare al volo la composizione
 
 ---
 
+### 2b. Comandi Multimodal Action Plans (`/plan` & `/code`)
+
+Orchestra Blueprint strutturati e sequenze multi-step (codice, storyboard fotografici, viaggi, workflow) direttamente dalla chat (vedi [[📋 30. Multimodal Action Plans & Progression|29_action_plans_it]]):
+
+| Comando Base | Alias Alternativi | Descrizione |
+| :--- | :--- | :--- |
+| `/plan <richiesta>` | `/piano <richiesta>` | Genera un **Blueprint Markdown strutturato** in modalità Architetto senza eseguire ancora gli step. |
+| `/plan revise <note>` | `/piano revise <note>` | Revisiona in-place il piano attivo aggiornando versione (`v2`, `v3`...) e checklist. |
+| `/plan show` | `/plan status`, `/plan list`, `/plan clear`, `/plan approve` | Mostra stato e step (`show`/`status`), annulla (`clear`/`cancel`), approva (`approve`) o ispeziona la modalità (`mode`). |
+| `/code [task]` | `/coder`, `/sviluppa` | Avvia l'esecuzione del piano approvato con il preset Coder (o avvia un flusso Coder diretto). |
+
+#### Esempi pratici:
+* **`/plan progetta uno shooting fotografico di 6 scatti in castello gotico`** (crea Blueprint + Checklist in attesa di avvio)
+* **`/plan revise aggiungi luce naturale calda allo scatto 3`** (aggiorna il piano attivo alla revisione successiva)
+* **`/plan show`** (mostra stato ed avanzamento del piano attivo)
+* **`/code`** (esegue il piano software approvato step-by-step)
+
+---
+
 ### 3. Comandi Audio e Sintesi Vocale (Categoria AUDIO)
 
 Comandi dedicati al motore audio e alla sintesi vocale text-to-speech.

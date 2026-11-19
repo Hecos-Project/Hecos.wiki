@@ -57,3 +57,8 @@ The central processing view handles data rendering and environmental monitoring.
     Commands can also be hot-linked via voice synthesis. Saying **"slash"**, **"command"**, or **"comando"** followed by the directive identifier activates the script immediately. 
     
     > *Execution Example:* Voicing *"slash souls"* compiles into `/souls`, triggering a complete diagnostic printout of all locally installed companion personalities (souls) without clogging the chat context window.
+
+### 3. Input Toolbar & Multimodal Action Plans Card
+Just above the chat box, quick-action buttons provide document/image attachments, **Reader**, **Media** (opening `hecos/media/` with `images`, `documents`, `audio`, `workspace`, and `action_plans/`), and the **`Plan First`** toggle (`Architect Mode`).
+
+* **Live Action Plan Card (`#agent-plan-slot`):** Displays structured Blueprints (`View Plan`), interactive checklists, Presenter-style row & height controls (**`Rows`** · **`Adapt`** · **`Save UI`** + bottom resize grip), **`Run with Preset`** selector, **`Execute Plan`** / **`Next Step`** / manual step toggle (`○` / `✓`), **`Float`** draggable window, **`Pop-out`** multi-monitor window (`/action-plan-viewer`), and native OS **Export / Import** (`.md` default, standalone `.html`, `.yaml`, `.json`). Completed plans collapse neatly into an expandable green summary bar so you can review or export them at any time. See [[📋 30. Multimodal Action Plans & Progression|29_action_plans_en]].

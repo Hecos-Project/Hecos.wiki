@@ -37,3 +37,8 @@ Con **Coder** abilitato, la scheda **Coder (Development)** permette di regolare:
 - Timeout test di progetto e interprete Python opzionale.
 - Global Preset per Aider Sidecar, override diretto del modello, override `num_ctx`, formato di modifica (`diff` / `whole` / `udiff`) e stato live di installazione/aggiornamento di Aider.
 - Anti-Hallucination Guard e direttive comportamentali per i modelli di coding.
+
+---
+
+## 📋 Integrazione con Multimodal Action Plans
+**Hecos Coder** lavora in sinergia nativa con [[📋 30. Multimodal Action Plans & Progression|29_action_plans_it]] (`Plan First` / `/plan`): progetta Implementation Plan completi (specifiche `[NEW]`/`[MODIFY]`/`[DELETE]` e suite di test), raffinali con **`Revisiona`** o **`/plan revise`**, poi avvia l'implementazione con **`Esegui Piano`** (o **`/code`**) selezionando `Hecos Coder` / `Hecos Coder Pro` dal menu **`Esegui con Preset`**.

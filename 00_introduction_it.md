@@ -27,6 +27,7 @@ Le estensioni, le app e le patch sono pacchettizzate in pacchetti `.hpkg` indipe
 Hecos colma il divario tra uomo e macchina attraverso interfacce ad alta fedeltà e una gestione nativa del contesto:
 - **Pipeline Vocale Neurale**: Utilizzando il "Push-to-Talk" a bassa latenza e TTS/VAD avanzati, puoi utilizzare il sistema interamente tramite la voce.
 - **Personas Cognitive**: Hecos può scambiare la sua "Persona" o profilo cognitivo all'istante, adattando il suo tono, la sua base di conoscenza e i permessi di accesso agli strumenti.
+- **Multimodal Action Plans**: Motore di pianificazione Architect-first (`Plan First` / `/plan`) e tracciamento progressivo per sviluppo codice, shooting fotografici e storyboard sequenziali (`IMAGE_GEN`), viaggi, ricerche e workflow — con revisione interattiva, esecuzione step-by-step, finestra Pop-out multi-monitor, salvataggio automatico Markdown e ripresa automatica (vedi [[📋 30. Multimodal Action Plans|29_action_plans_it]]).
 - **Memoria Semantica RAG**: Un caveau avanzato di memoria semantica basato su vettori che consente al sistema di memorizzare, richiamare e contestualizzare le interazioni in modo sicuro e permanente.
 
 ## 🖥️ Due Facce della Stessa Medaglia: Console e WebUI

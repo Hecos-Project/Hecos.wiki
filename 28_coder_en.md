@@ -37,3 +37,8 @@ When **Coder** is active, the **Coder (Development)** tab in the Central Hub let
 - Project test timeout (`run_project_test`) and optional Python interpreter override.
 - Aider Sidecar Global Preset, direct model override, `num_ctx` override, edit format (`diff` / `whole` / `udiff`), and live sidecar install/update status.
 - Coding Anti-Hallucination Guard and custom model behavior overrides.
+
+---
+
+## 📋 Integration with Multimodal Action Plans
+**Hecos Coder** pairs natively with [[📋 30. Multimodal Action Plans & Progression|29_action_plans_en]] (`Plan First` / `/plan`): design complete software Implementation Plans (`[NEW]`/`[MODIFY]`/`[DELETE]` file specs + verification suite), refine them across turns with **`Revise`** or **`/plan revise`**, then launch execution with **`Execute Plan`** (or **`/code`**) selecting `Hecos Coder` / `Hecos Coder Pro` from **`Run with Preset`**.
