@@ -162,3 +162,21 @@ Integrado en la parte inferior del panel, el **Quick Test Lab** proporciona un e
 1. Ajuste el modelo, alma preferida, voz neuronal y parámetros óptimos para su hardware.
 2. Haga clic en **`Use as Default`**.
 3. A partir de ese instante, cualquier nueva conversación iniciada en Hecos cargará automáticamente esta configuración.
+
+---
+
+## 🧭 Buenas Prácticas: Núcleo Agnóstico y Global Presets Dedicados por Función
+
+El núcleo de Hecos es intencionadamente **agnóstico respecto al dominio**: en la configuración base (*Base Configuration*), todas las herramientas activas de los módulos instalados permanecen disponibles sin recortes forzados por el sistema.
+
+No obstante, tanto en **modelos locales** (donde `num_ctx` y la VRAM son recursos clave) como en la nube, la mejor práctica es **crear o usar un Global Preset dedicado y optimizado para cada función** en lugar de cargar más de 150 herramientas a la vez:
+
+| Función / Dominio | Preset Recomendado | Selección Granular (`custom`) | Ventajas |
+| :--- | :--- | :--- | :--- |
+| **Desarrollo de Software** | `Hecos Coder` / `Hecos Coder pro` | `ACTION_PLANS__*`, `EXECUTOR__*`, `CODER__*` | Temperatura baja (`0.15–0.2`), sin relleno conversacional, validación automática y enlaces reales |
+| **Storyboards y Sesiones Fotográficas** | `Hecos Storyboard & Photo Director` | `ACTION_PLANS__*`, `IMAGE_GEN__*` | Guía de continuidad visual (sujeto, vestuario, luz), prompts por toma y ejecución **paso a paso (`Next Step`)** |
+| **Planificación General, Viajes e Investigación** | `Hecos Action Planner` | `ACTION_PLANS__*`, `NETSEARCH__*` | Itinerarios, escaletas, checklists marcables manualmente y búsquedas web en vivo |
+| **Conversación Pura / Escritura** | Preset conversacional dedicado | `Function Calling Tools: OFF` | Latencia mínima (TTFT) y cero tokens desperdiciados en esquemas JSON |
+
+> [!TIP]
+> **Heredar el Modelo Global:** Puede dejar vacío el campo **Model** de un Global Preset para que herede automáticamente el modelo activo del Central Hub, o asignar un modelo específico solo para ese perfil. Consulte [[📋 30. Action Plans & Progression Tracking|29_action_plans_es]] para combinar estos presets con planes multi-paso.

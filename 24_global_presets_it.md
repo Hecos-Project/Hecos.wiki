@@ -162,3 +162,21 @@ Situato alla base del pannello, il **Quick Test Lab** offre un ambiente di speri
 1. Configura modello, anima preferita, voce neurale e parametri ottimali per la tua macchina.
 2. Clicca su **`Use as Default`**.
 3. Da questo momento in poi, ogni nuova chat aperta su Hecos inizierà automaticamente con questo assetto perfetto.
+
+---
+
+## 🧭 Best Practice: Core Agnostico & Global Presets Dedicati per Ogni Funzione
+
+Il motore di base di Hecos è progettato per essere **completamente agnostico rispetto al dominio**: nella configurazione base (*Base Configuration*), tutti i tool attivi dei moduli installati restano normalmente disponibili senza filtri imposti dal core.
+
+Tuttavia, sia sui **modelli locali** (dove la finestra `num_ctx` e la VRAM sono risorse preziose) sia sui modelli cloud, la pratica migliore in assoluto è **creare o selezionare un Global Preset dedicato e ottimizzato per ogni funzione specifica**, invece di usare un'unica configurazione generica con 150+ tool caricati contemporaneamente:
+
+| Funzione / Dominio | Preset Consigliato | Selezione Tool Granulare (`custom`) | Vantaggi |
+| :--- | :--- | :--- | :--- |
+| **Sviluppo Software** | `Hecos Coder` / `Hecos Coder pro` | `ACTION_PLANS__*`, `EXECUTOR__*`, `CODER__*` | Temperatura bassa (`0.15–0.2`), zero bloat roleplay, verifica sintassi/test e link reali su disco |
+| **Storyboard & Shooting Fotografici** | `Hecos Storyboard & Photo Director` | `ACTION_PLANS__*`, `IMAGE_GEN__*` | Scheda di coerenza visiva (soggetto, outfit, luci), prompt dettagliati per scatto ed esecuzione **1 scatto alla volta (`Prossimo Step`)** |
+| **Pianificazione Generale, Viaggi & Ricerche** | `Hecos Action Planner` | `ACTION_PLANS__*`, `NETSEARCH__*` | Itinerari, eventi, scalette operative, checklist spuntabili a mano e ricerche web verificate |
+| **Conversazione Pura / Scrittura** | Preset conversazionale dedicato | `Function Calling Tools: OFF` | Massima velocità (TTFT minimo), zero token sprecati in schemi JSON |
+
+> [!TIP]
+> **Ereditare il Modello Globale:** Nei Global Preset dedicati puoi lasciare il campo **Modello** vuoto così che il preset erediti automaticamente il modello configurato nel Central Hub, oppure vincolare un modello specifico (es. un modello coder o creativo) solo per quel profilo. Per approfondire come orchestrare questi preset con i piani multi-step, consulta [[📋 30. Action Plans & Progression Tracking|29_action_plans_it]].

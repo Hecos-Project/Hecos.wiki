@@ -162,3 +162,21 @@ Located at the bottom of the panel, the **Quick Test Lab** provides an isolated 
 1. Calibrate your ideal model, favorite soul, neural voice, and inference settings for your hardware.
 2. Click **`Use as Default`**.
 3. All new chats created in Hecos will automatically initialize with this configuration.
+
+---
+
+## 🧭 Best Practice: Agnostic Core & Dedicated Global Presets per Function
+
+Hecos's core engine is deliberately **domain-agnostic**: in *Base Configuration* (no preset active), all active module tools remain available normally without hardcoded core restrictions.
+
+However, for both **local models** (where `num_ctx` and GPU VRAM are finite) and cloud providers, the recommended workflow is to **create or use a dedicated, fine-tuned Global Preset for each specific function** instead of sending 150+ tools in a single generic profile:
+
+| Function / Domain | Recommended Preset | Granular Tool Selection (`custom`) | Key Benefits |
+| :--- | :--- | :--- | :--- |
+| **Software Development** | `Hecos Coder` / `Hecos Coder pro` | `ACTION_PLANS__*`, `EXECUTOR__*`, `CODER__*` | Low temperature (`0.15–0.2`), zero roleplay overhead, automatic syntax/test checks and verified file links |
+| **Storyboards & Photo Shoots** | `Hecos Storyboard & Photo Director` | `ACTION_PLANS__*`, `IMAGE_GEN__*` | Visual continuity bible (subject, wardrobe, lighting), shot-by-shot prompts, and **1-shot-at-a-time (`Next Step`)** generation |
+| **General Planning, Travel & Research** | `Hecos Action Planner` | `ACTION_PLANS__*`, `NETSEARCH__*` | Itineraries, event schedules, manually checkable checklists, and live web research |
+| **Pure Chat / Creative Writing** | Dedicated conversational preset | `Function Calling Tools: OFF` | Lowest latency (TTFT), zero tokens spent on unused JSON tool schemas |
+
+> [!TIP]
+> **Inheriting the Active Hub Model:** You can leave a Global Preset's **Model** field blank so it automatically inherits your Central Hub's active model, or pin a specialized model only for that profile. To learn how to combine dedicated presets with multi-step plans, see [[📋 30. Action Plans & Progression Tracking|29_action_plans_en]].
