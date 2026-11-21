@@ -4,7 +4,7 @@
 
 # 🚀 2. Avvio e Controllo Iniziale
 
-All'avvio dell'eseguibile o dello script Python, Hecos inizia la sua sequenza di **Avvio Sincronizzato**.
+All'avvio di Hecos, il sistema esegue la sequenza di **Avvio Sincronizzato**.
 
 ### Diagnostica Pre-Avvio
 Il sistema verifica di default:
@@ -14,31 +14,34 @@ Il sistema verifica di default:
 - Risposta del server IA (Backend).
 - Scansione dei Plugin attivi/disattivati.
 
-### ⚡ Bootstrap One-Click
+### ⚡ Installer Unificato & Setup
 
 > [!TIP]
-> **Metodo Consigliato — Installa tramite la Tray!** Scarica solo **Hecos Tray** (il pacchetto leggero), avvialo e apri la **Tray Dashboard**. Vai nella scheda **Updates** e clicca su *Manage Core*: il sistema scarica e configura tutto automaticamente. È il metodo più semplice e completo.
+> **Metodo Consigliato — Installer Grafico Ufficiale:** Scarica **`INSTALL_HECOS_WINDOWS.bat`** (Windows) o **`INSTALL_HECOS_LINUX.sh`** (Linux/macOS) e avvialo. Non serve Python preinstallato: apre una finestra guidata a 5 step per installare **Hecos Completo (Core + Tray)**, **Solo Core** o **Solo Tray**, con barra di progresso live e verifica finale **Doctor**.
 
 > [!IMPORTANT]
-> **Percorso di Installazione**: Si consiglia vivamente di estrarre e installare Hecos in una cartella radice come `C:\Hecos`. Evita di installarlo in `Download`, `Desktop` o cartelle molto profonde, poiché percorsi lunghi o con caratteri speciali/spazi possono causare problemi di avvio o funzionalità non operative. Se scarichi **Hecos Tray** separatamente, installala anch'essa in una cartella radice: `C:\Hecos-Tray`.
+> **Percorso di Installazione**: Puoi installare Hecos su qualsiasi disco o cartella (default `C:\Hecos` + `C:\Hecos-Tray` su Windows, `~/Hecos` + `~/Hecos-Tray` su Linux). Evita solo percorsi con **spazi, accenti o caratteri speciali** (`! & ( )`) e preferibilmente cartelle sincronizzate come `OneDrive`. Core e Tray si trovano automaticamente tramite il registro condiviso `install.toml`.
 
 > [!WARNING]
-> **Dipendenze di Sistema**: Prima di eseguire la configurazione, assicurarsi di aver installato i redistributable richiesti (come `VC_redist`) presenti nella cartella **`dependencies`**. Se mancano, i componenti principali come i modelli IA e il motore Text-To-Speech non si avvieranno.
+> **Dipendenze di Sistema**: L'External Dependency Manager (EDM) integrato nella WebUI gestisce automaticamente eventuali componenti di sistema mancanti (es. `VC_redist`, `Tesseract OCR`, `Node.js`). Le dipendenze Python sono bloccate su versioni testate tramite `constraints.txt`.
 
-**Metodo alternativo (avanzato):** Se hai già il pacchetto Core, usa gli script di avvio universali nella cartella radice:
-- **Windows:** `START_SETUP_HERE_WIN.bat`
-- **Linux:** `START_SETUP_HERE_LINUX.sh`
+**Installer da Riga di Comando (CLI / Server Linux):**
+- **Windows:** `scripts\windows\setup\HECOS_SETUP_WIZARD.bat` (supporta `--unattended`, `--doctor`, `--gui`)
+- **Linux / macOS:** `bash scripts/linux/setup/HECOS_SETUP_WIZARD.sh` (oppure `bash INSTALL_HECOS_LINUX.sh --cli`)
 
-Questi script gestiscono automaticamente la verifica dell'ambiente, le dipendenze e avviano la **Procedura Guidata di Configurazione**.
+**Alternativa partendo da Hecos Tray:**
+- **Windows:** `HECOS_TRAY_SETUP.bat` nella cartella `Hecos-Tray`
+- **Linux:** `bash HECOS_TRAY_SETUP.sh` nella cartella `Hecos-Tray`
 
 > [!TIP]
-> **Avvii Successivi**: Dopo la configurazione iniziale, il modo più veloce e comodo per usare Hecos ogni giorno è avviare la **Hecos Tray**. Fai doppio clic sulla sua icona nella tray di sistema per aprire la **Tray Dashboard** e gestire tutto il sistema da un unico pannello.
+> **Avvii Successivi**: Dopo la configurazione iniziale, il modo più veloce per usare Hecos ogni giorno è avviare **Hecos Tray** (o lasciarlo in avvio automatico) e aprire la **Tray Dashboard** con un doppio clic sull'icona.
 
-### 🧩 Avvio dei Singoli Componenti
-Per gli utenti avanzati, i componenti possono essere avviati singolarmente:
-- **Interfaccia Web:** `HECOS_WEB_RUN_WIN.bat` (Win) / `hecos_web_run.sh` (Linux)
-- **Console Terminale:** `HECOS_CONSOLE_RUN_WIN.bat` (Win) / `HECOS_CONSOLE_RUN.sh` (Linux)
-- **Pacchetto Completo:** `main.py` (Avvia Tray + Backend)
+### 🧩 Launcher & Avvio dei Singoli Componenti
+Per chi preferisce il terminale o vuole avviare un singolo componente senza la Tray:
+- **Global Launcher (Menu da Terminale):** `HECOS GLOBAL LAUNCHER.bat` (Win) / `HECOS GLOBAL LAUNCHER.sh` (Linux) — avvia WebUI, Console, Coding Studio CLI, Setup e Diagnostica (`Doctor`).
+- **Interfaccia Web (Watchdog):** `HECOS_WEBUI_RUN_WIN.bat` (Win) / `HECOS_WEBUI_RUN_LINUX.sh` (Linux)
+- **Console Terminale:** `scripts\windows\run\HECOS_CONSOLE_RUN_WIN.bat` (Win) / `scripts/linux/run/HECOS_CONSOLE_RUN.sh` (Linux)
+- **Hecos Tray:** `START_HECOS_TRAY_WIN.bat` (Win) / `START_HECOS_TRAY_LINUX.sh` (Linux) nella cartella `Hecos-Tray`
 
 ### 🏎️ Avvio Rapido (Fast Boot)
 Puoi attivare il **Fast Boot** nel Pannello di Controllo (**F7**) sotto `SYSTEM` per saltare il controllo iniziale e ridurre il tempo di caricamento a **~0,5 secondi**.

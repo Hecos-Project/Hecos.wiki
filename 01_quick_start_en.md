@@ -4,52 +4,78 @@
 
 # ⚡ 1. Quick Start Guide
 
-Welcome to Hecos! Follow these steps to set up the system and start using AI on your PC right away.
+Welcome to Hecos! Follow these steps to install and configure the system on your PC in minutes — **even if you don't have Python installed**.
 
 ## 1. Installation
 
+### Recommended Method — Official Graphical Installer (1-Click)
+
 > [!TIP]
-> **Recommended Method — Install via the Tray!** Download only **Hecos Tray** (the lightweight package), launch it, and open the **Tray Dashboard**. Go to the **Updates** tab and click *Manage Core*: the system downloads and sets up everything automatically. It's the simplest and most complete method.
+> **The easiest way for all users!** No manual Python installation or terminal commands required. Download a single file from the GitHub Releases page and follow the guided window:
+
+- **Windows:** download and double-click **`INSTALL_HECOS_WINDOWS.bat`**
+- **Linux / macOS:** download and run **`bash INSTALL_HECOS_LINUX.sh`** (or one-liner from terminal: `curl -fsSL https://raw.githubusercontent.com/Hecos-Project/Hecos/main/INSTALL_HECOS_LINUX.sh | bash`)
+
+The installer automatically checks your environment (if Python is missing, it downloads a self-contained **Portable Python 3.11** verified via SHA256 checksum) and opens a **5-step desktop Setup Wizard**:
+1. **Welcome & Language** — Pick your language (English, Italian, Spanish, French, German) and inspect what is already detected on your PC.
+2. **Choose Components** — Select what you want to install:
+   - **Hecos Complete (Core + Tray — Recommended):** downloads and links both the Core engine and the Tray Dashboard automatically.
+   - **Hecos Core Only:** AI engine, WebUI, and CLI tools without the system tray app (ideal for servers or standalone usage).
+   - **Hecos Tray Only:** System Tray & Dashboard linked to an existing Core installation.
+3. **Location & Options** — Choose any drive or folder (with a native **Browse…** button), toggle autostart at login, local **Piper TTS** voice engine, and a Desktop shortcut.
+4. **Live Installation** — Real-time progress bar and collapsible live log. Dependencies are installed against tested versions in `constraints.txt`, preventing unexpected upstream breakage.
+5. **Ready!** — Automatic final **Doctor** verification and a direct **"Launch Hecos Now"** button.
 
 > [!IMPORTANT]
-> **Installation Path**: We strongly recommend extracting and installing Hecos in a root directory like `C:\Hecos`. Avoid installing it in `Downloads`, `Desktop`, or deep folders, as long paths or special characters/spaces in the path can cause startup issues or broken functionalities. If you download **Hecos Tray** separately, install it in a root folder as well: `C:\Hecos-Tray`.
+> **Installation Path**: You can install Hecos on **any drive or folder** (e.g. `C:\Hecos`, `D:\Apps\Hecos` on Windows, or `~/Hecos` on Linux): Core and Tray automatically locate each other via the shared `install.toml` registry. Avoid paths containing **spaces, non-ASCII accents, or special shell characters** (`! & ( )`), and avoid cloud-synced (`OneDrive`) or protected system (`Program Files`) folders.
 
 > [!WARNING]
-> **System Dependencies**: The Hecos ecosystem now includes an automatic **External Dependency Manager (EDM)**. During or after installation, if critical components (like `VC_redist`, `Tesseract OCR`, or `Node.js`) are missing, the WebUI will notify you and let you download and install them in the background with a single click. Make sure you are connected to the internet to allow downloads.
+> **External System Dependencies**: Hecos includes an automatic **External Dependency Manager (EDM)**. If optional system tools (such as `VC_redist`, `Tesseract OCR`, or `Node.js`) are missing, the WebUI notifies you and lets you install them in one click.
 
-**Alternative method (advanced):** If you already downloaded the full Core package, use the automatic setup scripts in the root directory:
-- **Windows:** Double-click `START_SETUP_HERE_WIN.bat`
-- **Linux:** Open a terminal and run `bash START_SETUP_HERE_LINUX.sh`
+---
 
-These scripts will automatically install dependencies and launch the **Setup Wizard** in your browser.
+### Alternative Methods (CLI, Headless Servers & Modular Installs)
 
-## 2. The Setup Wizard
+If you prefer the command line, run a headless Linux server, or already downloaded the packages manually:
 
-The Setup Wizard will open automatically in your browser. It will guide you through:
-- Selecting your AI model (local or cloud-based).
-- Setting your language and preferences.
-- Configuring any API keys you have.
+| Method | Script | Best For |
+|---|---|---|
+| **CLI Setup Wizard** | `scripts/windows/setup/HECOS_SETUP_WIZARD.bat`<br>`scripts/linux/setup/HECOS_SETUP_WIZARD.sh` | Headless Linux/SSH servers, unattended automation (`--unattended`), quick diagnostics (`--doctor`), or repair (`Quick Repair`). |
+| **Terminal Global Launcher** | `HECOS GLOBAL LAUNCHER.bat`<br>`HECOS GLOBAL LAUNCHER.sh` | Launching WebUI, Console, Coding Studio CLI, and Doctor without the Tray (also includes an *Install / Setup* shortcut). |
+| **Standalone Tray Setup** | `HECOS_TRAY_SETUP.bat`<br>`HECOS_TRAY_SETUP.sh` | Alternative flow if you download `Hecos-Tray` first: auto-provisions its own Portable Python with `tkinter` and lets you download Core from there. |
 
-## 3. Starting Hecos
+> [!NOTE]
+> On an already-configured machine, reopening setup performs an instant smart check (`< 1 second`) and **skips `pip`** when all required packages are already satisfied — existing working libraries are never unexpectedly upgraded.
 
-After the initial setup, the fastest daily workflow is:
-- Launch **Hecos Tray** (double-click the `.exe` or run the startup script).
-- Double-click the tray icon to open the **Tray Dashboard**.
-- Click **Start Hecos** to bring the system online.
-- The **WebUI** opens automatically in your browser (or press **F11** anytime).
+---
+
+## 2. First Configuration in the WebUI
+
+Once setup finishes and Hecos launches, open the WebUI to:
+- Pick your AI backend (local via Ollama / llama.cpp or cloud APIs).
+- Configure API keys and AI voices (Piper, Kokoro, Fish Speech, etc.).
+- Enable plugins and install packages from the **Hecos Store**.
+
+## 3. Daily Workflow
+
+After initial setup, the fastest daily workflow is:
+- Launch **Hecos Tray** from your Desktop shortcut (or let it start automatically at OS login).
+- **Double-click** the system tray icon to open the **Tray Dashboard**.
+- Click **Start Hecos** to bring the system online — the **WebUI** opens automatically (or press **F11** anytime).
+- If you installed **Hecos Core Only**, use **`HECOS GLOBAL LAUNCHER.bat`** (or `.sh`) in your Hecos folder.
 
 ## 4. Control Panel (F7)
 
-To change parameters, add new API keys, or activate plugins:
-- Press **F7** on your keyboard, or click the gear/logo icon in the WebUI to open the **Hecos Hub**.
-- Changes are saved instantly.
+To adjust parameters, add API keys, or toggle plugins:
+- Press **F7** on your keyboard or click the gear/logo icon in the WebUI to open the **Hecos Hub**.
+- Changes are saved immediately.
 
 ## 5. Tray — Your Universal Remote Control
 
-Hecos Tray is much more than a simple icon: it's the quick control center for the entire system.
-- The icon sits next to the Windows clock, always available without taking up space.
-- **Double-click** the icon to open the **Tray Dashboard**, from which you can start/stop Hecos, read logs in real time, view active processes, and install updates.
-- **Right-click** for a quick menu with the most common actions.
+Hecos Tray is the quick control center for the entire system:
+- The icon sits near your system clock, always accessible without taking up desktop space.
+- **Double-click** to open the **Tray Dashboard** (start/stop Hecos, live logs, process manager, one-click updates).
+- **Right-click** for a quick context menu with the most common actions.
 
 ---
 *You're all set! Start exploring the potential of your new sovereign local AI operating layer.*

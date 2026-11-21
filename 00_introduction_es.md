@@ -44,7 +44,7 @@ Hecos es un sistema moderno que ofrece dos formas de interactuar:
 Es un icono muy ligero que se sitúa en la esquina inferior derecha, junto al reloj de tu ordenador.
 Haciendo doble clic en el icono de la Tray, se abrirá la increíble **Tray Dashboard**, un panel de control ultrarrápido (se abre en menos de un segundo) que te permite:
 - Comprobar si Hecos está encendido o apagado (y encenderlo con un clic)
-- **Instalar y actualizar el Core** directamente desde la pestaña Updates (puedes descargar solo la Tray y ella se encargará del resto: ¡es el método más sencillo y completo!)
+- **Actualizar y gestionar el Core** directamente desde la pestaña Updates (mientras que para una instalación desde cero el método más sencillo es el **Instalador Gráfico Oficial** `INSTALL_HECOS_WINDOWS.bat` / `INSTALL_HECOS_LINUX.sh`, que instala Core y Tray juntos en un clic).
 - Leer los **Logs en tiempo real** sin tener que abrir la WebUI
 - Ver los **Procesos** de Hecos activos en segundo plano
 - Iniciar rápidamente el Navegador o acceder desde el Móvil
