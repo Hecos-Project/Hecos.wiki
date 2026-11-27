@@ -4,6 +4,8 @@
 
 # 🪐 1. Welcome to Hecos
 
+*Pronounced **Haicos** · IPA: `/ˈhaɪ.kos/` (ha‑i‑cos)*
+
 **The Native Modular AI Operating Layer — Privacy · Speed · Simplicity**
 *Hecos lives on your computer. Your memories, your data, your privacy remain on your computer.*
 
