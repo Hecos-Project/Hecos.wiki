@@ -225,6 +225,27 @@ Comandi modellati su standard come `npm` o `pip` per gestire l'ecosistema di pac
 
 ---
 
+### 4b. Comandi Diretti Autocoscienza Ecosistema, Pacchetti & Estensioni (`AWARENESS`)
+
+Comandi diretti multi-repository con ricerca per capacità e installazione/attivazione a caldo (**Hot-Swap**): funzionano sia digitati in chat/Spotlight sia emessi autonomamente dai modelli locali (vedi [[🧭 31. Autocoscienza Pacchetti & Estensioni|30_ecosystem_awareness_it]]).
+
+| Comando Base | Alias Alternativi | Descrizione |
+| :--- | :--- | :--- |
+| `/store [stato] [repo] [tipo]` | `/ecosystem`, `/pacchetti`, `/packages` | Elenca pacchetti installati, attivi, disattivati (`disabled`), disponibili (`available`) e aggiornamenti (`updates`) su tutti i repository configurati. |
+| `/find_pkg <query>` | `/store_search`, `/cerca_pacchetto`, `/capability` | Cerca per capacità o parola chiave tra estensioni locali disattivate e tutti i repository Store. |
+| `/pkg_info <package_id>` | `/store_info`, `/info_pacchetto` | Mostra scheda dettagliata, tool esposti, comandi slash e stato del pacchetto indicato. |
+| `/pkg_install <package_id>` *(Admin)* | `/acquire_pkg`, `/installa_pacchetto`, `/pkg_enable` | Installa dallo Store o riattiva un pacchetto locale disattivato con hot-reload immediato nello stesso turno. |
+| `/store_sync` | `/repo_sync`, `/aggiorna_store` | Forza la sincronizzazione dei cataloghi su tutti i repository HPM configurati. |
+
+#### Esempi pratici:
+* `/store available` — mostra i pacchetti pronti per l'installazione.
+* `/find_pkg meteo` — individua il pacchetto `weather_pro` e indica se è attivo, disabilitato o disponibile nello Store.
+* `/pkg_info mail` — apre i dettagli del pacchetto email.
+* `/pkg_install weather_pro` — installa o abilita a caldo `weather_pro`.
+* `/store_sync` — aggiorna le cache di tutti i repository.
+
+---
+
 ### 5. Comandi dei Flussi (Categoria FLOWS)
 
 Questi comandi consentono di visualizzare, avviare e monitorare i flussi di automazione creati nella sezione **Flows**.

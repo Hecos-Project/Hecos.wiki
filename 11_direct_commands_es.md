@@ -199,6 +199,27 @@ Comandos para administrar el ecosistema modular de paquetes y extensiones de Hec
 
 ---
 
+### 4b. Comandos Directos de Autoconciencia de Paquetes y Extensiones (`AWARENESS`)
+
+Comandos multi-repositorio para búsqueda por capacidades e instalación/activación en caliente (**Hot-Swap**), disponibles tanto en Chat/Spotlight como para modelos LLM locales (ver [[🧭 31. Autoconciencia de Paquetes y Extensiones|30_ecosystem_awareness_es]]).
+
+| Comando Base | Alias Alternativos | Descripción |
+| :--- | :--- | :--- |
+| `/store [estado] [repo] [tipo]` | `/ecosystem`, `/pacchetti`, `/packages` | Lista paquetes activos, `installed`, `disabled`, `available` y actualizaciones (`updates`) en todos los repositorios configurados. |
+| `/find_pkg <consulta>` | `/store_search`, `/cerca_pacchetto`, `/capability` | Busca por capacidad o palabra clave entre módulos locales deshabilitados y todos los repositorios Store. |
+| `/pkg_info <package_id>` | `/store_info`, `/info_pacchetto` | Muestra ficha completa, herramientas, comandos slash, repositorio y dependencias del paquete. |
+| `/pkg_install <package_id>` *(Admin)* | `/acquire_pkg`, `/installa_pacchetto`, `/pkg_enable` | Instala desde un repositorio configurado o reactiva un paquete local deshabilitado con recarga en caliente. |
+| `/store_sync` | `/repo_sync`, `/aggiorna_store` | Fuerza la actualización de los catálogos en todos los repositorios HPM configurados. |
+
+#### Ejemplos Prácticos:
+* `/store available` — muestra los paquetes disponibles para instalar.
+* `/find_pkg weather` — localiza `weather_pro` indicando si está activo, deshabilitado o en el Store.
+* `/pkg_info mail` — inspecciona los detalles del paquete de correo.
+* `/pkg_install weather_pro` — instala o habilita en caliente `weather_pro`.
+* `/store_sync` — actualiza inmediatamente las cachés de todos los repositorios.
+
+---
+
 ### 5. Comandos de Flujos (Categoría FLOWS)
 
 Estos comandos le permiten enumerar, ejecutar y verificar el estado de los flujos de automatización creados en la sección **Flows**.

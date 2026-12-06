@@ -37,6 +37,7 @@
 - [[🛒 28. HPM Store & Modular Ecosystem|27_hpm_store_en]]
 - [[💻 29. Hecos Coder & Workspace Runner|28_coder_en]]
 - [[📋 30. Multimodal Action Plans & Progression|29_action_plans_en]]
+- [[🧭 31. Ecosystem Self-Awareness & Extensions|30_ecosystem_awareness_en]]
 
 **Resources**
 - [[GitHub Wiki ↗|https://github.com/Hecos-Project/Hecos/wiki]]
@@ -75,6 +76,7 @@
 - [[🛒 28. HPM Store & Ecosistema Modulare|27_hpm_store_it]]
 - [[💻 29. Hecos Coder & Workspace Runner|28_coder_it]]
 - [[📋 30. Multimodal Action Plans & Progression|29_action_plans_it]]
+- [[🧭 31. Autocoscienza Pacchetti & Estensioni|30_ecosystem_awareness_it]]
 
 ---
 
@@ -110,3 +112,4 @@
 - [[🛒 28. HPM Store & Ecosistema Modular|27_hpm_store_es]]
 - [[💻 29. Hecos Coder & Workspace Runner|28_coder_es]]
 - [[📋 30. Multimodal Action Plans & Progression|29_action_plans_es]]
+- [[🧭 31. Autoconciencia de Paquetes y Extensiones|30_ecosystem_awareness_es]]

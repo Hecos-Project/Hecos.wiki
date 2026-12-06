@@ -225,6 +225,27 @@ Commands modeled after standards like `npm` or `pip` to manage Hecos modular pac
 
 ---
 
+### 4b. Ecosystem Self-Awareness, Packages & Extensions Commands (`AWARENESS`)
+
+Multi-repository direct commands for capability discovery and hot-swap installation/enabling — usable both directly in Chat/Spotlight and autonomously by local LLMs (see [[🧭 31. Ecosystem Self-Awareness & Extensions|30_ecosystem_awareness_en]]).
+
+| Base Command | Alternative Aliases | Description |
+| :--- | :--- | :--- |
+| `/store [status] [repo] [type]` | `/ecosystem`, `/pacchetti`, `/packages` | Lists active, `installed`, `disabled`, `available` packages and `updates` across all configured repositories. |
+| `/find_pkg <query>` | `/store_search`, `/cerca_pacchetto`, `/capability` | Searches disabled local modules and all configured Store repositories by capability or keyword. |
+| `/pkg_info <package_id>` | `/store_info`, `/info_pacchetto` | Displays full package metadata, exposed tools, slash commands, repository, and dependencies. |
+| `/pkg_install <package_id>` *(Admin)* | `/acquire_pkg`, `/installa_pacchetto`, `/pkg_enable` | Installs a package from configured repositories or re-enables a disabled local package with instant hot-reload. |
+| `/store_sync` | `/repo_sync`, `/aggiorna_store` | Force-refreshes package catalogs across all configured HPM repositories. |
+
+#### Practical Examples:
+* `/store available` — lists packages available to install from configured repositories.
+* `/find_pkg weather` — locates `weather_pro` across local/disabled packages and configured Stores.
+* `/pkg_info mail` — inspects full details of the mail package.
+* `/pkg_install weather_pro` — installs or hot-enables `weather_pro`.
+* `/store_sync` — immediately updates all repository catalog caches.
+
+---
+
 ### 5. Flow Commands (FLOWS Category)
 
 These commands allow you to list, run, and monitor automation flows created in the **Flows** editor.
