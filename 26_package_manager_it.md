@@ -19,7 +19,7 @@ I pacchetti HPM (distribuiti nel formato crittografato `.hpkg`) rappresentano il
 - **Plugins:** Capacità operative reattive e strumenti richiamati dall'IA per interagire con il mondo reale (automazione OS, ricerche web, visione, audio).
 - **Autonomous Apps (App Autonome):** Vere e proprie applicazioni web complete dotate di interfaccia a pieno schermo, rotte API indipendenti e database locale (es. *Drive*, *Flows*, *Lists*, *Calendar*).
 - **System Apps:** Strumenti dedicati alla manutenzione, diagnostica e backup.
-- **Personas & Souls:** Pacchetti di personalità, lore e direttive comportamentali per l'assistente.
+- **Anime / Souls *(tipo codice: `persona`)*:** Pacchetti di identità, tono, lore, avatar e direttive comportamentali per l'assistente.
 - **Widgets:** Componenti visuali interattivi pronti per essere agganciati alla bacheca della Control Room.
 - **Libraries & Assets:** Risorse condivise, dataset e modelli ausiliari.
 

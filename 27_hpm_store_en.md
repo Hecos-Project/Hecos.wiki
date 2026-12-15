@@ -50,8 +50,8 @@ The Hecos ecosystem encompasses a rich variety of modular categories designed to
 - **`mcp_tools` (Model Context Protocol):** A universal bridge to connect any external MCP server and tool registry directly into Hecos.
 - **`vision_tools`:** Advanced visual inspection, live desktop screenshot analysis, and multilingual document OCR.
 
-### 6. Personas (Souls) & Aesthetic Themes
-- Complete AI companion personalities downloadable in a single click, featuring custom avatars, tailored system prompts, neural voices, and distinct character traits.
+### 6. Souls *(code: `persona`)* & Aesthetic Themes
+- Complete AI companion Souls downloadable in a single click, featuring custom avatars, tailored system prompts, media libraries, and distinct character traits.
 - Theme packs that transform the visual appearance, color palette, and layout styling of the Hecos WebUI.
 
 ---

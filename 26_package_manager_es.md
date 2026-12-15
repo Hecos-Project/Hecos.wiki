@@ -19,7 +19,7 @@ Los paquetes HPM (distribuidos en el formato cifrado y firmado `.hpkg`) unifican
 - **Plugins:** Herramientas reactivas invocadas por el LLM para interactuar con el entorno (automatización del SO, búsqueda en la red, visión, audio).
 - **Autonomous Apps (Aplicaciones Autónomas):** Auténticas aplicaciones web locales completas, con interfaz a pantalla completa, rutas API independientes y almacenamiento propio (ej. *Drive*, *Flows*, *Lists*, *Calendar*).
 - **System Apps:** Herramientas dedicadas a mantenimiento, diagnóstico y copias de seguridad.
-- **Personas & Souls:** Paquetes de personalidad, tono, trasfondo y directivas para los compañeros de IA.
+- **Almas / Souls *(tipo en código: `persona`)*:** Paquetes de identidad, tono, trasfondo, avatar y directivas para los compañeros de IA.
 - **Widgets:** Componentes visuales interactivos diseñados para integrarse en la Control Room.
 - **Libraries & Assets:** Librerías compartidas, recursos multimedia y modelos auxiliares.
 

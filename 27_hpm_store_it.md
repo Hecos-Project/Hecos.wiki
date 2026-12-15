@@ -50,8 +50,8 @@ L'ecosistema di Hecos comprende un'ampia varietà di categorie modulari pensate 
 - **`mcp_tools` (Model Context Protocol):** Hub universale per connettere qualsiasi server MCP esterno ad Hecos.
 - **`vision_tools`:** Capacità di ispezione visiva avanzata, analisi di screenshot in tempo reale e OCR documentale multilingua.
 
-### 6. Anime (Souls), Personalità e Temi
-- Pacchetti di personalità installabili con un clic, completi di avatar, prompt di sistema ottimizzati, voce neurale associata e tratti caratteriali dedicati.
+### 6. Anime / Souls *(codice: `persona`)* e Temi
+- Pacchetti di Anime AI installabili con un clic, completi di avatar, prompt di sistema ottimizzati, libreria media e tratti caratteriali dedicati.
 - Temi estetici per rinnovare completamente la palette cromatica e lo stile visuale della WebUI di Hecos.
 
 ---

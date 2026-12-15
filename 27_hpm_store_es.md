@@ -50,8 +50,8 @@ El ecosistema de Hecos abarca una amplia variedad de categorías modulares dise�
 - **`mcp_tools` (Model Context Protocol):** Hub universal para conectar cualquier servidor y registro de herramientas MCP externo directamente con Hecos.
 - **`vision_tools`:** Inspección visual avanzada, análisis de capturas de pantalla en tiempo real y OCR multilingüe para documentos.
 
-### 6. Almas (Souls), Personalidades y Temas
-- Personalidades de IA instalables en un solo clic, con avatares, instrucciones de sistema personalizadas, voces neuronales y rasgos característicos únicos.
+### 6. Almas / Souls *(código: `persona`)* y Temas
+- Almas de IA instalables en un solo clic, con avatares, instrucciones de sistema personalizadas, galería multimedia y rasgos característicos únicos.
 - Paquetes de temas para transformar por completo el diseño visual, paleta de colores y estilos de la WebUI de Hecos.
 
 ---

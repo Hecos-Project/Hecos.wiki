@@ -13,7 +13,10 @@
 In earlier releases, Hecos maintained separate configuration panels for global defaults and per-chat overrides. This architecture has been unified into a single, cohesive drawer: **Preset Manager**:
 
 > [!NOTE]
-> **Unified Architecture:** From the **Preset Manager** drawer, you can search and load saved presets, calibrate every facet of Hecos (LLM backends and models, personas, inference parameters, TTS voice synthesis, and granular payload tool selection), test changes live in your conversation, or promote them to a permanent preset with a single click.
+> **Unified Architecture:** From the **Preset Manager** drawer, you can search and load saved presets, calibrate every facet of Hecos (LLM backends and models, Souls, inference parameters, TTS voice synthesis, and granular payload tool selection), test changes live in your conversation, or promote them to a permanent preset with a single click.
+
+> [!TIP]
+> **Soul (`persona`) vs Global Presets:** A **Soul** (technically named `persona` in code and `.hpkg` packages) defines *only* the AI's identity, character, tone, and avatar (see [[🎭 15. Souls (AI Identities)|14_personas_en]]). A **Global Preset** bundles together **all individual presets** created across the various Hecos sections — **Soul** + **LLM Model** + **Inference Preset** + **TTS Voice Preset** + **Payload & Tools** — so you can switch complete setups in one click.
 
 ---
 
@@ -40,8 +43,8 @@ The panel is organized into 7 functional sections, designed for both intuitive q
 - **Context Bar:** Displays at a glance the active settings for the current conversation (*This chat*) versus the default profile applied to newly created chats (*New chats default*).
 - **Searchable Global Preset Picker & Total Counter:**
   - Displays the **total number of saved presets** (`N presets`) next to the selector label and the live **visible / total** count (`M / N`) inside the search bar while filtering.
-  - Real-time text filter by preset name, ID, model, persona, tags, or description.
-  - Each preset entry displays inline telemetry badges: **creation date** (`📅 DD/MM/YY`), **usage count** (`⚡ N×`), and **last-used timestamp** (`🕒 DD/MM HH:MM` or `Never`), with a hover preview card showing model, persona, TTS, and inference specs.
+  - Real-time text filter by preset name, ID, model, Soul, tags, or description.
+  - Each preset entry displays inline telemetry badges: **creation date** (`📅 DD/MM/YY`), **usage count** (`⚡ N×`), and **last-used timestamp** (`🕒 DD/MM HH:MM` or `Never`), with a hover preview card showing model, Soul, TTS, and inference specs.
   - Accompanied by quick action buttons to **Rename** (`✏️`), **Duplicate** (`📋`), or **Delete** (`🗑️`) the selected preset.
 - **Action Buttons:** Fast access to *Update Preset*, *New Preset*, *Use as Default*, and *Reset Chat*.
 
@@ -54,8 +57,8 @@ Enables you to select the inference provider and active neural model:
   - `Llama.cpp (GGUF)`: Direct native integration with the llama.cpp engine.
 - **Model Name:** Dynamic selector that queries the chosen backend in real time and automatically populates installed and configured models.
 
-### 3. Soul & Instructions (Persona & Directives)
-- **Soul File:** Selects the cognitive persona identity (`.soul.yaml` or `.json`), shaping the assistant's character, tone, emotional demeanor, and background lore.
+### 3. Soul & Instructions (Identity & Directives)
+- **Soul File:** Selects the cognitive Soul identity (`.yaml` file inside `hecos/personas/`), shaping the assistant's character, tone, emotional demeanor, and background lore.
 - **Instructions & Notes Drawer (Collapsible):**
   - **Include Global Direct Instructions:** Toggles the foundational core system prompt instructions provided by Hecos.
   - **Include Global Safety Disclaimer:** Toggles safety boundaries and ethical guidelines.
@@ -94,7 +97,7 @@ flowchart TD
     
     subgraph PayloadControl ["Payload & Tools Control"]
         T1["Function Calling Tools<br/>(~25k Schema Tokens)"]
-        T2["Soul & Personality<br/>(Lore, Demeanor, Style)"]
+        T2["Soul Directives<br/>(Lore, Demeanor, Style)"]
         T3["Memory Vault & History<br/>(Episodic Memory + Turns)"]
         T4["Thinking in History<br/>(&lt;think&gt;...&lt;/think&gt;)"]
     end
@@ -112,9 +115,9 @@ flowchart TD
   - **All (Auto) vs Granular Selection:** You can let Hecos expose all active non-lazy tools automatically, OR switch to **Granular Selection** to filter modules and cherry-pick individual tools (e.g., only `CODER__*` and `EXECUTOR__read_file`) with live per-module and total token-budget estimation (`selected / total tools · ~Xk tok`). Selecting `None` in granular mode cleanly disables tool overhead without losing your saved list.
   - **When to disable:** In pure conversational dialogue, roleplay, or creative writing. Turning this off (or narrowing via Granular Selection) drastically reduces prompt token overhead and Time-To-First-Token (TTFT) on local GPUs.
   - **Security Guardrail:** When tools are switched `OFF`, the prompt builder activates strict `CONVERSATION MODE`, and the system `Tool Dispatcher` enforces a hard barrier preventing accidental background tool execution.
-- **Persona & Personality Directives:**
-  - **What it does:** Injects the active persona's lore rules, expressive quirks, and character instructions.
-  - **When to disable:** When you require an objective, neutral, technical assistant ("Pure LLM Mode") without personality styling.
+- **Soul Directives:**
+  - **What it does:** Injects the active Soul's lore rules, expressive quirks, and character instructions.
+  - **When to disable:** When you require an objective, neutral, technical assistant ("Pure LLM Mode") without Soul styling.
 - **Memory Vault & History:**
   - **What it does:** Sends recent conversation turns and long-term memories retrieved from the Episodic Memory Vault.
   - **When to disable:** For isolated, one-shot tasks (e.g., summarizing an article or translating a snippet) where past chat context would pollute or distract the response.

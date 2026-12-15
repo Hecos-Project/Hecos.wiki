@@ -13,7 +13,10 @@ Los **Global Presets** y el panel **Preset Manager** constituyen el centro de co
 En versiones anteriores, Hecos empleaba paneles separados para ajustes globales y sobrescrituras por chat. Esta disposición se ha unificado en una única interfaz clara: **Preset Manager**:
 
 > [!NOTE]
-> **Arquitectura Unificada:** Desde el panel **Preset Manager** es posible buscar perfiles guardados y calibrar todos los aspectos de Hecos (modelos LLM, personalidades, parámetros de inferencia, síntesis de voz TTS y selección granular de herramientas en el payload), probarlos en tiempo real o promoverlos a preset permanente con un solo clic.
+> **Arquitectura Unificada:** Desde el panel **Preset Manager** es posible buscar perfiles guardados y calibrar todos los aspectos de Hecos (modelos LLM, Almas/Souls, parámetros de inferencia, síntesis de voz TTS y selección granular de herramientas en el payload), probarlos en tiempo real o promoverlos a preset permanente con un solo clic.
+
+> [!TIP]
+> **Alma (`persona`) vs Global Presets:** Un **Alma (Soul)** — llamada técnicamente `persona` en el código y en los paquetes `.hpkg` — define *únicamente* la identidad, el carácter, el tono y el avatar de la IA (ver [[🎭 15. Almas (Souls)|14_personas_es]]). Un **Global Preset** agrupa **todos los presets individuales** creados en las distintas secciones de Hecos — **Alma** + **Modelo LLM** + **Preset de Inferencia** + **Preset de Voz TTS** + **Payload y Herramientas** — para cambiar toda tu configuración con un solo clic.
 
 ---
 
@@ -40,7 +43,7 @@ El panel se divide en 7 secciones funcionales organizadas para ofrecer tanto aju
 - **Barra de Contexto:** Muestra de un vistazo la configuración aplicada a la conversación activa (*This chat*) frente al perfil predeterminado global para nuevas conversaciones (*New chats default*).
 - **Selector Buscable de Global Presets & Contador Total:**
   - Muestra el **total de presets guardados** (`N presets`) junto a la etiqueta del selector y el contador **visibles / total** (`M / N`) dentro del buscador al filtrar.
-  - Filtro de texto en tiempo real por nombre, ID, modelo, persona, etiquetas o descripción.
+  - Filtro de texto en tiempo real por nombre, ID, modelo, Alma (Soul), etiquetas o descripción.
   - Cada entrada muestra insignias de estadísticas: **fecha de creación** (`📅 DD/MM/AA`), **número de usos** (`⚡ N×`) y **último uso** (`🕒 DD/MM HH:MM` o `Never`), con tarjeta de vista previa al pasar el cursor.
   - Botones de acción directa para **Renombrar** (`✏️`), **Duplicar** (`📋`) o **Eliminar** (`🗑️`) el preset seleccionado.
 - **Botones de Acción:** Acceso directo a *Update Preset*, *New Preset*, *Use as Default* y *Reset Chat*.
@@ -54,8 +57,8 @@ Permite seleccionar el proveedor de inferencia y el modelo neuronal activo:
   - `Llama.cpp (GGUF)`: Integración directa nativa con el motor llama.cpp.
 - **Model Name:** Selector dinámico que consulta el backend en tiempo real y enumera automáticamente los modelos instalados o configurados.
 
-### 3. Soul & Instructions (Alma, Personalidad y Directivas)
-- **Soul File:** Selector de la identidad cognitiva (archivo `.soul.yaml` o `.json`), que define el carácter, tono, estilo conversacional e historia del asistente.
+### 3. Soul & Instructions (Alma y Directivas)
+- **Soul File:** Selector de la identidad del Alma (archivo `.yaml` en `hecos/personas/`), que define el carácter, tono, estilo conversacional e historia del asistente.
 - **Drawer Instructions & Notes (Plegable):**
   - **Include Global Direct Instructions:** Activa o desactiva las directivas base del sistema suministradas por el núcleo de Hecos.
   - **Include Global Safety Disclaimer:** Activa o desactiva las directivas de seguridad global.
@@ -94,7 +97,7 @@ flowchart TD
     
     subgraph PayloadControl ["Payload & Tools Control"]
         T1["Function Calling Tools<br/>(~25k Tokens en Esquemas)"]
-        T2["Soul & Personality<br/>(Lore, Tono, Reglas)"]
+        T2["Soul Directives<br/>(Alma, Lore, Tono, Reglas)"]
         T3["Memory Vault & History<br/>(Memoria Episódica + Turnos)"]
         T4["Thinking in History<br/>(&lt;think&gt;...&lt;/think&gt;)"]
     end
@@ -112,8 +115,8 @@ flowchart TD
   - **All (Auto) vs Granular Selection:** Permite exponer automáticamente todas las herramientas activas o activar **Granular Selection** para filtrar módulos y elegir herramientas individuales (ej. solo `CODER__*` y `EXECUTOR__read_file`) con cálculo en vivo del presupuesto de tokens (`seleccionadas / totales · ~Xk tok`).
   - **Cuándo desactivarlo:** En conversaciones puramente de texto o escritura creativa. Al desactivarlo (o acotarlo por módulo) se reduce drásticamente el consumo de tokens y la latencia de respuesta (TTFT) en modelos locales.
   - **Guardrail de Seguridad:** Cuando las herramientas están en `OFF`, el generador de prompts activa la directiva `CONVERSATION MODE` y el despachador de herramientas (`Tool Dispatcher`) bloquea de forma estricta cualquier ejecución accidental de comandos en segundo plano.
-- **Persona & Personality Directives:**
-  - **Qué hace:** Inyecta los rasgos de personalidad, manierismos y contexto histórico de la persona activa.
+- **Soul Directives (Directivas del Alma):**
+  - **Qué hace:** Inyecta los rasgos de carácter, manierismos y contexto histórico del Alma activa.
   - **Cuándo desactivarlo:** Para trabajar con un modelo aséptico, técnico y puramente neutral ("Modo Pure LLM").
 - **Memory Vault & History:**
   - **Qué hace:** Incluye los turnos recientes de la conversación y los recuerdos semánticos rescatados del Memory Vault episódico.

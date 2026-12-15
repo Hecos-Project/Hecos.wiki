@@ -19,7 +19,7 @@ HPM packages (distributed in the cryptographically signed `.hpkg` format) serve 
 - **Plugins:** Reactive tools and capabilities called by the LLM for real-world interactions (OS automation, web search, computer vision, audio playback).
 - **Autonomous Apps:** Full-blown local web applications with dedicated full-screen views, independent API routes, and local database storage (e.g., *Drive*, *Flows*, *Lists*, *Calendar*).
 - **System Apps:** Maintenance, diagnostic, hardware monitoring, and backup utilities.
-- **Personas & Souls:** Personality, tone, lore, and behavioral instruction packs for your AI companions.
+- **Souls *(code type: `persona`)*:** Identity, tone, lore, avatar, and behavioral instruction packs for your AI companions.
 - **Widgets:** Interactive UI components embeddable directly into the Control Room telemetry board.
 - **Libraries & Assets:** Shared helper packages, asset packs, and auxiliary models used across other modules.
 
