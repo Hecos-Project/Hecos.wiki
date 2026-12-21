@@ -1,8 +1,8 @@
-[[ 🇬🇧 English | 32_proactive_companion_en ]] | [[ 🇮🇹 Italiano | 32_proactive_companion_it ]] | [[ 🇪🇸 Español | 32_proactive_companion_es ]]
+[[ 🇬🇧 English | 15_proactive_companion_en ]] | [[ 🇮🇹 Italiano | 15_proactive_companion_it ]] | [[ 🇪🇸 Español | 15_proactive_companion_es ]]
 
 ---
 
-# 🤝 33. Proactive Companion
+# 🤝 16. Proactive Companion
 
 **Proactive Companion** is the part of Hecos that lets it take the initiative — greeting you, warning you when something goes wrong on your computer or network, sharing helpful daily check-ins, and reacting out loud to what **Live Vision** sees.
 

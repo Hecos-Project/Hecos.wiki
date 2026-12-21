@@ -1,8 +1,8 @@
-[[ 🇬🇧 English | 32_proactive_companion_en ]] | [[ 🇮🇹 Italiano | 32_proactive_companion_it ]] | [[ 🇪🇸 Español | 32_proactive_companion_es ]]
+[[ 🇬🇧 English | 15_proactive_companion_en ]] | [[ 🇮🇹 Italiano | 15_proactive_companion_it ]] | [[ 🇪🇸 Español | 15_proactive_companion_es ]]
 
 ---
 
-# 🤝 33. Proactive Companion
+# 🤝 16. Proactive Companion
 
 **Proactive Companion** es la parte de Hecos que le permite tomar la iniciativa: saludarte al volver, avisarte si ocurre algo en tu equipo o tu red, darte recordatorios útiles diarios y comentar en voz alta lo que ve mediante **Live Vision**.
 

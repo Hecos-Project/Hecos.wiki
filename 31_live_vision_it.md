@@ -89,6 +89,6 @@ Ogni categoria (come *Safety Alert*, *Person Entered*, *Object Shown*, *Gesture*
 ---
 
 ### Vedi Anche
-- [[🤝 33. Proactive Companion|32_proactive_companion_it]]
+- [[🤝 16. Proactive Companion|15_proactive_companion_it]]
 - [[🎚️ 25. Global Presets / Preset Manager|24_global_presets_it]]
 - [[🎛️ 6. Control Room|05_control_room_it]]
