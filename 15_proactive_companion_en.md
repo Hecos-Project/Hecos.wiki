@@ -6,21 +6,22 @@
 
 **Proactive Companion** is the part of Hecos that lets it take the initiative — greeting you, warning you when something goes wrong on your computer or network, sharing helpful daily check-ins, and reacting out loud to what **Live Vision** sees.
 
-Instead of only answering when you type, Hecos becomes an attentive companion that **knows when to speak up and when to stay quiet**.
+Think of the iconic helpful computers from cartoons and sci-fi — like *Teletraan*, *Jarvis*, *KITT*, or *Synergy*. Instead of only answering when you type, Hecos becomes an attentive companion that **knows when to speak up and when to stay quiet**.
 
-> **Where to find it:** Open the **Central Hub** and look for **Proactive Companion** to choose a profile, adjust quiet hours, manage alerts, or review the activity journal.
+> **Where to find it:** Open the **Central Hub** and look for **Proactive Companion** to pick a preset, adjust quiet hours, manage alerts, or review the activity journal.
 
 ---
 
-## 🎚️ Pick How Active You Want It (Autonomy Profiles)
+## 🎚️ Pick How Active You Want It (Ready-Made Presets)
 
-You can adjust Hecos's personality and frequency with a single profile selector:
+You can adjust how proactive Hecos is with ready-made presets (and even create your own):
 
-- **`silent`:** Stays quiet unless something truly urgent happens.
-- **`hecos`:** Balanced everyday companion.
-- **`teletraan`:** Informative, status-focused updates.
-- **`jarvis` / `kitt`:** More conversational, observant, and responsive.
-- **`synergy`:** Works closely with your other active modules and visual events.
+- **Hecos Balanced Companion:** Everyday mix of helpful check-ins and timely alerts.
+- **Senior Care & Assistance:** Gentle reminders, medication prompts, wellness check-ins, and quick emergency contacts.
+- **Cyber & Infrastructure Sentinel:** Focused on network, security, and system health warnings.
+- **Focus & Digital Wellbeing Coach:** Encourages healthy breaks, hydration, and focused work habits.
+- **Minimal Essential (Critical Only):** Stays quiet unless something truly urgent happens.
+- **All Modules:** Enables alerts across every available module.
 
 You can also choose **how messages are phrased**:
 - **Creative Live:** Natural, varied phrasing generated on the fly.

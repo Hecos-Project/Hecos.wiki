@@ -6,21 +6,22 @@
 
 **Proactive Companion** es la parte de Hecos que le permite tomar la iniciativa: saludarte al volver, avisarte si ocurre algo en tu equipo o tu red, darte recordatorios útiles diarios y comentar en voz alta lo que ve mediante **Live Vision**.
 
-En lugar de responder solo cuando escribes, Hecos se convierte en un compañero atento que **sabe cuándo hablar y cuándo guardar silencio**.
+Al estilo de los icónicos ordenadores de los dibujos animados y la ciencia ficción — como *Teletraan*, *Jarvis*, *KITT* o *Synergy*. En lugar de responder solo cuando escribes, Hecos se convierte en un compañero atento que **sabe cuándo hablar y cuándo guardar silencio**.
 
-> **Dónde encontrarlo:** Abre el **Central Hub** y entra en **Proactive Companion** para elegir tu perfil, ajustar las horas de silencio, gestionar avisos o revisar el diario de actividad.
+> **Dónde encontrarlo:** Abre el **Central Hub** y entra en **Proactive Companion** para elegir un preset, ajustar las horas de silencio, gestionar avisos o revisar el diario de actividad.
 
 ---
 
-## 🎚️ Elige Qué Tan Activo Lo Quieres (Perfiles de Autonomía)
+## 🎚️ Elige Qué Tan Activo Lo Quieres (Presets Listos para Usar)
 
-Puedes ajustar la iniciativa de Hecos con un solo selector:
+Puedes ajustar la iniciativa de Hecos con presets listos para usar (o crear los tuyos):
 
-- **`silent`:** Permanece en silencio salvo en situaciones realmente urgentes.
-- **`hecos`:** Equilibrio diario natural.
-- **`teletraan`:** Avisos claros y centrados en el estado del sistema.
-- **`jarvis` / `kitt`:** Más conversacional, atento y participativo.
-- **`synergy`:** Trabaja coordinado con tus otros módulos activos y la visión en vivo.
+- **Hecos Balanced Companion:** Equilibrio diario entre saludos útiles y avisos oportunos.
+- **Senior Care & Assistance:** Recordatorios suaves de medicación, bienestar y contactos de emergencia.
+- **Cyber & Infrastructure Sentinel:** Enfocado en red, seguridad y salud del sistema.
+- **Focus & Digital Wellbeing Coach:** Fomenta pausas saludables, hidratación y concentración.
+- **Minimal Essential (Critical Only):** Permanece en silencio salvo en situaciones realmente urgentes.
+- **All Modules:** Activa los avisos en todos los módulos disponibles.
 
 También puedes elegir **el estilo de los mensajes**:
 - **Creative Live:** Frases naturales y variadas creadas al momento.

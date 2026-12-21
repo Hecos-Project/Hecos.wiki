@@ -6,21 +6,22 @@
 
 **Proactive Companion** è la parte di Hecos che gli permette di prendere l'iniziativa: salutarti quando torni, avvisarti se succede qualcosa al PC o alla rete, proporti piccoli promemoria quotidiani e commentare a voce ciò che vede tramite **Live Vision**.
 
-Invece di rispondere solo quando scrivi, Hecos diventa un compagno attento che **sa quando intervenire e quando restare in silenzio**.
+Un po' come i celebri computer dei cartoni animati e della fantascienza — come *Teletraan*, *Jarvis*, *KITT* o *Synergy*. Invece di rispondere solo quando scrivi, Hecos diventa un compagno attento che **sa quando intervenire e quando restare in silenzio**.
 
-> **Dove trovarlo:** Apri il **Central Hub** e entra in **Proactive Companion** per scegliere il profilo, impostare le ore di silenzio, gestire gli avvisi o consultare il diario delle attività.
+> **Dove trovarlo:** Apri il **Central Hub** e entra in **Proactive Companion** per scegliere un preset, impostare le ore di silenzio, gestire gli avvisi o consultare il diario delle attività.
 
 ---
 
-## 🎚️ Scegli Quanto Deve Essere Attivo (Profili di Autonomia)
+## 🎚️ Scegli Quanto Deve Essere Attivo (Preset Pronti all'Uso)
 
-Puoi cambiare subito il comportamento di Hecos scegliendo un profilo:
+Puoi cambiare subito il comportamento di Hecos scegliendo uno dei preset pronti (o creandone di tuoi):
 
-- **`silent`:** Resta in silenzio salvo avvisi davvero urgenti.
-- **`hecos`:** Equilibrio quotidiano naturale.
-- **`teletraan`:** Aggiornamenti chiari e orientati allo stato del sistema.
-- **`jarvis` / `kitt`:** Più colloquiale, attento e reattivo.
-- **`synergy`:** Lavora in stretta sintonia con gli altri moduli attivi e la visione live.
+- **Hecos Balanced Companion:** Equilibrio quotidiano tra saluti amichevoli e avvisi utili.
+- **Senior Care & Assistance (Terza Età):** Promemoria gentili per farmaci, benessere, check-in e numeri utili di emergenza.
+- **Cyber & Infrastructure Sentinel:** Concentrato su sicurezza di rete, LAN e salute del sistema.
+- **Focus & Digital Wellbeing Coach:** Aiuta con pause sane, idratazione e abitudini di concentrazione.
+- **Minimal Essential (Critical Only):** Resta in silenzio salvo avvisi davvero urgenti.
+- **All Modules:** Attiva gli avvisi su tutti i moduli disponibili.
 
 Puoi anche decidere **lo stile dei messaggi**:
 - **Creative Live:** Frasi naturali e varie create al momento.
