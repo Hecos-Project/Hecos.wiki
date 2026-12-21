@@ -22,7 +22,6 @@
 - [[🔌 13. Modular System|12_modules_en]]
 - [[🤖 14. Autonomous Agent & Sandbox|13_agent_en]]
 - [[🎭 15. Souls (AI Identities)|14_personas_en]]
-- [[👁️ 16. Vision & Multimodal|15_vision_en]]
 - [[🔄 17. Response Management|16_responses_en]]
 - [[👥 18. Multi-User & Profiles|17_multiuser_en]]
 - [[🛡️ 19. Advanced Security (PKI)|18_security_en]]
@@ -38,6 +37,8 @@
 - [[💻 29. Hecos Coder & Workspace Runner|28_coder_en]]
 - [[📋 30. Multimodal Action Plans & Progression|29_action_plans_en]]
 - [[🧭 31. Ecosystem Self-Awareness & Extensions|30_ecosystem_awareness_en]]
+- [[👁️ 32. Vision Core & Continuous Live Vision|31_live_vision_en]]
+- [[🤝 33. Proactive Companion|32_proactive_companion_en]]
 
 **Resources**
 - [[GitHub Wiki ↗|https://github.com/Hecos-Project/Hecos/wiki]]
@@ -61,7 +62,6 @@
 - [[🔌 13. Sistema Modulare|12_modules_it]]
 - [[🤖 14. Agente Autonomo & Sandbox|13_agent_it]]
 - [[🎭 15. Anime (Souls)|14_personas_it]]
-- [[👁️ 16. Visione & Multimodale|15_vision_it]]
 - [[🔄 17. Gestione Risposte|16_responses_it]]
 - [[👥 18. Multi-Utente & Profili|17_multiuser_it]]
 - [[🛡️ 19. Sicurezza Avanzata (PKI)|18_security_it]]
@@ -77,6 +77,8 @@
 - [[💻 29. Hecos Coder & Workspace Runner|28_coder_it]]
 - [[📋 30. Multimodal Action Plans & Progression|29_action_plans_it]]
 - [[🧭 31. Autocoscienza Pacchetti & Estensioni|30_ecosystem_awareness_it]]
+- [[👁️ 32. Vision Core & Continuous Live Vision|31_live_vision_it]]
+- [[🤝 33. Proactive Companion|32_proactive_companion_it]]
 
 ---
 
@@ -97,7 +99,6 @@
 - [[🔌 13. Sistema Modular|12_modules_es]]
 - [[🤖 14. Agente Autónomo & Sandbox|13_agent_es]]
 - [[🎭 15. Almas (Souls)|14_personas_es]]
-- [[👁️ 16. Visión & Multimodal|15_vision_es]]
 - [[🔄 17. Gestión de Respuestas|16_responses_es]]
 - [[👥 18. Multi-Usuario & Perfiles|17_multiuser_es]]
 - [[🛡️ 19. Seguridad Avanzada (PKI)|18_security_es]]
@@ -113,3 +114,5 @@
 - [[💻 29. Hecos Coder & Workspace Runner|28_coder_es]]
 - [[📋 30. Multimodal Action Plans & Progression|29_action_plans_es]]
 - [[🧭 31. Autoconciencia de Paquetes y Extensiones|30_ecosystem_awareness_es]]
+- [[👁️ 32. Vision Core & Continuous Live Vision|31_live_vision_es]]
+- [[🤝 33. Proactive Companion|32_proactive_companion_es]]
