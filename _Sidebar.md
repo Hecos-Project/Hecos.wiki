@@ -39,6 +39,7 @@
 - [[📋 30. Multimodal Action Plans & Progression|29_action_plans_en]]
 - [[🧭 31. Ecosystem Self-Awareness & Extensions|30_ecosystem_awareness_en]]
 - [[👁️ 32. Vision Core & Continuous Live Vision|31_live_vision_en]]
+- [[🎧 33. Audio, Satellites & Voice Aliases|32_audio_voice_aliases_en]]
 
 **Resources**
 - [[GitHub Wiki ↗|https://github.com/Hecos-Project/Hecos/wiki]]
@@ -79,6 +80,7 @@
 - [[📋 30. Multimodal Action Plans & Progression|29_action_plans_it]]
 - [[🧭 31. Autocoscienza Pacchetti & Estensioni|30_ecosystem_awareness_it]]
 - [[👁️ 32. Vision Core & Continuous Live Vision|31_live_vision_it]]
+- [[🎧 33. Audio, Satelliti e Voice Aliases|32_audio_voice_aliases_it]]
 
 ---
 
@@ -116,3 +118,4 @@
 - [[📋 30. Multimodal Action Plans & Progression|29_action_plans_es]]
 - [[🧭 31. Autoconciencia de Paquetes y Extensiones|30_ecosystem_awareness_es]]
 - [[👁️ 32. Vision Core & Continuous Live Vision|31_live_vision_es]]
+- [[🎧 33. Audio, Satélites y Voice Aliases|32_audio_voice_aliases_es]]

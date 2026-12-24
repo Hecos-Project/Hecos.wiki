@@ -42,16 +42,15 @@ The Spotlight is a special floating search bar. To summon it:
 
 ---
 
-## 🎤 Voice Commands (Dictation)
+## 🎤 Voice Commands (Dictation & Wake Word)
 
-You can launch direct commands simply by **talking**! If you use the voice dictation feature, the system is able to understand when you want to execute a command instead of sending a normal text message.
+You can launch direct commands simply by **speaking**:
+- **Push-to-Talk (`Ctrl+Shift`):** start with **"Slash"** or **"Barra"** (e.g. *"Slash status"*).
+- **Continuous Listening / Remote Satellite (Wake Word):** say your **wake word** followed by **"slash"**, **"barra"**, or **`/`** (e.g. *"haicos slash status"*, *"ecos slash unmute"*). Hecos strips the wake-word prefix automatically and executes the real `/status` or `/unmute` HDCS command.
 
-To activate it, just start your sentence (as the very first word) with one of the following voice "triggers":
-* **"Comando"** (e.g., *"Comando weather London"*)
-* **"Command"** (e.g., *"Command clear"*)
-* **"Slash"** (e.g., *"Slash help"*)
+> **Do not confuse with Voice Aliases:** Instant zero-LLM replies (such as `"haicos check"` → *"Operational."*) with Proactive-style output channels and `.wav` chimes are documented separately in **[[🎧 Chapter 33: Audio, Satellites & Voice Aliases|32_audio_voice_aliases_en]]**.
 
-The system will automatically intercept the keyword, transform it into the `/` symbol, and send the instruction directly to the command engine! It's extremely handy if your hands are not free to type.
+The older dictation trigger list also remains available when starting a phrase directly with **"Comando"**, **"Command"**, or **"Slash"** (automatically converted to `/`).
 
 ---
 
@@ -190,6 +189,9 @@ Commands dedicated to the audio subsystem and direct text-to-speech synthesis.
 | Base Command | Alternative Aliases | Description |
 | :--- | :--- | :--- |
 | `/speak` | `/tts`, `/say`, `/parla`, `/voce` | Direct TTS speech synthesis bypassing the LLM (immediately pronounces the specified text with the active voice). |
+| `/voice` | `/audio` | Enable, disable, toggle, or inspect global Voice Output (`F6`): `/voice [on\|off\|toggle\|status]`. |
+| `/mute` | `/silenzio` | Mute global Voice Output (`F6`) immediately and stop active TTS/Proactive playback. |
+| `/unmute` | `/smuta` | Enable/unmute global Voice Output (`F6`) immediately. |
 
 #### Practical Examples:
 * **`/speak`**

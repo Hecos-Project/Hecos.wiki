@@ -42,7 +42,11 @@ Spotlight es una barra de búsqueda flotante especial. Para abrirla:
 
 ---
 
-## 🎤 Comandos de Voz (Dictado)
+## 🎤 Comandos de Voz (Dictado & Wake Word)
+
+También puedes lanzar comandos directos usando la **Wake Word** o desde un satélite remoto: di tu wake word seguida de **"slash"**, **"barra"** o **`/`** (ej. *"haicos slash status"*, *"ecos slash unmute"*). Hecos quita la wake word automáticamente y ejecuta el comando HDCS real `/status` o `/unmute`.
+
+> **No confundir con Voice Aliases:** Los atajos vocales instantáneos sin LLM (ej. `"haicos check"` → *"Operativo."*) con canales estilo Proactive y chimes `.wav` tienen su propio capítulo en **[[🎧 Capítulo 33: Audio, Satélites y Voice Aliases|32_audio_voice_aliases_es]]**.
 
 ¡Puedes lanzar comandos directos simplemente **hablando**! Si usas la función de dictado por voz, el sistema es capaz de entender cuándo deseas ejecutar un comando en lugar de enviar un mensaje de texto normal.
 
@@ -167,6 +171,9 @@ Comandos dedicados al subsistema de audio y síntesis de voz text-to-speech.
 | Comando Base | Alias Alternativos | Descripción |
 | :--- | :--- | :--- |
 | `/speak` | `/tts`, `/say`, `/parla`, `/voce` | Síntesis de voz directa omitiendo el LLM (pronuncia el texto especificado con la voz activa). |
+| `/voice` | `/audio` | Activa, desactiva, alterna o consulta la salida de voz global (`F6`): `/voice [on\|off\|toggle\|status]`. |
+| `/mute` | `/silenzio` | Silencia inmediatamente la salida de voz global (`F6`). |
+| `/unmute` | `/smuta` | Reactiva inmediatamente la salida de voz global (`F6`). |
 
 #### Ejemplos Prácticos:
 * **`/speak`**

@@ -40,6 +40,7 @@
 | 15 | 🎭 Souls (AI Identities) | [EN](14_personas_en) | [IT](14_personas_it) | [ES](14_personas_es) |
 | 16 | 🤝 **Proactive Companion** *(New)* | [EN](15_proactive_companion_en) | [IT](15_proactive_companion_it) | [ES](15_proactive_companion_es) |
 | 32 | 👁️ **Vision Core & Continuous Live Vision** *(New)* | [EN](31_live_vision_en) | [IT](31_live_vision_it) | [ES](31_live_vision_es) |
+| 33 | 🎧 **Audio, Satellites & Voice Aliases** *(New)* | [EN](32_audio_voice_aliases_en) | [IT](32_audio_voice_aliases_it) | [ES](32_audio_voice_aliases_es) |
 | 25 | 🎚️ Global Presets / Preset Manager | [EN](24_global_presets_en) | [IT](24_global_presets_it) | [ES](24_global_presets_es) |
 | 26 | 📡 Hecos Presenter | [EN](25_presenter_en) | [IT](25_presenter_it) | [ES](25_presenter_es) |
 | 17 | 🔄 Response Management | [EN](16_responses_en) | [IT](16_responses_it) | [ES](16_responses_es) |
